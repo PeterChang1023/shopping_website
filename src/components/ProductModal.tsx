@@ -162,10 +162,12 @@ export default function ProductModal({ products, index, onIndex, onClose, rate, 
               {inList ? '已加入必買清單（點擊移除）' : '加入日本必買清單'}
             </button>
 
-            <div>
-              <p className="mb-1.5 text-xs font-medium text-ink-2">日本哪裡買</p>
-              <StoreTags stores={p.stores} prefix={areaPrefix} />
-            </div>
+            {p.stores.length > 0 && (
+              <div>
+                <p className="mb-1.5 text-xs font-medium text-ink-2">日本哪裡買</p>
+                <StoreTags stores={p.stores} prefix={areaPrefix} />
+              </div>
+            )}
 
             <Tags tags={p.tags} sample={p.sample} />
             {p.regions && p.regions.length > 0 && (

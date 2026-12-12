@@ -76,6 +76,24 @@ node scripts/scrape-bruleemerize.mjs
 
 首頁即包含全部商品：每個系列的「入數／價格」視為品項。原圖存到 `.cache/`（不上線），網站使用 `sharp` 壓縮後的 WebP（封面為置中裁切的正方形情境照）。被官網註解掉（已下架）的商品不會被抓取。
 
+### 岡田謹製 あんバタ屋／茶織屋（伴手禮）
+
+```bash
+node scripts/scrape-okada.mjs            # 兩個都抓
+node scripts/scrape-okada.mjs anbataya   # 只抓 anbataya.jp
+node scripts/scrape-okada.mjs chaoriya   # 只抓 chaoriya.jp
+```
+
+商品名稱是圖片，取自 `<img alt>`（alt 誤植成網址時改用包裝圖 alt）。各商品的限定門市、販售時間寫在 notes，翻譯時對應到 `stores`／`specs`。
+
+### 色票代表色
+
+```bash
+node scripts/swatch-hex.mjs public/images/products/<id>/swatch-*.webp
+```
+
+由色票圖中央取平均色，填入 `swatchHex`（圖片載入失敗時的備用色）。
+
 ### 3. 其他品牌
 
 複製 `scripts/scrape-canmake.mjs`，沿用 `scripts/scraper-utils.mjs` 的 `fetchHtml`／`downloadImage`／`saveRaw`，改寫解析部分即可。

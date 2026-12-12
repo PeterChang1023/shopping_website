@@ -2576,5 +2576,434 @@
         "swatchImage": null
       }
     ]
+  },
+  {
+    "id": "chaoriya-gran-houjicha",
+    "brand": "岡田謹製茶織屋",
+    "jpName": "グランほうじ茶",
+    "jpCatch": "焙じたてのような香りの一服。",
+    "jpText": "芳醇な芳ばしさを引き出した京都産*のほうじ茶を、\n丁寧にチョコレートに溶け込ませ、\nまるで焙じたての香り愉しむ逸品に。\n小気味のよい軽やかな食感は、\n忍ばせたあられのなせる業。\n香ばしく香る焙煎玄米は、\n噛み締めるほどに甘みを引き出す。\nこれぞ日本茶菓子の真骨頂。\n*製品中のほうじ茶のうち京都産80%使用",
+    "notes": [],
+    "options": [
+      {
+        "qty": "6枚入",
+        "priceJpyTaxIn": 1620
+      }
+    ],
+    "seriesImage": "images/products/chaoriya-gran-houjicha/main.webp",
+    "photo": "images/products/chaoriya-gran-houjicha/photo.webp",
+    "packs": [
+      "images/products/chaoriya-gran-houjicha/pack-1.webp",
+      "images/products/chaoriya-gran-houjicha/pack-2.webp"
+    ],
+    "hasPhoto": true,
+    "sourceUrl": "https://chaoriya.jp/#products",
+    "scrapedAt": "2026-12-12T17:22:22.660Z"
+  },
+  {
+    "id": "chaoriya-gran-matcha",
+    "brand": "岡田謹製茶織屋",
+    "jpName": "グラン抹茶",
+    "jpCatch": "濃く深い香りの余韻。",
+    "jpText": "国産抹茶のチョコレートに碾茶を混ぜ合わせ、\n香り高い抹茶の風味を\n心ゆくまで味わえる日本茶菓子。\n軽やかな口当たりは、\nさりげなく忍ばせたあられと焙煎玄米。\n噛み締めるほど抹茶のまろやかな旨味を引き立てる。\nあと味の余韻もまた愉しむ一品。",
+    "notes": [],
+    "options": [
+      {
+        "qty": "6枚入",
+        "priceJpyTaxIn": 1620
+      }
+    ],
+    "seriesImage": "images/products/chaoriya-gran-matcha/main.webp",
+    "photo": "images/products/chaoriya-gran-matcha/photo.webp",
+    "packs": [
+      "images/products/chaoriya-gran-matcha/pack-1.webp",
+      "images/products/chaoriya-gran-matcha/pack-2.webp"
+    ],
+    "hasPhoto": true,
+    "sourceUrl": "https://chaoriya.jp/#products",
+    "scrapedAt": "2026-12-12T17:22:23.869Z"
+  },
+  {
+    "id": "chaoriya-gran-assortment",
+    "brand": "岡田謹製茶織屋",
+    "jpName": "グランアソート",
+    "jpCatch": "ふたつの茶香を、ひと箱に。",
+    "jpText": "芳ばしさを丁寧に引き出した「グランほうじ茶」と、\n抹茶のまろやかな旨味を愉しむ「グラン抹茶」。\nさりげなく忍ばせたあられと焙煎玄米は、\n小気味のよい軽やかな食感とともに茶香を引き立てる。\nふたつの豊かな香りと味わいを、\n土産に良しなひと箱に。",
+    "notes": [],
+    "options": [
+      {
+        "qty": "12枚入",
+        "priceJpyTaxIn": 3240
+      }
+    ],
+    "seriesImage": "images/products/chaoriya-gran-assortment/main.webp",
+    "photo": "images/products/chaoriya-gran-assortment/photo.webp",
+    "packs": [
+      "images/products/chaoriya-gran-assortment/pack-1.webp",
+      "images/products/chaoriya-gran-assortment/pack-2.webp"
+    ],
+    "hasPhoto": true,
+    "sourceUrl": "https://chaoriya.jp/#products",
+    "scrapedAt": "2026-12-12T17:22:24.922Z"
+  },
+  {
+    "id": "chaoriya-pai-sando-houjicha",
+    "brand": "岡田謹製茶織屋",
+    "jpName": "パイサンドほうじ茶",
+    "jpCatch": "香り包みのほうじ茶パイ。",
+    "jpText": "フロランタンパウダーを纏わせ、\nさっくり丁寧に焼き上げた香ばしいパイに、\n京都産*の茶葉が刻みこまれたほうじ茶クリームを、\nひとつひとつ手絞り。\nほうじ茶本来のこく深い香りと\n味わいが凝縮されたクリームを、\n口いっぱいに頬ばる贅沢なひとときを。\n*製品中のほうじ茶のうち京都産70%使用",
+    "notes": [],
+    "options": [
+      {
+        "qty": "4個入",
+        "priceJpyTaxIn": 1620
+      }
+    ],
+    "seriesImage": "images/products/chaoriya-pai-sando-houjicha/main.webp",
+    "photo": "images/products/chaoriya-pai-sando-houjicha/photo.webp",
+    "packs": [
+      "images/products/chaoriya-pai-sando-houjicha/pack-1.webp",
+      "images/products/chaoriya-pai-sando-houjicha/pack-2.webp"
+    ],
+    "hasPhoto": true,
+    "sourceUrl": "https://chaoriya.jp/#products",
+    "scrapedAt": "2026-12-12T17:22:25.922Z"
+  },
+  {
+    "id": "chaoriya-melonpan-matchaspecial",
+    "brand": "岡田謹製茶織屋",
+    "jpName": "メロンパン 抹茶づくし",
+    "jpCatch": "お抹茶、纏い極める。",
+    "jpText": "ビスケット生地からパン生地、\nクリームまで抹茶づくし。\n国産抹茶を練り上げた\n濃く深いなめらかな抹茶クリームを、\nじっくり焼き上げたパン生地のなかに包み込んだ。\n軽やかな口当たり、爽やかな余韻とともに、\nお抹茶を贅沢に味わい尽くすメロンパン。\n*成田空港国際線催事ではお取り扱いがございません",
+    "notes": [
+      "オープン、17時～の２部制"
+    ],
+    "options": [
+      {
+        "qty": "1個",
+        "priceJpyTaxIn": 486
+      }
+    ],
+    "seriesImage": "images/products/chaoriya-melonpan-matchaspecial/main.webp",
+    "photo": "images/products/chaoriya-melonpan-matchaspecial/photo.webp",
+    "packs": [],
+    "hasPhoto": true,
+    "sourceUrl": "https://chaoriya.jp/#products",
+    "scrapedAt": "2026-12-12T17:22:27.444Z"
+  },
+  {
+    "id": "anbataya-bread",
+    "brand": "岡田謹製あんバタ屋",
+    "jpName": "あんバタパン",
+    "jpCatch": "『かじってみれば、文明開化の味がする。』",
+    "jpText": "岡田謹製『餡子』にはたいへん希少な北海道千歳産『えりも小豆』を使用。\n惜しみなく丁寧に炊き上げ、風味良好、\n口当たり良しな餡子を驚くべきふくよかなパンで、\n塩味のきいたバタークリームと共に贅沢に閉じ込めました。",
+    "notes": [
+      "数量限定販売",
+      "東京ギフトパレット店",
+      "EATo LUMINE",
+      "ルミネ大宮店",
+      "販売時間：第1部 開店～ 無くなり次第終了",
+      "第2部 17時～ 無くなり次第終了",
+      "羽田空港・一部催事場",
+      "販売時間：開店～ 無くなり次第終了"
+    ],
+    "options": [
+      {
+        "qty": "1個入",
+        "priceJpyTaxIn": 346
+      },
+      {
+        "qty": "6個入",
+        "priceJpyTaxIn": 2074
+      }
+    ],
+    "seriesImage": "images/products/anbataya-bread/main.webp",
+    "photo": "images/products/anbataya-bread/photo.webp",
+    "packs": [
+      "images/products/anbataya-bread/pack-1.webp"
+    ],
+    "hasPhoto": true,
+    "sourceUrl": "https://anbataya.jp/#products",
+    "scrapedAt": "2026-12-12T17:22:40.234Z"
+  },
+  {
+    "id": "anbataya-fuyumochi",
+    "brand": "岡田謹製あんバタ屋",
+    "jpName": "あんバタパン・冬餅",
+    "jpCatch": "『冬に訪れた、暖かな幸せ』",
+    "jpText": "『求肥』を纏い、冬の景色に岡田謹製『あんバタパン』が降り積もる。\n北海道千歳産『えりも小豆』使用の岡田謹製『餡子』と塩味のきいたバタークリーム。『求肥』を手の中でこさえる雪玉のように、優しくパン生地で包み込んだ。\nモチっとした求肥とあんバタのその相性は、かまくらの中で暖を取るあの幸せに似ている。",
+    "notes": [
+      "期間限定販売"
+    ],
+    "options": [
+      {
+        "qty": "1個入",
+        "priceJpyTaxIn": 400
+      }
+    ],
+    "seriesImage": "images/products/anbataya-fuyumochi/main.webp",
+    "photo": "images/products/anbataya-fuyumochi/photo.webp",
+    "packs": [
+      "images/products/anbataya-fuyumochi/pack-1.webp"
+    ],
+    "hasPhoto": true,
+    "sourceUrl": "https://anbataya.jp/#products",
+    "scrapedAt": "2026-12-12T17:22:40.730Z"
+  },
+  {
+    "id": "anbataya-roll",
+    "brand": "岡田謹製あんバタ屋",
+    "jpName": "あんバタロール",
+    "jpCatch": "『これぞ餡子とバターが為せる金字塔。』",
+    "jpText": "それはしっとりと仕立てたカステイラ風の生地で、\n岡田謹製『餡子』と塩味のきいたバタークリームを惜しげもない量を\n一本に包みあげた粋な逸品。厚めに切り、贅沢にお召し上がり頂きたい。",
+    "notes": [
+      "東京ギフトパレット店 限定",
+      "販売時間：14時～ 無くなり次第終了",
+      "数量限定販売"
+    ],
+    "options": [
+      {
+        "qty": "",
+        "priceJpyTaxIn": 2160
+      }
+    ],
+    "seriesImage": "images/products/anbataya-roll/main.webp",
+    "photo": "images/products/anbataya-roll/photo.webp",
+    "packs": [
+      "images/products/anbataya-roll/pack-1.webp"
+    ],
+    "hasPhoto": true,
+    "sourceUrl": "https://anbataya.jp/#products",
+    "scrapedAt": "2026-12-12T17:22:41.679Z"
+  },
+  {
+    "id": "anbataya-hamonica",
+    "brand": "岡田謹製あんバタ屋",
+    "jpName": "あんバタハモニカ",
+    "jpCatch": "『五重奏が奏でる、贅沢な余韻』",
+    "jpText": "それはそれはふくよかでキメ細やかな生地で、北海道千歳産『えりも小豆』使用の岡田謹製『餡子』で仕立てた『粒あん羊羹』と、塩味をきかせた特製のバタークリームを、丁寧に重ね合わせた一本。\nその五重奏が奏でる贅沢な余韻に、閑に浸かって頂きたい。",
+    "notes": [
+      "EATo LUMINE 限定",
+      "販売時間：14時～ 無くなり次第終了",
+      "数量限定販売",
+      "個数：1個入"
+    ],
+    "options": [
+      {
+        "qty": "1個入",
+        "priceJpyTaxIn": 2160
+      }
+    ],
+    "seriesImage": "images/products/anbataya-hamonica/main.webp",
+    "photo": "images/products/anbataya-hamonica/photo.webp",
+    "packs": [
+      "images/products/anbataya-hamonica/pack-1.webp"
+    ],
+    "hasPhoto": true,
+    "sourceUrl": "https://anbataya.jp/#products",
+    "scrapedAt": "2026-12-12T17:22:42.373Z"
+  },
+  {
+    "id": "anbataya-brownie",
+    "brand": "岡田謹製あんバタ屋",
+    "jpName": "あんバタブラウニ",
+    "jpCatch": "『文明開化の旅へ、いざ参らん。』",
+    "jpText": "開封と共に、あんバタの薫りが文明開化の旅へ貴方を誘う。\n粒感の際立つ岡田謹製『餡子』を練り込んだ、しっとり重いブラウニ。\nバターの薫りを纏ったシュトロイゼルをあしらい、粉糖で化粧した。",
+    "notes": [
+      "羽田空港限定",
+      "個数：6個入"
+    ],
+    "options": [
+      {
+        "qty": "6個入",
+        "priceJpyTaxIn": 1944
+      }
+    ],
+    "seriesImage": "images/products/anbataya-brownie/main.webp",
+    "photo": "images/products/anbataya-brownie/photo.webp",
+    "packs": [
+      "images/products/anbataya-brownie/pack-1.webp"
+    ],
+    "hasPhoto": true,
+    "sourceUrl": "https://anbataya.jp/#products",
+    "scrapedAt": "2026-12-12T17:22:42.986Z"
+  },
+  {
+    "id": "anbataya-which",
+    "brand": "岡田謹製あんバタ屋",
+    "jpName": "あんバタウィッチ",
+    "jpCatch": "『軌跡で出逢った、奇跡。』",
+    "jpText": "持てば柔らか、噛めばもちりの、洋風ふわりな生地でばちりと挟み合わせた。\n塩味をきかせ白餡を忍ばせた手絞りのバタークリームが、\n岡田謹製の北海道千歳産『えりも小豆』餡子の旨味を際立たせる。\n和洋菓子への開拓の軌跡で出逢った、これぞ奇跡である。",
+    "notes": [
+      "ルミネ大宮店限定",
+      "販売時間：14:00～無くなり次第終了",
+      "数量限定販売",
+      "個数：1個入"
+    ],
+    "options": [
+      {
+        "qty": "1個入",
+        "priceJpyTaxIn": 432
+      }
+    ],
+    "seriesImage": "images/products/anbataya-which/main.webp",
+    "photo": "images/products/anbataya-which/photo.webp",
+    "packs": [],
+    "hasPhoto": true,
+    "sourceUrl": "https://anbataya.jp/#products",
+    "scrapedAt": "2026-12-12T17:22:43.504Z"
+  },
+  {
+    "id": "anbataya-financier",
+    "brand": "岡田謹製あんバタ屋",
+    "jpName": "あんバタフィナンシェ",
+    "jpCatch": "『これぞ和洋折衷。土産に良しな洒落た品』",
+    "jpText": "フィナンシェから湧き立つエキゾチックな『バター』の香り。\n岡田謹製あんバタ屋が誇る『餡子』の妥協なき風味と口当たり。\nすべてを逃さぬよう高温で香ばしく焼き上げ、土産に良しな洒落た品に。",
+    "notes": [],
+    "options": [
+      {
+        "qty": "4個入",
+        "priceJpyTaxIn": 1134
+      },
+      {
+        "qty": "6個入",
+        "priceJpyTaxIn": 1620
+      }
+    ],
+    "seriesImage": "images/products/anbataya-financier/main.webp",
+    "photo": "images/products/anbataya-financier/photo.webp",
+    "packs": [
+      "images/products/anbataya-financier/pack-1.webp",
+      "images/products/anbataya-financier/pack-2.webp"
+    ],
+    "hasPhoto": true,
+    "sourceUrl": "https://anbataya.jp/#products",
+    "scrapedAt": "2026-12-12T17:22:44.302Z"
+  },
+  {
+    "id": "anbataya-finahouji",
+    "brand": "岡田謹製あんバタ屋",
+    "jpName": "あんバタフィナンシェ ほうじ茶",
+    "jpCatch": "『これぞ神業。『ほうじ茶』が引き立てる『あんバタ』の旨み』",
+    "jpText": "その奥ゆかしい香ばしさが『あんバタ』の旨みを存分に引き立てる。\n『ほうじ茶』と丁寧に焦がしたバターを練り込んだフィナンシェ生地で、岡田謹製、希少な北海道千歳産『えりも小豆』餡子を包み込んだ。\n『あんバタ』を引き立てる『ほうじ茶』の神業を篤とご覧あれ。",
+    "notes": [
+      "期間限定販売",
+      "個数：6個入"
+    ],
+    "options": [
+      {
+        "qty": "6個入",
+        "priceJpyTaxIn": 1620
+      }
+    ],
+    "seriesImage": "images/products/anbataya-finahouji/main.webp",
+    "photo": "images/products/anbataya-finahouji/photo.webp",
+    "packs": [
+      "images/products/anbataya-finahouji/pack-1.webp"
+    ],
+    "hasPhoto": true,
+    "sourceUrl": "https://anbataya.jp/#products",
+    "scrapedAt": "2026-12-12T17:22:45.022Z"
+  },
+  {
+    "id": "anbataya-finaujimacha-assort",
+    "brand": "岡田謹製あんバタ屋",
+    "jpName": "あんバタフィナンシェほうじ茶アソート",
+    "jpCatch": "『これぞ和洋折衷。土産に良しな洒落た品。季節の大入り。』",
+    "jpText": "フィナンシェから湧き立つエキゾチックな『バター』の香。\n岡田謹製あんバタ屋が誇る『餡子』の妥協なき風味と口当たり。\nすべてを逃さぬよう高温で香ばしく焼き上げ、土産に良しな洒落た品に。\n奥ゆかしい香ばしさ『ほうじ茶』と2種の大入り箱。",
+    "notes": [
+      "期間限定販売",
+      "ほうじ茶アソート",
+      "個数：12個入"
+    ],
+    "options": [
+      {
+        "qty": "12個入",
+        "priceJpyTaxIn": 3240
+      }
+    ],
+    "seriesImage": "images/products/anbataya-finaujimacha-assort/main.webp",
+    "photo": "images/products/anbataya-finaujimacha-assort/photo.webp",
+    "packs": [
+      "images/products/anbataya-finaujimacha-assort/pack-1.webp"
+    ],
+    "hasPhoto": true,
+    "sourceUrl": "https://anbataya.jp/#products",
+    "scrapedAt": "2026-12-12T17:22:45.813Z"
+  },
+  {
+    "id": "anbataya-marron2",
+    "brand": "岡田謹製あんバタ屋",
+    "jpName": "あんバタフィナンシェマロン",
+    "jpCatch": "『哀愁の浪漫チック・ストーリー』",
+    "jpText": "『マロン』と『あんバタ』が出逢い紡ぎ出す、浪漫チックな物語り。\n蒸し上げピューレ状にした薫り良き『仏産マロン』と、\n焦がしバターを練り込んだフィナンシェ生地で、\n北海道千歳産『えりも小豆』餡子を包み込んだ。\n生地に抱かれた芳醇なマロンの薫りは、秋の寒夜に求める、あの暖かさに似ている。",
+    "notes": [
+      "期間限定販売",
+      "個数：6個入"
+    ],
+    "options": [
+      {
+        "qty": "6個入",
+        "priceJpyTaxIn": 1728
+      }
+    ],
+    "seriesImage": "images/products/anbataya-marron2/main.webp",
+    "photo": "images/products/anbataya-marron2/photo.webp",
+    "packs": [
+      "images/products/anbataya-marron2/pack-1.webp"
+    ],
+    "hasPhoto": true,
+    "sourceUrl": "https://anbataya.jp/#products",
+    "scrapedAt": "2026-12-12T17:22:46.873Z"
+  },
+  {
+    "id": "anbataya-galette",
+    "brand": "岡田謹製あんバタ屋",
+    "jpName": "あんバタガレット",
+    "jpCatch": "『しっとりと黄金に輝く、その旨さ。』",
+    "jpText": "密かに用いたヘーゼルナッツパウダーとラム酒が、発酵バターの旨味と芳醇な香りを、存分に引き立てたガレット生地。\nその生地と、北海道千歳産『えりも小豆」を使用した岡田謹製『餡子』が馴染み、それはそれはしっとりとした食感が誕生するのである。",
+    "notes": [
+      "個数：5個入"
+    ],
+    "options": [
+      {
+        "qty": "5個入",
+        "priceJpyTaxIn": 2160
+      }
+    ],
+    "seriesImage": "images/products/anbataya-galette/main.webp",
+    "photo": "images/products/anbataya-galette/photo.webp",
+    "packs": [
+      "images/products/anbataya-galette/pack-1.webp"
+    ],
+    "hasPhoto": true,
+    "sourceUrl": "https://anbataya.jp/#products",
+    "scrapedAt": "2026-12-12T17:22:47.675Z"
+  },
+  {
+    "id": "anbataya-galette-ujimacha",
+    "brand": "岡田謹製あんバタ屋",
+    "jpName": "あんバタガレット宇治抹茶",
+    "jpCatch": "『滅多に出会えぬ、粋な緑。』",
+    "jpText": "そもそも美味なガレットを『宇治抹茶』の粋な薫りがこれでもかと引き立てる。\n北海道千歳産『えりも小豆』を使用した岡田謹製『餡子』の豊かな風味と口当たり、そしてひと口かじれば広がる発酵バターの芳醇なコクと香り。\nその美味を品良く引き立てる『宇治抹茶』の立ち振る舞いは、まるで粋な紳士の立ち振る舞いのようだ。",
+    "notes": [
+      "催事会場限定販売",
+      "※羽田空港の催事では現在お取り扱いがございません。",
+      "個数：5個入"
+    ],
+    "options": [
+      {
+        "qty": "5個入",
+        "priceJpyTaxIn": 2160
+      }
+    ],
+    "seriesImage": "images/products/anbataya-galette-ujimacha/main.webp",
+    "photo": "images/products/anbataya-galette-ujimacha/photo.webp",
+    "packs": [
+      "images/products/anbataya-galette-ujimacha/pack-1.webp"
+    ],
+    "hasPhoto": true,
+    "sourceUrl": "https://anbataya.jp/#products",
+    "scrapedAt": "2026-12-12T17:22:48.725Z"
   }
 ]

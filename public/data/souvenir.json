@@ -503,5 +503,890 @@
         "swatchImage": "images/products/bruleemerize-gift/pack-1.webp"
       }
     ]
+  },
+  {
+    "id": "anbataya-bread",
+    "brand": "岡田謹製 あんバタ屋",
+    "name": "紅豆奶油麵包",
+    "jpName": "あんバタパン",
+    "type": "麵包・蛋糕",
+    "regions": [
+      "東京",
+      "埼玉",
+      "機場"
+    ],
+    "tags": [
+      "招牌",
+      "每日限量"
+    ],
+    "specs": [
+      {
+        "label": "販售時間",
+        "value": "東京ギフトパレット店・新宿・大宮：開店起、17:00 起兩梯次，售完為止；羽田機場：開店起售完為止"
+      },
+      {
+        "label": "購買須知",
+        "value": "不接受電話或店頭預約、保留，一律現場先到先買；人氣商品最快開賣 30 分鐘內售完"
+      },
+      {
+        "label": "營業時間",
+        "value": "東京ギフトパレット店 平日 9:30～20:30／假日 9:00～20:30（依門市而異）"
+      }
+    ],
+    "description": "品牌招牌。將細心熬煮的紅豆餡與帶鹹味的奶油霜，一起包進入口即化、介於長崎蛋糕與海綿蛋糕之間的蓬鬆麵包裡。\n使用產量稀少、風味濃郁的北海道千歲產「襟裳紅豆」，由熟練的職人以鄂霍次克海鹽與甜菜糖細心熬煮出溫潤高雅的紅豆餡。",
+    "priceJpyTaxIn": 346,
+    "priceJpyTaxFree": 320,
+    "seriesImage": "images/products/anbataya-bread/main.webp",
+    "seriesImageFit": "cover",
+    "sourceUrl": "https://anbataya.jp/#products",
+    "stores": [
+      {
+        "id": "anbataya-gp",
+        "name": "あんバタ屋 東京站 東京ギフトパレット店",
+        "mapQuery": "岡田謹製あんバタ屋 東京ギフトパレット店",
+        "region": "東京"
+      },
+      {
+        "id": "anbataya-shinjuku",
+        "name": "あんバタ屋 EATo LUMINE 新宿店",
+        "mapQuery": "岡田謹製あんバタ屋 イイトルミネ新宿",
+        "region": "東京"
+      },
+      {
+        "id": "anbataya-omiya",
+        "name": "あんバタ屋 LUMINE 大宮店",
+        "mapQuery": "岡田謹製あんバタ屋 ルミネ大宮",
+        "region": "埼玉"
+      },
+      {
+        "id": "anbataya-haneda",
+        "name": "羽田機場 T2 東京食賓館（期間限定出店）",
+        "mapQuery": "羽田空港 第2ターミナル 東京食賓館",
+        "region": "機場"
+      }
+    ],
+    "shades": [
+      {
+        "name": "1 入裝",
+        "shortName": "1 入",
+        "jpName": "1個入",
+        "priceJpyTaxIn": 346,
+        "priceJpyTaxFree": 320,
+        "image": "images/products/anbataya-bread/pack-1.webp",
+        "swatchImage": "images/products/anbataya-bread/pack-1.webp"
+      },
+      {
+        "name": "6 入裝",
+        "shortName": "6 入",
+        "jpName": "6個入",
+        "priceJpyTaxIn": 2074,
+        "priceJpyTaxFree": 1920,
+        "image": "images/products/anbataya-bread/pack-1.webp",
+        "swatchImage": "images/products/anbataya-bread/pack-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "anbataya-fuyumochi",
+    "brand": "岡田謹製 あんバタ屋",
+    "name": "紅豆奶油麵包・冬餅",
+    "jpName": "あんバタパン・冬餅",
+    "type": "麵包・蛋糕",
+    "regions": [
+      "東京",
+      "埼玉"
+    ],
+    "tags": [
+      "冬季限定"
+    ],
+    "specs": [
+      {
+        "label": "備註",
+        "value": "官網未註明販售門市，以常設門市為準"
+      }
+    ],
+    "description": "冬季限定。在紅豆奶油麵包裡包入軟 Q 的求肥，像捏雪球般用麵包輕柔包覆；求肥的 Q 彈和紅豆奶油超搭。",
+    "priceJpyTaxIn": 400,
+    "priceJpyTaxFree": 370,
+    "seriesImage": "images/products/anbataya-fuyumochi/main.webp",
+    "seriesImageFit": "cover",
+    "sourceUrl": "https://anbataya.jp/#products",
+    "stores": [
+      {
+        "id": "anbataya-gp",
+        "name": "あんバタ屋 東京站 東京ギフトパレット店",
+        "mapQuery": "岡田謹製あんバタ屋 東京ギフトパレット店",
+        "region": "東京"
+      },
+      {
+        "id": "anbataya-shinjuku",
+        "name": "あんバタ屋 EATo LUMINE 新宿店",
+        "mapQuery": "岡田謹製あんバタ屋 イイトルミネ新宿",
+        "region": "東京"
+      },
+      {
+        "id": "anbataya-omiya",
+        "name": "あんバタ屋 LUMINE 大宮店",
+        "mapQuery": "岡田謹製あんバタ屋 ルミネ大宮",
+        "region": "埼玉"
+      }
+    ],
+    "shades": [
+      {
+        "name": "1 入裝",
+        "shortName": "1 入",
+        "jpName": "1個入",
+        "priceJpyTaxIn": 400,
+        "priceJpyTaxFree": 370,
+        "image": "images/products/anbataya-fuyumochi/pack-1.webp",
+        "swatchImage": "images/products/anbataya-fuyumochi/pack-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "anbataya-roll",
+    "brand": "岡田謹製 あんバタ屋",
+    "name": "紅豆奶油蛋糕捲",
+    "jpName": "あんバタロール",
+    "type": "麵包・蛋糕",
+    "regions": [
+      "東京"
+    ],
+    "tags": [
+      "東京車站限定",
+      "每日限量"
+    ],
+    "specs": [
+      {
+        "label": "販售時間",
+        "value": "每日 14:00 起，數量限定，售完為止"
+      },
+      {
+        "label": "購買須知",
+        "value": "不接受電話或店頭預約、保留，一律現場先到先買；人氣商品最快開賣 30 分鐘內售完"
+      }
+    ],
+    "description": "以濕潤的長崎蛋糕風蛋糕體，毫不吝嗇地捲入大量紅豆餡與鹹奶油霜。建議切厚片享用。",
+    "priceJpyTaxIn": 2160,
+    "priceJpyTaxFree": 2000,
+    "seriesImage": "images/products/anbataya-roll/main.webp",
+    "seriesImageFit": "cover",
+    "sourceUrl": "https://anbataya.jp/#products",
+    "stores": [
+      {
+        "id": "anbataya-gp",
+        "name": "あんバタ屋 東京站 東京ギフトパレット店",
+        "mapQuery": "岡田謹製あんバタ屋 東京ギフトパレット店",
+        "region": "東京"
+      }
+    ],
+    "shades": [
+      {
+        "name": "1 條",
+        "shortName": "1 條",
+        "jpName": "1本",
+        "priceJpyTaxIn": 2160,
+        "priceJpyTaxFree": 2000,
+        "image": "images/products/anbataya-roll/pack-1.webp",
+        "swatchImage": "images/products/anbataya-roll/pack-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "anbataya-hamonica",
+    "brand": "岡田謹製 あんバタ屋",
+    "name": "紅豆奶油口琴蛋糕",
+    "jpName": "あんバタハモニカ",
+    "type": "麵包・蛋糕",
+    "regions": [
+      "東京"
+    ],
+    "tags": [
+      "新宿限定",
+      "每日限量"
+    ],
+    "specs": [
+      {
+        "label": "販售時間",
+        "value": "每日 14:00 起，數量限定，售完為止"
+      },
+      {
+        "label": "購買須知",
+        "value": "不接受電話或店頭預約、保留，一律現場先到先買；人氣商品最快開賣 30 分鐘內售完"
+      }
+    ],
+    "description": "綿密蓬鬆的蛋糕體，層層疊上以襟裳紅豆製成的顆粒紅豆羊羹與鹹奶油霜，五層交織出奢華餘韻。",
+    "priceJpyTaxIn": 2160,
+    "priceJpyTaxFree": 2000,
+    "seriesImage": "images/products/anbataya-hamonica/main.webp",
+    "seriesImageFit": "cover",
+    "sourceUrl": "https://anbataya.jp/#products",
+    "stores": [
+      {
+        "id": "anbataya-shinjuku",
+        "name": "あんバタ屋 EATo LUMINE 新宿店",
+        "mapQuery": "岡田謹製あんバタ屋 イイトルミネ新宿",
+        "region": "東京"
+      }
+    ],
+    "shades": [
+      {
+        "name": "1 入裝",
+        "shortName": "1 入",
+        "jpName": "1個入",
+        "priceJpyTaxIn": 2160,
+        "priceJpyTaxFree": 2000,
+        "image": "images/products/anbataya-hamonica/pack-1.webp",
+        "swatchImage": "images/products/anbataya-hamonica/pack-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "anbataya-which",
+    "brand": "岡田謹製 あんバタ屋",
+    "name": "紅豆奶油夾心",
+    "jpName": "あんバタウィッチ",
+    "type": "麵包・蛋糕",
+    "regions": [
+      "埼玉"
+    ],
+    "tags": [
+      "大宮限定",
+      "每日限量"
+    ],
+    "specs": [
+      {
+        "label": "販售時間",
+        "value": "每日 14:00 起，數量限定，售完為止"
+      }
+    ],
+    "description": "拿起來柔軟、咬下去 Q 彈的西式鬆軟餅皮，夾入紅豆餡與藏有白豆沙、帶鹹味的手擠奶油霜。",
+    "priceJpyTaxIn": 432,
+    "priceJpyTaxFree": 400,
+    "seriesImage": "images/products/anbataya-which/main.webp",
+    "seriesImageFit": "cover",
+    "sourceUrl": "https://anbataya.jp/#products",
+    "stores": [
+      {
+        "id": "anbataya-omiya",
+        "name": "あんバタ屋 LUMINE 大宮店",
+        "mapQuery": "岡田謹製あんバタ屋 ルミネ大宮",
+        "region": "埼玉"
+      }
+    ],
+    "shades": [
+      {
+        "name": "1 入裝",
+        "shortName": "1 入",
+        "jpName": "1個入",
+        "priceJpyTaxIn": 432,
+        "priceJpyTaxFree": 400,
+        "image": "images/products/anbataya-which/photo.webp",
+        "swatchImage": "images/products/anbataya-which/photo.webp"
+      }
+    ]
+  },
+  {
+    "id": "anbataya-brownie",
+    "brand": "岡田謹製 あんバタ屋",
+    "name": "紅豆奶油布朗尼",
+    "jpName": "あんバタブラウニ",
+    "type": "烘焙點心",
+    "regions": [
+      "機場"
+    ],
+    "tags": [
+      "羽田機場限定"
+    ],
+    "specs": [
+      {
+        "label": "販售地點",
+        "value": "羽田機場第 2 航廈 2F 東京食賓館（3 號時鐘台前，期間限定出店延長中）"
+      }
+    ],
+    "description": "拌入顆粒感十足紅豆餡的濕潤厚實布朗尼，點綴奶油香酥粒並撒上糖粉。",
+    "priceJpyTaxIn": 1944,
+    "priceJpyTaxFree": 1800,
+    "seriesImage": "images/products/anbataya-brownie/main.webp",
+    "seriesImageFit": "cover",
+    "sourceUrl": "https://anbataya.jp/#products",
+    "stores": [
+      {
+        "id": "anbataya-haneda",
+        "name": "羽田機場 T2 東京食賓館（期間限定出店）",
+        "mapQuery": "羽田空港 第2ターミナル 東京食賓館",
+        "region": "機場"
+      }
+    ],
+    "shades": [
+      {
+        "name": "6 入裝",
+        "shortName": "6 入",
+        "jpName": "6個入",
+        "priceJpyTaxIn": 1944,
+        "priceJpyTaxFree": 1800,
+        "image": "images/products/anbataya-brownie/pack-1.webp",
+        "swatchImage": "images/products/anbataya-brownie/pack-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "anbataya-financier",
+    "brand": "岡田謹製 あんバタ屋",
+    "name": "紅豆奶油費南雪",
+    "jpName": "あんバタフィナンシェ",
+    "type": "烘焙點心",
+    "regions": [
+      "東京",
+      "埼玉"
+    ],
+    "tags": [
+      "適合送禮"
+    ],
+    "specs": [
+      {
+        "label": "營業時間",
+        "value": "東京ギフトパレット店 平日 9:30～20:30／假日 9:00～20:30（依門市而異）"
+      }
+    ],
+    "description": "奶油香氣四溢的費南雪包入紅豆餡，高溫烘烤出焦香，是很適合當伴手禮的和洋折衷點心。",
+    "priceJpyTaxIn": 1134,
+    "priceJpyTaxFree": 1050,
+    "seriesImage": "images/products/anbataya-financier/main.webp",
+    "seriesImageFit": "cover",
+    "sourceUrl": "https://anbataya.jp/#products",
+    "stores": [
+      {
+        "id": "anbataya-gp",
+        "name": "あんバタ屋 東京站 東京ギフトパレット店",
+        "mapQuery": "岡田謹製あんバタ屋 東京ギフトパレット店",
+        "region": "東京"
+      },
+      {
+        "id": "anbataya-shinjuku",
+        "name": "あんバタ屋 EATo LUMINE 新宿店",
+        "mapQuery": "岡田謹製あんバタ屋 イイトルミネ新宿",
+        "region": "東京"
+      },
+      {
+        "id": "anbataya-omiya",
+        "name": "あんバタ屋 LUMINE 大宮店",
+        "mapQuery": "岡田謹製あんバタ屋 ルミネ大宮",
+        "region": "埼玉"
+      }
+    ],
+    "shades": [
+      {
+        "name": "4 入裝",
+        "shortName": "4 入",
+        "jpName": "4個入",
+        "priceJpyTaxIn": 1134,
+        "priceJpyTaxFree": 1050,
+        "image": "images/products/anbataya-financier/pack-1.webp",
+        "swatchImage": "images/products/anbataya-financier/pack-1.webp"
+      },
+      {
+        "name": "6 入裝",
+        "shortName": "6 入",
+        "jpName": "6個入",
+        "priceJpyTaxIn": 1620,
+        "priceJpyTaxFree": 1500,
+        "image": "images/products/anbataya-financier/pack-2.webp",
+        "swatchImage": "images/products/anbataya-financier/pack-2.webp"
+      }
+    ]
+  },
+  {
+    "id": "anbataya-finahouji",
+    "brand": "岡田謹製 あんバタ屋",
+    "name": "紅豆奶油費南雪・焙茶",
+    "jpName": "あんバタフィナンシェ ほうじ茶",
+    "type": "烘焙點心",
+    "regions": [
+      "東京",
+      "埼玉"
+    ],
+    "tags": [
+      "期間限定"
+    ],
+    "description": "在加入焙茶與焦化奶油的費南雪麵糊中包入紅豆餡，焙茶的雅緻香氣把紅豆奶油的美味完全襯托出來。",
+    "priceJpyTaxIn": 1620,
+    "priceJpyTaxFree": 1500,
+    "seriesImage": "images/products/anbataya-finahouji/main.webp",
+    "seriesImageFit": "cover",
+    "sourceUrl": "https://anbataya.jp/#products",
+    "stores": [
+      {
+        "id": "anbataya-gp",
+        "name": "あんバタ屋 東京站 東京ギフトパレット店",
+        "mapQuery": "岡田謹製あんバタ屋 東京ギフトパレット店",
+        "region": "東京"
+      },
+      {
+        "id": "anbataya-shinjuku",
+        "name": "あんバタ屋 EATo LUMINE 新宿店",
+        "mapQuery": "岡田謹製あんバタ屋 イイトルミネ新宿",
+        "region": "東京"
+      },
+      {
+        "id": "anbataya-omiya",
+        "name": "あんバタ屋 LUMINE 大宮店",
+        "mapQuery": "岡田謹製あんバタ屋 ルミネ大宮",
+        "region": "埼玉"
+      }
+    ],
+    "shades": [
+      {
+        "name": "6 入裝",
+        "shortName": "6 入",
+        "jpName": "6個入",
+        "priceJpyTaxIn": 1620,
+        "priceJpyTaxFree": 1500,
+        "image": "images/products/anbataya-finahouji/pack-1.webp",
+        "swatchImage": "images/products/anbataya-finahouji/pack-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "anbataya-finaujimacha-assort",
+    "brand": "岡田謹製 あんバタ屋",
+    "name": "紅豆奶油費南雪 焙茶綜合盒",
+    "jpName": "あんバタフィナンシェほうじ茶アソート",
+    "type": "綜合禮盒",
+    "regions": [
+      "東京",
+      "埼玉"
+    ],
+    "tags": [
+      "期間限定",
+      "適合送禮"
+    ],
+    "description": "原味紅豆奶油費南雪與焙茶口味兩種一次入手的大份量禮盒。",
+    "priceJpyTaxIn": 3240,
+    "priceJpyTaxFree": 3000,
+    "seriesImage": "images/products/anbataya-finaujimacha-assort/main.webp",
+    "seriesImageFit": "cover",
+    "sourceUrl": "https://anbataya.jp/#products",
+    "stores": [
+      {
+        "id": "anbataya-gp",
+        "name": "あんバタ屋 東京站 東京ギフトパレット店",
+        "mapQuery": "岡田謹製あんバタ屋 東京ギフトパレット店",
+        "region": "東京"
+      },
+      {
+        "id": "anbataya-shinjuku",
+        "name": "あんバタ屋 EATo LUMINE 新宿店",
+        "mapQuery": "岡田謹製あんバタ屋 イイトルミネ新宿",
+        "region": "東京"
+      },
+      {
+        "id": "anbataya-omiya",
+        "name": "あんバタ屋 LUMINE 大宮店",
+        "mapQuery": "岡田謹製あんバタ屋 ルミネ大宮",
+        "region": "埼玉"
+      }
+    ],
+    "shades": [
+      {
+        "name": "12 入裝",
+        "shortName": "12 入",
+        "jpName": "12個入",
+        "priceJpyTaxIn": 3240,
+        "priceJpyTaxFree": 3000,
+        "image": "images/products/anbataya-finaujimacha-assort/pack-1.webp",
+        "swatchImage": "images/products/anbataya-finaujimacha-assort/pack-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "anbataya-marron2",
+    "brand": "岡田謹製 あんバタ屋",
+    "name": "紅豆奶油費南雪・栗子",
+    "jpName": "あんバタフィナンシェマロン",
+    "type": "烘焙點心",
+    "regions": [
+      "東京",
+      "埼玉"
+    ],
+    "tags": [
+      "期間限定"
+    ],
+    "description": "把蒸熟打成泥的法國產栗子與焦化奶油拌入費南雪麵糊，包入紅豆餡，散發秋冬溫暖的栗香。",
+    "priceJpyTaxIn": 1728,
+    "priceJpyTaxFree": 1600,
+    "seriesImage": "images/products/anbataya-marron2/main.webp",
+    "seriesImageFit": "cover",
+    "sourceUrl": "https://anbataya.jp/#products",
+    "stores": [
+      {
+        "id": "anbataya-gp",
+        "name": "あんバタ屋 東京站 東京ギフトパレット店",
+        "mapQuery": "岡田謹製あんバタ屋 東京ギフトパレット店",
+        "region": "東京"
+      },
+      {
+        "id": "anbataya-shinjuku",
+        "name": "あんバタ屋 EATo LUMINE 新宿店",
+        "mapQuery": "岡田謹製あんバタ屋 イイトルミネ新宿",
+        "region": "東京"
+      },
+      {
+        "id": "anbataya-omiya",
+        "name": "あんバタ屋 LUMINE 大宮店",
+        "mapQuery": "岡田謹製あんバタ屋 ルミネ大宮",
+        "region": "埼玉"
+      }
+    ],
+    "shades": [
+      {
+        "name": "6 入裝",
+        "shortName": "6 入",
+        "jpName": "6個入",
+        "priceJpyTaxIn": 1728,
+        "priceJpyTaxFree": 1600,
+        "image": "images/products/anbataya-marron2/pack-1.webp",
+        "swatchImage": "images/products/anbataya-marron2/pack-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "anbataya-galette",
+    "brand": "岡田謹製 あんバタ屋",
+    "name": "紅豆奶油酥餅",
+    "jpName": "あんバタガレット",
+    "type": "烘焙點心",
+    "regions": [
+      "東京",
+      "埼玉"
+    ],
+    "tags": [
+      "適合送禮"
+    ],
+    "description": "加入榛果粉與蘭姆酒、突顯發酵奶油香氣的法式酥餅麵團，與紅豆餡融合出濕潤口感。",
+    "priceJpyTaxIn": 2160,
+    "priceJpyTaxFree": 2000,
+    "seriesImage": "images/products/anbataya-galette/main.webp",
+    "seriesImageFit": "cover",
+    "sourceUrl": "https://anbataya.jp/#products",
+    "stores": [
+      {
+        "id": "anbataya-gp",
+        "name": "あんバタ屋 東京站 東京ギフトパレット店",
+        "mapQuery": "岡田謹製あんバタ屋 東京ギフトパレット店",
+        "region": "東京"
+      },
+      {
+        "id": "anbataya-shinjuku",
+        "name": "あんバタ屋 EATo LUMINE 新宿店",
+        "mapQuery": "岡田謹製あんバタ屋 イイトルミネ新宿",
+        "region": "東京"
+      },
+      {
+        "id": "anbataya-omiya",
+        "name": "あんバタ屋 LUMINE 大宮店",
+        "mapQuery": "岡田謹製あんバタ屋 ルミネ大宮",
+        "region": "埼玉"
+      }
+    ],
+    "shades": [
+      {
+        "name": "5 入裝",
+        "shortName": "5 入",
+        "jpName": "5個入",
+        "priceJpyTaxIn": 2160,
+        "priceJpyTaxFree": 2000,
+        "image": "images/products/anbataya-galette/pack-1.webp",
+        "swatchImage": "images/products/anbataya-galette/pack-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "anbataya-galette-ujimacha",
+    "brand": "岡田謹製 あんバタ屋",
+    "name": "紅豆奶油酥餅・宇治抹茶",
+    "jpName": "あんバタガレット宇治抹茶",
+    "type": "烘焙點心",
+    "tags": [
+      "催事限定"
+    ],
+    "specs": [
+      {
+        "label": "販售地點",
+        "value": "僅於各地百貨快閃（催事）會場販售，羽田機場催事目前未販售；常設門市沒有"
+      }
+    ],
+    "description": "在紅豆奶油酥餅中加入宇治抹茶，抹茶的清雅香氣與發酵奶油的濃郁相互襯托。",
+    "priceJpyTaxIn": 2160,
+    "priceJpyTaxFree": 2000,
+    "seriesImage": "images/products/anbataya-galette-ujimacha/main.webp",
+    "seriesImageFit": "cover",
+    "sourceUrl": "https://anbataya.jp/#products",
+    "stores": [],
+    "shades": [
+      {
+        "name": "5 入裝",
+        "shortName": "5 入",
+        "jpName": "5個入",
+        "priceJpyTaxIn": 2160,
+        "priceJpyTaxFree": 2000,
+        "image": "images/products/anbataya-galette-ujimacha/pack-1.webp",
+        "swatchImage": "images/products/anbataya-galette-ujimacha/pack-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "chaoriya-gran-houjicha",
+    "brand": "岡田謹製 茶織屋",
+    "name": "焙茶巧克力脆片 Gran",
+    "jpName": "グランほうじ茶",
+    "type": "巧克力",
+    "regions": [
+      "東京",
+      "機場"
+    ],
+    "tags": [
+      "福岡機場國際線可買"
+    ],
+    "specs": [
+      {
+        "label": "營業時間",
+        "value": "東京ギフトパレット店 平日 9:30～20:30／假日 9:00～20:30（依門市而異）"
+      }
+    ],
+    "description": "把京都產焙茶（佔焙茶的 80%）細心融入巧克力，像剛焙好般香氣四溢；加入米果與焙煎糙米，口感輕脆，越嚼越甘甜。",
+    "priceJpyTaxIn": 1620,
+    "priceJpyTaxFree": 1500,
+    "seriesImage": "images/products/chaoriya-gran-houjicha/main.webp",
+    "seriesImageFit": "cover",
+    "sourceUrl": "https://chaoriya.jp/#products",
+    "stores": [
+      {
+        "id": "chaoriya-gp",
+        "name": "茶織屋 東京站 東京ギフトパレット店",
+        "mapQuery": "岡田謹製茶織屋 東京ギフトパレット",
+        "region": "東京"
+      },
+      {
+        "id": "chaoriya-fuk",
+        "name": "福岡機場 國際線 3F 免稅店（出境後）",
+        "mapQuery": "福岡空港 国際線旅客ターミナル 免税店",
+        "region": "機場"
+      }
+    ],
+    "shades": [
+      {
+        "name": "6 片裝",
+        "shortName": "6 片",
+        "jpName": "6枚入",
+        "priceJpyTaxIn": 1620,
+        "priceJpyTaxFree": 1500,
+        "image": "images/products/chaoriya-gran-houjicha/pack-1.webp",
+        "swatchImage": "images/products/chaoriya-gran-houjicha/pack-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "chaoriya-gran-matcha",
+    "brand": "岡田謹製 茶織屋",
+    "name": "抹茶巧克力脆片 Gran",
+    "jpName": "グラン抹茶",
+    "type": "巧克力",
+    "regions": [
+      "東京",
+      "機場"
+    ],
+    "tags": [
+      "福岡機場國際線可買"
+    ],
+    "specs": [
+      {
+        "label": "營業時間",
+        "value": "東京ギフトパレット店 平日 9:30～20:30／假日 9:00～20:30（依門市而異）"
+      }
+    ],
+    "description": "日本國產抹茶巧克力拌入碾茶，充分享受濃郁抹茶香；加入米果與焙煎糙米增添輕脆口感，餘韻悠長。",
+    "priceJpyTaxIn": 1620,
+    "priceJpyTaxFree": 1500,
+    "seriesImage": "images/products/chaoriya-gran-matcha/main.webp",
+    "seriesImageFit": "cover",
+    "sourceUrl": "https://chaoriya.jp/#products",
+    "stores": [
+      {
+        "id": "chaoriya-gp",
+        "name": "茶織屋 東京站 東京ギフトパレット店",
+        "mapQuery": "岡田謹製茶織屋 東京ギフトパレット",
+        "region": "東京"
+      },
+      {
+        "id": "chaoriya-fuk",
+        "name": "福岡機場 國際線 3F 免稅店（出境後）",
+        "mapQuery": "福岡空港 国際線旅客ターミナル 免税店",
+        "region": "機場"
+      }
+    ],
+    "shades": [
+      {
+        "name": "6 片裝",
+        "shortName": "6 片",
+        "jpName": "6枚入",
+        "priceJpyTaxIn": 1620,
+        "priceJpyTaxFree": 1500,
+        "image": "images/products/chaoriya-gran-matcha/pack-1.webp",
+        "swatchImage": "images/products/chaoriya-gran-matcha/pack-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "chaoriya-gran-assortment",
+    "brand": "岡田謹製 茶織屋",
+    "name": "Gran 巧克力脆片綜合盒",
+    "jpName": "グランアソート",
+    "type": "綜合禮盒",
+    "regions": [
+      "東京",
+      "機場"
+    ],
+    "tags": [
+      "福岡機場國際線可買",
+      "適合送禮"
+    ],
+    "specs": [
+      {
+        "label": "營業時間",
+        "value": "東京ギフトパレット店 平日 9:30～20:30／假日 9:00～20:30（依門市而異）"
+      }
+    ],
+    "description": "焙茶與抹茶兩種 Gran 巧克力脆片一盒入手，適合當伴手禮。",
+    "priceJpyTaxIn": 3240,
+    "priceJpyTaxFree": 3000,
+    "seriesImage": "images/products/chaoriya-gran-assortment/main.webp",
+    "seriesImageFit": "cover",
+    "sourceUrl": "https://chaoriya.jp/#products",
+    "stores": [
+      {
+        "id": "chaoriya-gp",
+        "name": "茶織屋 東京站 東京ギフトパレット店",
+        "mapQuery": "岡田謹製茶織屋 東京ギフトパレット",
+        "region": "東京"
+      },
+      {
+        "id": "chaoriya-fuk",
+        "name": "福岡機場 國際線 3F 免稅店（出境後）",
+        "mapQuery": "福岡空港 国際線旅客ターミナル 免税店",
+        "region": "機場"
+      }
+    ],
+    "shades": [
+      {
+        "name": "12 片裝",
+        "shortName": "12 片",
+        "jpName": "12枚入",
+        "priceJpyTaxIn": 3240,
+        "priceJpyTaxFree": 3000,
+        "image": "images/products/chaoriya-gran-assortment/pack-1.webp",
+        "swatchImage": "images/products/chaoriya-gran-assortment/pack-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "chaoriya-pai-sando-houjicha",
+    "brand": "岡田謹製 茶織屋",
+    "name": "焙茶派夾心",
+    "jpName": "パイサンドほうじ茶",
+    "type": "烘焙點心",
+    "regions": [
+      "東京",
+      "機場"
+    ],
+    "tags": [
+      "福岡機場國際線可買"
+    ],
+    "specs": [
+      {
+        "label": "營業時間",
+        "value": "東京ギフトパレット店 平日 9:30～20:30／假日 9:00～20:30（依門市而異）"
+      }
+    ],
+    "description": "裹上佛羅倫汀粉、烤得酥香的派皮，一個個手擠入含京都產茶葉（佔焙茶的 70%）的焙茶奶油霜，滿口濃郁茶香。",
+    "priceJpyTaxIn": 1620,
+    "priceJpyTaxFree": 1500,
+    "seriesImage": "images/products/chaoriya-pai-sando-houjicha/main.webp",
+    "seriesImageFit": "cover",
+    "sourceUrl": "https://chaoriya.jp/#products",
+    "stores": [
+      {
+        "id": "chaoriya-gp",
+        "name": "茶織屋 東京站 東京ギフトパレット店",
+        "mapQuery": "岡田謹製茶織屋 東京ギフトパレット",
+        "region": "東京"
+      },
+      {
+        "id": "chaoriya-fuk",
+        "name": "福岡機場 國際線 3F 免稅店（出境後）",
+        "mapQuery": "福岡空港 国際線旅客ターミナル 免税店",
+        "region": "機場"
+      }
+    ],
+    "shades": [
+      {
+        "name": "4 入裝",
+        "shortName": "4 入",
+        "jpName": "4個入",
+        "priceJpyTaxIn": 1620,
+        "priceJpyTaxFree": 1500,
+        "image": "images/products/chaoriya-pai-sando-houjicha/pack-1.webp",
+        "swatchImage": "images/products/chaoriya-pai-sando-houjicha/pack-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "chaoriya-melonpan-matchaspecial",
+    "brand": "岡田謹製 茶織屋",
+    "name": "抹茶控菠蘿麵包",
+    "jpName": "メロンパン 抹茶づくし",
+    "type": "麵包・蛋糕",
+    "regions": [
+      "東京"
+    ],
+    "tags": [
+      "東京車站限定",
+      "每日限量"
+    ],
+    "specs": [
+      {
+        "label": "販售時間",
+        "value": "開店時、17:00 起兩梯次"
+      },
+      {
+        "label": "備註",
+        "value": "成田機場國際線催事不販售"
+      }
+    ],
+    "description": "從餅乾外皮、麵包體到內餡全是抹茶。烤得香軟的麵包裡包著用日本國產抹茶製成的濃郁滑順抹茶奶油。",
+    "priceJpyTaxIn": 486,
+    "priceJpyTaxFree": 450,
+    "seriesImage": "images/products/chaoriya-melonpan-matchaspecial/main.webp",
+    "seriesImageFit": "cover",
+    "sourceUrl": "https://chaoriya.jp/#products",
+    "stores": [
+      {
+        "id": "chaoriya-gp",
+        "name": "茶織屋 東京站 東京ギフトパレット店",
+        "mapQuery": "岡田謹製茶織屋 東京ギフトパレット",
+        "region": "東京"
+      }
+    ],
+    "shades": [
+      {
+        "name": "1 個",
+        "shortName": "1 個",
+        "jpName": "1個",
+        "priceJpyTaxIn": 486,
+        "priceJpyTaxFree": 450,
+        "image": "images/products/chaoriya-melonpan-matchaspecial/photo.webp",
+        "swatchImage": "images/products/chaoriya-melonpan-matchaspecial/photo.webp"
+      }
+    ]
   }
 ]
