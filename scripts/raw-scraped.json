@@ -1,83 +1,5 @@
 [
   {
-    "id": "canmake-nail-oil",
-    "brand": "CANMAKE",
-    "line": "Make me Happy",
-    "jpName": "Make me Happy ネイルオイル",
-    "jpTitle": "ネイルオイル",
-    "jpDescription": "爪・甘皮を保湿する　フレグランスネイルオイル\nどこでも気軽に塗れるポケットサイズのネイルオイルです。\n高保湿なオイルが爪・甘皮にうるおい・ツヤを与え、乾燥を防ぎます。\nべたつきにくいサラッとしたテクスチャーです。\nハイポニキウムにも塗りやすい滴下チューブタイプを採用しました。\nハイポニキウムとは、爪の裏の指先をつないでいる部分のことを指し、ここを保湿することで爪を健やかに保ちます。\n💗 ハイポニキウムにも塗りやすい滴下チューブタイプ\n爪を健やかに保つ成分としてケラチン※を配合\n※イソステアロイル加水分解ケラチン（羊毛）\nトリートメント成分として6種の植物オイル配合\nホホバ種子油・バオバブ種子油・アーモンド油・オリーブ果実油・ツバキ種子油・ヒマワリ種子油",
-    "priceJpyTaxIn": 770,
-    "priceJpyTaxFree": 700,
-    "seriesImage": "images/products/canmake-nail-oil/main.jpg",
-    "detailImages": [
-      "images/products/canmake-nail-oil/detail-1.jpg"
-    ],
-    "sourceUrl": "https://www.canmake.com/item/detail/nail-oil/",
-    "scrapedAt": "2026-12-12T16:00:09.847Z",
-    "shades": [
-      {
-        "code": null,
-        "nameEn": "aromatic herbal",
-        "jpName": "アロマティックハーバル",
-        "jpCatch": "フレッシュなハーバルの香り",
-        "jpNotes": "マンダリン/ローズマリー/シダーウッド",
-        "enText": "A fresh herbal scent,\nMandarin / Rosemary / Cedar wood",
-        "jpRemark": "※一部店舗での販売商品です。",
-        "isNew": false,
-        "image": "images/products/canmake-nail-oil/variant-1.jpg",
-        "extraImages": [
-          "images/products/canmake-nail-oil/variant-1-2.jpg"
-        ],
-        "swatchImage": "images/products/canmake-nail-oil/swatch-1.jpg"
-      },
-      {
-        "code": null,
-        "nameEn": "bergamot jasmine",
-        "jpName": "ベルガモットジャスミン",
-        "jpCatch": "爽やかな柑橘と甘い花々の香り",
-        "jpNotes": "ベルガモット、リーフ、アップル、ペアー/ジャスミン、ミュゲ、オゾン/ムスク、アンバー、ウッディ",
-        "enText": "The fragrance of invigorating citrus fruit and sweet flowers.\nBergamot, leaf, apple, pear / Jasmine, lily of the valley, ozone / Musk, amber, woody",
-        "jpRemark": "※一部店舗での販売商品です。",
-        "isNew": false,
-        "image": "images/products/canmake-nail-oil/variant-2.jpg",
-        "extraImages": [
-          "images/products/canmake-nail-oil/variant-2-2.jpg"
-        ],
-        "swatchImage": "images/products/canmake-nail-oil/swatch-2.jpg"
-      },
-      {
-        "code": null,
-        "nameEn": "momo oolong",
-        "jpName": "ももウーロン",
-        "jpCatch": "白桃烏龍茶の香り",
-        "jpNotes": "ピーチ、レモン、ライチ/烏龍茶、ローズ、ゼラニウム、ジャスミン/ムスク",
-        "enText": "The aroma of white peach oolong tea.\nPeach, lemon, lychee / Oolong tea, rose, geranium, jasmine / Musk",
-        "jpRemark": "※一部店舗での販売商品です。",
-        "isNew": false,
-        "image": "images/products/canmake-nail-oil/variant-3.jpg",
-        "extraImages": [
-          "images/products/canmake-nail-oil/variant-3-2.jpg"
-        ],
-        "swatchImage": "images/products/canmake-nail-oil/swatch-3.jpg"
-      },
-      {
-        "code": null,
-        "nameEn": "muscat darjeeling",
-        "jpName": "マスカットダージリン",
-        "jpCatch": "透明感あふれるマスカットティーの香り",
-        "jpNotes": "シャルドネ、レモン/ダージリンティー、ローズウォーター/ムスク、アンバー",
-        "enText": "The radiantly translucent fragrance of muscat tea.\nChardonnay, lemon / Darjeeling tea, rose water / Musk, amber",
-        "jpRemark": "※一部店舗での販売商品です。",
-        "isNew": true,
-        "image": "images/products/canmake-nail-oil/variant-4.jpg",
-        "extraImages": [
-          "images/products/canmake-nail-oil/variant-4-2.jpg"
-        ],
-        "swatchImage": "images/products/canmake-nail-oil/swatch-4.jpg"
-      }
-    ]
-  },
-  {
     "id": "bruleemerize-buttergallet",
     "brand": "Brulee Merize",
     "jpTitle": "ブリュレバターガレット",
@@ -474,5 +396,711 @@
     },
     "sourceUrl": "https://www.bruleemerize.jp/#gift",
     "scrapedAt": "2026-12-12T16:26:27.035Z"
+  },
+  {
+    "id": "canmake-nail-oil",
+    "brand": "CANMAKE",
+    "line": "Make me Happy",
+    "jpName": "Make me Happy ネイルオイル",
+    "jpTitle": "ネイルオイル",
+    "jpDescription": "爪・甘皮を保湿する　フレグランスネイルオイル\nどこでも気軽に塗れるポケットサイズのネイルオイルです。\n高保湿なオイルが爪・甘皮にうるおい・ツヤを与え、乾燥を防ぎます。\nべたつきにくいサラッとしたテクスチャーです。\nハイポニキウムにも塗りやすい滴下チューブタイプを採用しました。\nハイポニキウムとは、爪の裏の指先をつないでいる部分のことを指し、ここを保湿することで爪を健やかに保ちます。\n💗 ハイポニキウムにも塗りやすい滴下チューブタイプ\n爪を健やかに保つ成分としてケラチン※を配合\n※イソステアロイル加水分解ケラチン（羊毛）\nトリートメント成分として6種の植物オイル配合\nホホバ種子油・バオバブ種子油・アーモンド油・オリーブ果実油・ツバキ種子油・ヒマワリ種子油",
+    "priceJpyTaxIn": 770,
+    "priceJpyTaxFree": 700,
+    "seriesImage": "images/products/canmake-nail-oil/main.webp",
+    "detailImages": [
+      "images/products/canmake-nail-oil/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/nail-oil/",
+    "scrapedAt": "2026-12-12T16:46:49.345Z",
+    "shades": [
+      {
+        "code": null,
+        "nameEn": "aromatic herbal",
+        "jpName": "アロマティックハーバル",
+        "jpCatch": "フレッシュなハーバルの香り",
+        "jpNotes": "マンダリン/ローズマリー/シダーウッド",
+        "enText": "A fresh herbal scent,\nMandarin / Rosemary / Cedar wood",
+        "jpRemark": "※一部店舗での販売商品です。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-nail-oil/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-nail-oil/variant-1-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-nail-oil/swatch-1.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "bergamot jasmine",
+        "jpName": "ベルガモットジャスミン",
+        "jpCatch": "爽やかな柑橘と甘い花々の香り",
+        "jpNotes": "ベルガモット、リーフ、アップル、ペアー/ジャスミン、ミュゲ、オゾン/ムスク、アンバー、ウッディ",
+        "enText": "The fragrance of invigorating citrus fruit and sweet flowers.\nBergamot, leaf, apple, pear / Jasmine, lily of the valley, ozone / Musk, amber, woody",
+        "jpRemark": "※一部店舗での販売商品です。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-nail-oil/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-nail-oil/variant-2-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-nail-oil/swatch-2.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "momo oolong",
+        "jpName": "ももウーロン",
+        "jpCatch": "白桃烏龍茶の香り",
+        "jpNotes": "ピーチ、レモン、ライチ/烏龍茶、ローズ、ゼラニウム、ジャスミン/ムスク",
+        "enText": "The aroma of white peach oolong tea.\nPeach, lemon, lychee / Oolong tea, rose, geranium, jasmine / Musk",
+        "jpRemark": "※一部店舗での販売商品です。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-nail-oil/variant-3.webp",
+        "extraImages": [
+          "images/products/canmake-nail-oil/variant-3-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-nail-oil/swatch-3.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "muscat darjeeling",
+        "jpName": "マスカットダージリン",
+        "jpCatch": "透明感あふれるマスカットティーの香り",
+        "jpNotes": "シャルドネ、レモン/ダージリンティー、ローズウォーター/ムスク、アンバー",
+        "enText": "The radiantly translucent fragrance of muscat tea.\nChardonnay, lemon / Darjeeling tea, rose water / Musk, amber",
+        "jpRemark": "※一部店舗での販売商品です。",
+        "isNew": true,
+        "isLimited": false,
+        "image": "images/products/canmake-nail-oil/variant-4.webp",
+        "extraImages": [
+          "images/products/canmake-nail-oil/variant-4-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-nail-oil/swatch-4.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-powder-cheeks",
+    "brand": "CANMAKE",
+    "line": "チーク",
+    "jpName": "チーク パウダーチークス",
+    "jpTitle": "パウダーチークス",
+    "jpDescription": "クリアな発色でしっとり溶け込むようなツヤ感単色チーク\n♥使うたびにキュンとしちゃうハートデザイン\n・オイルインベース処方で密着力が高く、発色長持ち\n・ムラになりにくいクリアな発色でパール感のあるツヤ肌仕上がり\n♥毛量たっぷりふわふわブラシ付",
+    "priceJpyTaxIn": 660,
+    "priceJpyTaxFree": 600,
+    "seriesImage": "images/products/canmake-powder-cheeks/main.webp",
+    "detailImages": [
+      "images/products/canmake-powder-cheeks/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/powder-cheeks/",
+    "scrapedAt": "2026-12-12T16:46:57.831Z",
+    "shades": [
+      {
+        "code": "BCC-22034_20240415_BL_01_01",
+        "nameEn": "[P01]Powerful Pink",
+        "jpName": "元気な印象の王道ピンク",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A classic pink for a cheerful impression.",
+        "jpRemark": "※パール・ラメ配合色",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-powder-cheeks/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-powder-cheeks/variant-1-2.webp",
+          "images/products/canmake-powder-cheeks/variant-1-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-powder-cheeks/swatch-1.webp"
+      },
+      {
+        "code": "BCC-22034_20240415_BL_01_02",
+        "nameEn": "[P02]Little Shy Pink",
+        "jpName": "可憐な雰囲気の清楚なピンク",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A neat, feminine pink.",
+        "jpRemark": "※パール・ラメ配合色",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-powder-cheeks/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-powder-cheeks/variant-2-2.webp",
+          "images/products/canmake-powder-cheeks/variant-2-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-powder-cheeks/swatch-2.webp"
+      },
+      {
+        "code": "BCC-22034_20240415_BL_01_03",
+        "nameEn": "[P03]Cheerful Peach",
+        "jpName": "多幸感あふれるピーチコーラル",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A positively euphoric coral peach.",
+        "jpRemark": "※パール・ラメ配合色",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-powder-cheeks/variant-3.webp",
+        "extraImages": [
+          "images/products/canmake-powder-cheeks/variant-3-2.webp",
+          "images/products/canmake-powder-cheeks/variant-3-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-powder-cheeks/swatch-3.webp"
+      },
+      {
+        "code": "BCC-22034_20240415_BL_01_05",
+        "nameEn": "[P05]Classy Mauve Pink",
+        "jpName": "上品さとかわいさをあわせ持つモーヴピンク",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A mauve pink that combines sophistication with prettiness.",
+        "jpRemark": "※パール・ラメ配合色",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-powder-cheeks/variant-4.webp",
+        "extraImages": [
+          "images/products/canmake-powder-cheeks/variant-4-2.webp",
+          "images/products/canmake-powder-cheeks/variant-4-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-powder-cheeks/swatch-4.webp"
+      },
+      {
+        "code": "BCC-22034_20240415_BL_01_06",
+        "nameEn": " [P40thx]Cutie Berry",
+        "jpName": "みんなで選んだ40周年カラー！",
+        "jpCatch": "キュンと甘い♡かわいさ抜群のベリーピンク",
+        "jpNotes": "",
+        "enText": "Heart-stoppingly sweet ♡ An incredibly adorable berry pink.",
+        "jpRemark": "※パール・ラメ配合色",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-powder-cheeks/variant-5.webp",
+        "extraImages": [
+          "images/products/canmake-powder-cheeks/variant-5-2.webp",
+          "images/products/canmake-powder-cheeks/variant-5-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-powder-cheeks/swatch-5.webp"
+      },
+      {
+        "code": "BCC-22034_20240415_BL_01_07",
+        "nameEn": "[P06] Juicy Coral",
+        "jpName": "じゅんわり、ほてったようなレッドコーラル",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A red coral that brings a fiery flush to your cheeks.",
+        "jpRemark": "※パール・ラメ配合色",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-powder-cheeks/variant-6.webp",
+        "extraImages": [
+          "images/products/canmake-powder-cheeks/variant-6-2.webp",
+          "images/products/canmake-powder-cheeks/variant-6-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-powder-cheeks/swatch-6.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-glow-fleur-cheeks",
+    "brand": "CANMAKE",
+    "line": "チーク",
+    "jpName": "チーク グロウフルールチークス",
+    "jpTitle": "グロウフルールチークス",
+    "jpDescription": "しっとり密着＆透明感あふれるツヤ感チーク\n♥みずみずしく華やかな花びらのように、ハッピー感のある笑顔がかわいく咲く\n・パウダーなのに粉っぽくならず、とろけるようにやわらかくお肌に密着\n・透明感のあるツヤが、かわいらしい印象に見せてくれます\n♥毛量たっぷり！ふわふわブラシ付\n※各色順次リニューアル\n♥ソフトフォーカス効果パウダー配合\n・毛穴を目立ちにくくし、透明感のある美肌に\n♥美容保湿成分配合\n♥お肌のことを考えた処方\n紫外線吸収剤・香料・アルコール　フリー",
+    "priceJpyTaxIn": 880,
+    "priceJpyTaxFree": 800,
+    "seriesImage": "images/products/canmake-glow-fleur-cheeks/main.webp",
+    "detailImages": [
+      "images/products/canmake-glow-fleur-cheeks/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/glow-fleur-cheeks/",
+    "scrapedAt": "2026-12-12T16:47:08.218Z",
+    "shades": [
+      {
+        "code": "BCC-22034_20190130_BL_03_01",
+        "nameEn": "[01]Peach Fleur",
+        "jpName": "ほんのりピンク寄りのピーチ系",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A beige-pink that provides a pinkish tint. For cheeks like the petals of a flower\n\n*Shades will be updated as needed in due course",
+        "jpRemark": "※パール・ラメ配合色",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-glow-fleur-cheeks/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-glow-fleur-cheeks/variant-1-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-glow-fleur-cheeks/swatch-1.webp"
+      },
+      {
+        "code": "BCC-22034_20190130_BL_03_02",
+        "nameEn": "[02]Apricot Fleur",
+        "jpName": "透け感のある血色系コーラル",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A coral that provides a gradual flush that will suit everyone. Healthy!\n\n*Shades will be updated as needed in due course",
+        "jpRemark": "※パール・ラメ配合色",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-glow-fleur-cheeks/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-glow-fleur-cheeks/variant-2-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-glow-fleur-cheeks/swatch-2.webp"
+      },
+      {
+        "code": "BCC-22034_20190130_BL_03_14",
+        "nameEn": "[17]Strawberry Milk Fleur",
+        "jpName": "多幸感いっぱいのピュアなピンク",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A blissfully pure pink.\n\n*Shades will be updated as needed in due course",
+        "jpRemark": "※パール・ラメ配合色",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-glow-fleur-cheeks/variant-3.webp",
+        "extraImages": [
+          "images/products/canmake-glow-fleur-cheeks/variant-3-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-glow-fleur-cheeks/swatch-3.webp"
+      },
+      {
+        "code": "BCC-22034_20190130_BL_03_14",
+        "nameEn": "[18]Peach Whip Fleur",
+        "jpName": "やわらかなミルキーコーラル",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A soft milky coral.",
+        "jpRemark": "※パール・ラメ配合色",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-glow-fleur-cheeks/variant-4.webp",
+        "extraImages": [
+          "images/products/canmake-glow-fleur-cheeks/variant-4-2.webp",
+          "images/products/canmake-glow-fleur-cheeks/variant-4-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-glow-fleur-cheeks/swatch-4.webp"
+      },
+      {
+        "code": "BCC-22034_20190130_BL_03_16",
+        "nameEn": "[19]Sakurambo Soda Fleur",
+        "jpName": "透明感あふれるチェリーピンク",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A radiantly translucent cherry pink.",
+        "jpRemark": "※パール・ラメ配合色",
+        "isNew": true,
+        "isLimited": false,
+        "image": "images/products/canmake-glow-fleur-cheeks/variant-5.webp",
+        "extraImages": [
+          "images/products/canmake-glow-fleur-cheeks/variant-5-2.webp",
+          "images/products/canmake-glow-fleur-cheeks/variant-5-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-glow-fleur-cheeks/swatch-5.webp"
+      },
+      {
+        "code": "BCC-22034_20190130_BL_03_17",
+        "nameEn": "[20]Vanilla Rose Fleur",
+        "jpName": "抜け感のある低彩度ピンク",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "An understated low-intensity pink.",
+        "jpRemark": "※2026年8月下旬ロフト先行発売予定\n※2026年9月下旬発売予定\n※パール・ラメ配合色",
+        "isNew": true,
+        "isLimited": false,
+        "image": "images/products/canmake-glow-fleur-cheeks/variant-6.webp",
+        "extraImages": [
+          "images/products/canmake-glow-fleur-cheeks/variant-6-2.webp",
+          "images/products/canmake-glow-fleur-cheeks/variant-6-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-glow-fleur-cheeks/swatch-6.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-cream-cheek-pearl-type",
+    "brand": "CANMAKE",
+    "line": "チーク",
+    "jpName": "チーク クリームチーク(パールタイプ)",
+    "jpTitle": "クリームチーク(パールタイプ)",
+    "jpDescription": "うるっと艶やかな仕上がりになる、\n“むにゅっと”質感の生チーク♥\n♥ツヤ感のある仕上がりになるパールタイプのクリームチーク\n・パールを高配合しているので、濡れたようなツヤ仕上げ\n・“むにゅっと”した質感で、お肌にぴたっと密着\n・塗るとサラッとした仕上がりで長時間ヨレにくい\n♥水・汗・皮脂・こすれに強い",
+    "priceJpyTaxIn": 638,
+    "priceJpyTaxFree": 580,
+    "seriesImage": "images/products/canmake-cream-cheek-pearl-type/main.webp",
+    "detailImages": [],
+    "sourceUrl": "https://www.canmake.com/item/detail/cream-cheek-pearl-type/",
+    "scrapedAt": "2026-12-12T16:47:15.179Z",
+    "shades": [
+      {
+        "code": "BCC-22034_20210604_BL_01_01",
+        "nameEn": "[P01]Peach Dazzle",
+        "jpName": "上気したような血色が自然に生まれるピンクコーラル",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "Pink coral creates a natural-looking glow, as though you’re blushing",
+        "jpRemark": "※パール・ラメ配合色\n※充填時に入った気泡が点や線状に黒く見えることがありますが、品質上問題はございません\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-cream-cheek-pearl-type/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-cream-cheek-pearl-type/variant-1-2.webp",
+          "images/products/canmake-cream-cheek-pearl-type/variant-1-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-cream-cheek-pearl-type/swatch-1.webp"
+      },
+      {
+        "code": "BCC-22034_20210604_BL_01_05",
+        "nameEn": "[P05]Pale Lilac",
+        "jpName": "透けるようなピュアな頬を演出するピンクラベンダー",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A pinkish-lavender that creates pure, translucent-looking cheeks",
+        "jpRemark": "※パール・ラメ配合色\n※充填時に入った気泡が点や線状に黒く見えることがありますが、品質上問題はございません\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-cream-cheek-pearl-type/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-cream-cheek-pearl-type/variant-2-2.webp",
+          "images/products/canmake-cream-cheek-pearl-type/variant-2-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-cream-cheek-pearl-type/swatch-2.webp"
+      },
+      {
+        "code": "BCC-22034_20210604_BL_01_06",
+        "nameEn": "[P06]Sweet Coral",
+        "jpName": "やわらかい血色感を叶えるまろやかなピーチピンク",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A mellow peachy pink that creates a soft rosy luminosity",
+        "jpRemark": "※パール・ラメ配合色\n※充填時に入った気泡が点や線状に黒く見えることがありますが、品質上問題はございません\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-cream-cheek-pearl-type/variant-3.webp",
+        "extraImages": [
+          "images/products/canmake-cream-cheek-pearl-type/variant-3-2.webp",
+          "images/products/canmake-cream-cheek-pearl-type/variant-3-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-cream-cheek-pearl-type/swatch-3.webp"
+      },
+      {
+        "code": "BCC-22034_20210604_BL_01_07",
+        "nameEn": "[P07]Strawberry Candy",
+        "jpName": "きゅるんと甘い頬に仕上がるストロベリーピンク",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A strawberry pink for sweet cheeks that will turn heads.",
+        "jpRemark": "※2026年7月下旬先行発売予定\n※2026年10月以降定番導入予定\n\n※パール・ラメ配合色\n※充填時に入った気泡が点や線状に黒く見えることがありますが、品質上問題はございません\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-cream-cheek-pearl-type/variant-4.webp",
+        "extraImages": [
+          "images/products/canmake-cream-cheek-pearl-type/variant-4-2.webp",
+          "images/products/canmake-cream-cheek-pearl-type/variant-4-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-cream-cheek-pearl-type/swatch-4.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-cream-cheek",
+    "brand": "CANMAKE",
+    "line": "チーク",
+    "jpName": "チーク クリームチーク",
+    "jpTitle": "クリームチーク",
+    "jpDescription": "塗った瞬間サラサラに変化するクリームジェルタイプチーク\n♥頬にのせた瞬間すっと溶け込んで、お肌の内側からにじみ出るように発色\n・頬が自然に紅潮したような仕上がりに\n♥エモリエント成分配合",
+    "priceJpyTaxIn": 638,
+    "priceJpyTaxFree": 580,
+    "seriesImage": "images/products/canmake-cream-cheek/main.webp",
+    "detailImages": [
+      "images/products/canmake-cream-cheek/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/cream-cheek/",
+    "scrapedAt": "2026-12-12T16:47:26.325Z",
+    "shades": [
+      {
+        "code": "BCC-22034_20190130_BL_01_01",
+        "nameEn": "[05]Sweet Apricot",
+        "jpName": "パッと元気な表情を演出するアプリコットオレンジ",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "An apricot orange that will give you the impression of a cute, free girl. Increase your impishness?!",
+        "jpRemark": "※パール・ラメ配合色",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-cream-cheek/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-cream-cheek/variant-1-2.webp",
+          "images/products/canmake-cream-cheek/variant-1-3.webp",
+          "images/products/canmake-cream-cheek/variant-1-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-cream-cheek/swatch-1.webp"
+      },
+      {
+        "code": "BCC-22034_20190130_BL_01_04",
+        "nameEn": "[16]Almond Terracotta",
+        "jpName": "大人な血色感のレンガ色",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "Brick red, for a more sophisticated rosy glow.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-cream-cheek/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-cream-cheek/variant-2-2.webp",
+          "images/products/canmake-cream-cheek/variant-2-3.webp",
+          "images/products/canmake-cream-cheek/variant-2-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-cream-cheek/swatch-2.webp"
+      },
+      {
+        "code": "BCC-22034_20190130_BL_01_14",
+        "nameEn": "[21]Tangerine Tea",
+        "jpName": "まろやかやさしげコーラルベージュ",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "Mellow, gentle coral beige.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-cream-cheek/variant-3.webp",
+        "extraImages": [
+          "images/products/canmake-cream-cheek/variant-3-2.webp",
+          "images/products/canmake-cream-cheek/variant-3-3.webp",
+          "images/products/canmake-cream-cheek/variant-3-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-cream-cheek/swatch-3.webp"
+      },
+      {
+        "code": "BCC-22034_20190130_BL_01_16",
+        "nameEn": "[23]Cupid Pink",
+        "jpName": "ふんわり儚げなミルキーピンク",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A soft, delicate milky pink",
+        "jpRemark": "",
+        "isNew": true,
+        "isLimited": false,
+        "image": "images/products/canmake-cream-cheek/variant-4.webp",
+        "extraImages": [
+          "images/products/canmake-cream-cheek/variant-4-2.webp",
+          "images/products/canmake-cream-cheek/variant-4-3.webp",
+          "images/products/canmake-cream-cheek/variant-4-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-cream-cheek/swatch-4.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "[24]Peach Mousse",
+        "jpName": "ウブで愛らしいミルキーピーチ",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "An adorably innocent-looking milky peach.",
+        "jpRemark": "",
+        "isNew": true,
+        "isLimited": false,
+        "image": "images/products/canmake-cream-cheek/variant-5.webp",
+        "extraImages": [
+          "images/products/canmake-cream-cheek/variant-5-2.webp",
+          "images/products/canmake-cream-cheek/variant-5-3.webp",
+          "images/products/canmake-cream-cheek/variant-5-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-cream-cheek/swatch-5.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "[25]Sakurambo Whip",
+        "jpName": "ほんのり甘くて上品なチェリーピンク",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A sophisticated cherry pink with a hint of sweetness.",
+        "jpRemark": "※2026年2月下旬先行発売予定\n※2026年7月以降定番導入予定",
+        "isNew": true,
+        "isLimited": false,
+        "image": "images/products/canmake-cream-cheek/variant-6.webp",
+        "extraImages": [
+          "images/products/canmake-cream-cheek/variant-6-2.webp",
+          "images/products/canmake-cream-cheek/variant-6-3.webp",
+          "images/products/canmake-cream-cheek/variant-6-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-cream-cheek/swatch-6.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-glow-fleur-cheeks-blend-type",
+    "brand": "CANMAKE",
+    "line": "チーク",
+    "jpName": "チーク グロウフルールチークス(ブレンドタイプ)",
+    "jpTitle": "グロウフルールチークス(ブレンドタイプ)",
+    "jpDescription": "“発光ツヤ×透けマット”が1つに\n混ぜ方次第で自分好みの仕上がりを作れる4色チーク\n♥透け感のあるマットと繊細パール、2つの質感をブレンドして\n肌に溶け込むような透けツヤ発色を楽しめる\n・しっとりなめらかなパウダーで、粉飛びしにくく、肌に密着\n♥毛量たっぷり！ふわふわブラシ付",
+    "priceJpyTaxIn": 880,
+    "priceJpyTaxFree": 800,
+    "seriesImage": "images/products/canmake-glow-fleur-cheeks-blend-type/main.webp",
+    "detailImages": [
+      "images/products/canmake-glow-fleur-cheeks-blend-type/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/glow-fleur-cheeks-blend-type/",
+    "scrapedAt": "2026-12-12T16:47:31.555Z",
+    "shades": [
+      {
+        "code": "BCC-22034_20220414_BL_01_01",
+        "nameEn": " [B01]Cotton Coral",
+        "jpName": "やわらかな可憐さを秘めたコーラル",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A soft and dainty coral.",
+        "jpRemark": "※パール・ラメ配合色",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-glow-fleur-cheeks-blend-type/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-glow-fleur-cheeks-blend-type/variant-1-2.webp",
+          "images/products/canmake-glow-fleur-cheeks-blend-type/variant-1-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-glow-fleur-cheeks-blend-type/swatch-1.webp"
+      },
+      {
+        "code": "BCC-22034_20220414_BL_01_02",
+        "nameEn": "[B02]Rose Ballerina",
+        "jpName": "色っぽい温度感になりすますローズピンク",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A rose pink that helps you to assume a sexy, highly passionate air.",
+        "jpRemark": "※パール・ラメ配合色",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-glow-fleur-cheeks-blend-type/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-glow-fleur-cheeks-blend-type/variant-2-2.webp",
+          "images/products/canmake-glow-fleur-cheeks-blend-type/variant-2-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-glow-fleur-cheeks-blend-type/swatch-2.webp"
+      },
+      {
+        "code": "BCC-22034_20220414_BL_01_03",
+        "nameEn": "[B03]Lavender Dream",
+        "jpName": "儚い雰囲気を生み出す幻想的なラベンダー",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A magical lavender that conjures up an ethereal air.",
+        "jpRemark": "※パール・ラメ配合色",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-glow-fleur-cheeks-blend-type/variant-3.webp",
+        "extraImages": [
+          "images/products/canmake-glow-fleur-cheeks-blend-type/variant-3-2.webp",
+          "images/products/canmake-glow-fleur-cheeks-blend-type/variant-3-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-glow-fleur-cheeks-blend-type/swatch-3.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-cream-cheek-clear-type",
+    "brand": "CANMAKE",
+    "line": "チーク",
+    "jpName": "チーク クリームチーク(クリアタイプ)",
+    "jpTitle": "クリームチーク(クリアタイプ)",
+    "jpDescription": "ツヤツヤ血色ほっぺに仕上がる\nとろけるクリームチーク\n♥うるおいたっぷりで、質感サラサラ\n・頬にのせた瞬間すっと溶け込んで、お肌の内側からにじみ出るように発色\n・頬が自然に紅潮したような仕上がりに\n♥リップとしても使える透明タイプ\n♥エモリエント成分配合",
+    "priceJpyTaxIn": 638,
+    "priceJpyTaxFree": 580,
+    "seriesImage": "images/products/canmake-cream-cheek-clear-type/main.webp",
+    "detailImages": [
+      "images/products/canmake-cream-cheek-clear-type/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/cream-cheek-clear-type/",
+    "scrapedAt": "2026-12-12T16:47:37.425Z",
+    "shades": [
+      {
+        "code": "BCC-22034_20210616_BL_01_01",
+        "nameEn": "[CL01]Clear Red Heart",
+        "jpName": "まるで本当にほっぺを赤らめたようなキュートな血色感",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A clear red just like your natural complexion when suffused with color. Recreate that happy, just-woken complexion ♥",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-cream-cheek-clear-type/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-cream-cheek-clear-type/variant-1-2.webp",
+          "images/products/canmake-cream-cheek-clear-type/variant-1-3.webp",
+          "images/products/canmake-cream-cheek-clear-type/variant-1-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-cream-cheek-clear-type/swatch-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-gradation-cheeks",
+    "brand": "CANMAKE",
+    "line": "チーク",
+    "jpName": "チーク グラデーションチークス",
+    "jpTitle": "グラデーションチークス",
+    "jpDescription": "簡単にグラデーション!\nふんわり血色感チークと上品ツヤのハイライトがこの1つで♡\n♥チーク&ハイライトのグラデーション\n・ふんわりなめらかな軽いパウダーで、きめ細かくフィットし色ツヤ長時間キープ\n・つきすぎやムラになりくく、自然にぼかせる\n【チーク】\nふんわり血色感を与えるチークカラー\n【ハイライト】\n透明感と立体感を与えるハイライトカラー　繊細なパール配合\n♥美容保湿成分配合\n♥乾燥しにくい",
+    "priceJpyTaxIn": 990,
+    "priceJpyTaxFree": 900,
+    "seriesImage": "images/products/canmake-gradation-cheeks/main.webp",
+    "detailImages": [
+      "images/products/canmake-gradation-cheeks/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/gradation-cheeks/",
+    "scrapedAt": "2026-12-12T16:47:50.621Z",
+    "shades": [
+      {
+        "code": "BCC-22034_20260417_BL_01_01",
+        "nameEn": "[01]Berry Yogurt",
+        "jpName": "可憐な印象を宿す青みピンク",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "Bluish pinks that impart a dainty look.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-gradation-cheeks/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-gradation-cheeks/variant-1-2.webp",
+          "images/products/canmake-gradation-cheeks/variant-1-3.webp",
+          "images/products/canmake-gradation-cheeks/variant-1-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-gradation-cheeks/swatch-1.webp"
+      },
+      {
+        "code": "BCC-22034_20260417_BL_01_02",
+        "nameEn": "[02]Momo Milk Tea",
+        "jpName": "やわらかな印象のコーラル",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "Coral shades for a soft look",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-gradation-cheeks/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-gradation-cheeks/variant-2-2.webp",
+          "images/products/canmake-gradation-cheeks/variant-2-3.webp",
+          "images/products/canmake-gradation-cheeks/variant-2-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-gradation-cheeks/swatch-2.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "[03]Mellow Blossom",
+        "jpName": "愛らしい印象をまとうニュートラルピンク",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A neutral pink that endows you with an adorable look.",
+        "jpRemark": "※2026年12月下旬先行発売予定\n※2027年4月以降定番導入予定",
+        "isNew": true,
+        "isLimited": false,
+        "image": "images/products/canmake-gradation-cheeks/variant-3.webp",
+        "extraImages": [
+          "images/products/canmake-gradation-cheeks/variant-3-2.webp",
+          "images/products/canmake-gradation-cheeks/variant-3-3.webp",
+          "images/products/canmake-gradation-cheeks/variant-3-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-gradation-cheeks/swatch-3.webp"
+      }
+    ]
   }
 ]

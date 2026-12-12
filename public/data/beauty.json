@@ -8,7 +8,7 @@
     "description": "口袋尺寸的香氛指緣油，高保濕油質能滋潤指甲與甘皮、帶來光澤並預防乾燥，質地清爽不黏膩。採滴管軟管設計，連指尖下方的甲下皮也能輕鬆塗抹保養。添加角蛋白（羊毛來源）護甲，並調和荷荷芭油、猴麵包樹油、杏仁油、橄欖油、山茶花油、葵花籽油 6 種植物油。※官網註明僅部分門市販售。",
     "priceJpyTaxIn": 770,
     "priceJpyTaxFree": 700,
-    "seriesImage": "images/products/canmake-nail-oil/main.jpg",
+    "seriesImage": "images/products/canmake-nail-oil/main.webp",
     "sourceUrl": "https://www.canmake.com/item/detail/nail-oil/",
     "stores": [
       {
@@ -38,40 +38,595 @@
         "shortName": "芳香草本",
         "jpName": "アロマティックハーバル / aromatic herbal",
         "note": "清新草本香｜橘子・迷迭香・雪松木",
-        "image": "images/products/canmake-nail-oil/variant-1.jpg",
-        "swatchImage": "images/products/canmake-nail-oil/swatch-1.jpg",
-        "swatchHex": "#E4D6D3"
+        "image": "images/products/canmake-nail-oil/variant-1.webp",
+        "swatchImage": "images/products/canmake-nail-oil/swatch-1.webp",
+        "swatchHex": "#F2EFEE"
       },
       {
         "name": "佛手柑茉莉",
         "shortName": "佛手柑茉莉",
         "jpName": "ベルガモットジャスミン / bergamot jasmine",
         "note": "清爽柑橘與甜美花香｜佛手柑・綠葉・蘋果・西洋梨／茉莉・鈴蘭・海洋調／麝香・琥珀・木質調",
-        "image": "images/products/canmake-nail-oil/variant-2.jpg",
-        "swatchImage": "images/products/canmake-nail-oil/swatch-2.jpg",
-        "swatchHex": "#E8D9D4"
+        "image": "images/products/canmake-nail-oil/variant-2.webp",
+        "swatchImage": "images/products/canmake-nail-oil/swatch-2.webp",
+        "swatchHex": "#F2EFEE"
       },
       {
         "name": "蜜桃烏龍",
         "shortName": "蜜桃烏龍",
         "jpName": "ももウーロン / momo oolong",
         "note": "白桃烏龍茶香｜桃子・檸檬・荔枝／烏龍茶・玫瑰・天竺葵・茉莉／麝香",
-        "image": "images/products/canmake-nail-oil/variant-3.jpg",
-        "swatchImage": "images/products/canmake-nail-oil/swatch-3.jpg",
-        "swatchHex": "#E9D2CF"
+        "image": "images/products/canmake-nail-oil/variant-3.webp",
+        "swatchImage": "images/products/canmake-nail-oil/swatch-3.webp",
+        "swatchHex": "#F2EFEE"
       },
       {
         "name": "麝香葡萄大吉嶺",
         "shortName": "麝香葡萄紅茶",
         "jpName": "マスカットダージリン / muscat darjeeling",
         "note": "通透清新的麝香葡萄紅茶香｜夏多內・檸檬／大吉嶺紅茶・玫瑰水／麝香・琥珀",
-        "image": "images/products/canmake-nail-oil/variant-4.jpg",
-        "swatchImage": "images/products/canmake-nail-oil/swatch-4.jpg",
-        "swatchHex": "#E2D8D1"
+        "image": "images/products/canmake-nail-oil/variant-4.webp",
+        "swatchImage": "images/products/canmake-nail-oil/swatch-4.webp",
+        "swatchHex": "#F2EFEF"
       }
     ],
     "tags": [
       "部分門市販售"
+    ]
+  },
+  {
+    "id": "canmake-powder-cheeks",
+    "brand": "CANMAKE",
+    "name": "愛心單色腮紅 Powder Cheeks",
+    "jpName": "パウダーチークス",
+    "type": "頰彩",
+    "tags": [
+      "40週年紀念色"
+    ],
+    "specs": [
+      {
+        "label": "備註",
+        "value": "全色號含珠光・亮片"
+      }
+    ],
+    "description": "顯色清透、自然融入肌膚的光澤感單色腮紅，愛心造型每次用都心動。\n・含油基底配方，服貼度高、顯色持久\n・不易推不勻，打造帶珠光感的光澤肌\n・附毛量豐厚的蓬鬆刷具",
+    "priceJpyTaxIn": 660,
+    "priceJpyTaxFree": 600,
+    "seriesImage": "images/products/canmake-powder-cheeks/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/powder-cheeks/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "code": "P01",
+        "name": "元氣粉",
+        "jpName": "Powerful Pink｜元気な印象の王道ピンク",
+        "note": "元氣感十足的經典粉紅",
+        "image": "images/products/canmake-powder-cheeks/variant-1.webp",
+        "swatchImage": "images/products/canmake-powder-cheeks/swatch-1.webp",
+        "swatchHex": "#EE7A95"
+      },
+      {
+        "code": "P02",
+        "name": "害羞粉",
+        "jpName": "Little Shy Pink｜可憐な雰囲気の清楚なピンク",
+        "note": "楚楚可憐的清純粉",
+        "image": "images/products/canmake-powder-cheeks/variant-2.webp",
+        "swatchImage": "images/products/canmake-powder-cheeks/swatch-2.webp",
+        "swatchHex": "#F6BED8"
+      },
+      {
+        "code": "P03",
+        "name": "歡樂蜜桃",
+        "jpName": "Cheerful Peach｜多幸感あふれるピーチコーラル",
+        "note": "滿滿幸福感的蜜桃珊瑚",
+        "image": "images/products/canmake-powder-cheeks/variant-3.webp",
+        "swatchImage": "images/products/canmake-powder-cheeks/swatch-3.webp",
+        "swatchHex": "#F4A69C"
+      },
+      {
+        "code": "P05",
+        "name": "優雅藕粉",
+        "jpName": "Classy Mauve Pink｜上品さとかわいさをあわせ持つモーヴピンク",
+        "note": "兼具高雅與可愛的藕紫粉",
+        "image": "images/products/canmake-powder-cheeks/variant-4.webp",
+        "swatchImage": "images/products/canmake-powder-cheeks/swatch-4.webp",
+        "swatchHex": "#CE7C8C"
+      },
+      {
+        "code": "P40thx",
+        "name": "甜心莓果",
+        "jpName": "Cutie Berry｜みんなで選んだ40周年カラー！",
+        "note": "大家票選的 40 週年紀念色！甜美可愛的莓果粉",
+        "image": "images/products/canmake-powder-cheeks/variant-5.webp",
+        "swatchImage": "images/products/canmake-powder-cheeks/swatch-5.webp",
+        "swatchHex": "#E7849A"
+      },
+      {
+        "code": "P06",
+        "name": "多汁珊瑚",
+        "jpName": "Juicy Coral｜じゅんわり、ほてったようなレッドコーラル",
+        "note": "微醺般泛紅的紅珊瑚",
+        "image": "images/products/canmake-powder-cheeks/variant-6.webp",
+        "swatchImage": "images/products/canmake-powder-cheeks/swatch-6.webp",
+        "swatchHex": "#E57878"
+      }
+    ]
+  },
+  {
+    "id": "canmake-glow-fleur-cheeks",
+    "brand": "CANMAKE",
+    "name": "花瓣光澤腮紅 Glow Fleur Cheeks",
+    "jpName": "グロウフルールチークス",
+    "type": "頰彩",
+    "tags": [
+      "新色"
+    ],
+    "specs": [
+      {
+        "label": "備註",
+        "value": "全色號含珠光・亮片"
+      }
+    ],
+    "description": "服貼又充滿透明感的光澤腮紅，像水潤綻放的花瓣，讓笑容更可愛。\n・粉狀卻不顯粉感，柔軟融化般服貼\n・含柔焦粉體，淡化毛孔、打造透明感美肌\n・含美容保濕成分；無紫外線吸收劑、香料、酒精\n・附毛量豐厚的蓬鬆刷具（各色陸續改版中）",
+    "priceJpyTaxIn": 880,
+    "priceJpyTaxFree": 800,
+    "seriesImage": "images/products/canmake-glow-fleur-cheeks/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/glow-fleur-cheeks/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "蜜桃花瓣",
+        "jpName": "Peach Fleur｜ほんのりピンク寄りのピーチ系",
+        "note": "微帶粉調的蜜桃色",
+        "image": "images/products/canmake-glow-fleur-cheeks/variant-1.webp",
+        "swatchImage": "images/products/canmake-glow-fleur-cheeks/swatch-1.webp",
+        "swatchHex": "#E8B1AD"
+      },
+      {
+        "code": "02",
+        "name": "杏桃花瓣",
+        "jpName": "Apricot Fleur｜透け感のある血色系コーラル",
+        "note": "透明感的血色珊瑚",
+        "image": "images/products/canmake-glow-fleur-cheeks/variant-2.webp",
+        "swatchImage": "images/products/canmake-glow-fleur-cheeks/swatch-2.webp",
+        "swatchHex": "#EAB3B5"
+      },
+      {
+        "code": "17",
+        "name": "草莓牛奶",
+        "jpName": "Strawberry Milk Fleur｜多幸感いっぱいのピュアなピンク",
+        "note": "幸福感滿滿的純粉紅",
+        "image": "images/products/canmake-glow-fleur-cheeks/variant-3.webp",
+        "swatchImage": "images/products/canmake-glow-fleur-cheeks/swatch-3.webp",
+        "swatchHex": "#E2AEAD"
+      },
+      {
+        "code": "18",
+        "name": "蜜桃鮮奶油",
+        "jpName": "Peach Whip Fleur｜やわらかなミルキーコーラル",
+        "note": "柔和的奶霜珊瑚",
+        "image": "images/products/canmake-glow-fleur-cheeks/variant-4.webp",
+        "swatchImage": "images/products/canmake-glow-fleur-cheeks/swatch-4.webp",
+        "swatchHex": "#E8BBB9"
+      },
+      {
+        "code": "19",
+        "name": "櫻桃蘇打",
+        "jpName": "Sakurambo Soda Fleur｜透明感あふれるチェリーピンク",
+        "note": "清透的櫻桃粉｜新色",
+        "image": "images/products/canmake-glow-fleur-cheeks/variant-5.webp",
+        "swatchImage": "images/products/canmake-glow-fleur-cheeks/swatch-5.webp",
+        "swatchHex": "#DAAFB1"
+      },
+      {
+        "code": "20",
+        "name": "香草玫瑰",
+        "jpName": "Vanilla Rose Fleur｜抜け感のある低彩度ピンク",
+        "note": "低飽和的空氣感粉｜新色（2026/9 下旬發售，LOFT 8 月下旬先行）",
+        "image": "images/products/canmake-glow-fleur-cheeks/variant-6.webp",
+        "swatchImage": "images/products/canmake-glow-fleur-cheeks/swatch-6.webp",
+        "swatchHex": "#E5C1BD"
+      }
+    ]
+  },
+  {
+    "id": "canmake-glow-fleur-cheeks-blend-type",
+    "brand": "CANMAKE",
+    "name": "花瓣光澤腮紅（混色款）",
+    "jpName": "グロウフルールチークス（ブレンドタイプ）",
+    "type": "頰彩",
+    "specs": [
+      {
+        "label": "備註",
+        "value": "全色號含珠光・亮片"
+      }
+    ],
+    "description": "「發光光澤 × 透感霧面」合而為一，可依混合方式調出自己喜歡妝感的四色腮紅。\n・透感霧面與細緻珠光兩種質感混合，呈現融入肌膚的透亮光澤\n・濕潤滑順的粉質，不易飛粉、服貼肌膚\n・附毛量豐厚的蓬鬆刷具",
+    "priceJpyTaxIn": 880,
+    "priceJpyTaxFree": 800,
+    "seriesImage": "images/products/canmake-glow-fleur-cheeks-blend-type/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/glow-fleur-cheeks-blend-type/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "code": "B01",
+        "name": "棉花珊瑚",
+        "jpName": "Cotton Coral｜やわらかな可憐さを秘めたコーラル",
+        "note": "暗藏柔美可憐感的珊瑚色",
+        "image": "images/products/canmake-glow-fleur-cheeks-blend-type/variant-1.webp",
+        "swatchImage": "images/products/canmake-glow-fleur-cheeks-blend-type/swatch-1.webp",
+        "swatchHex": "#E8BDAF"
+      },
+      {
+        "code": "B02",
+        "name": "玫瑰芭蕾",
+        "jpName": "Rose Ballerina｜色っぽい温度感になりすますローズピンク",
+        "note": "帶點性感溫度的玫瑰粉",
+        "image": "images/products/canmake-glow-fleur-cheeks-blend-type/variant-2.webp",
+        "swatchImage": "images/products/canmake-glow-fleur-cheeks-blend-type/swatch-2.webp",
+        "swatchHex": "#E4B9BC"
+      },
+      {
+        "code": "B03",
+        "name": "薰衣草之夢",
+        "jpName": "Lavender Dream｜儚い雰囲気を生み出す幻想的なラベンダー",
+        "note": "營造夢幻氛圍的薰衣草色",
+        "image": "images/products/canmake-glow-fleur-cheeks-blend-type/variant-3.webp",
+        "swatchImage": "images/products/canmake-glow-fleur-cheeks-blend-type/swatch-3.webp",
+        "swatchHex": "#EBCAD6"
+      }
+    ]
+  },
+  {
+    "id": "canmake-cream-cheek",
+    "brand": "CANMAKE",
+    "name": "腮紅霜 Cream Cheek",
+    "jpName": "クリームチーク",
+    "type": "頰彩",
+    "tags": [
+      "新色"
+    ],
+    "description": "一上臉就變得清爽的霜凍凝膠腮紅。\n・放上臉頰瞬間融入，像從肌膚內透出的血色\n・呈現自然泛紅的好氣色\n・含潤澤成分",
+    "priceJpyTaxIn": 638,
+    "priceJpyTaxFree": 580,
+    "seriesImage": "images/products/canmake-cream-cheek/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/cream-cheek/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "code": "05",
+        "name": "甜杏",
+        "jpName": "Sweet Apricot｜パッと元気な表情を演出するアプリコットオレンジ",
+        "note": "讓表情明亮有精神的杏橘色（含珠光）",
+        "image": "images/products/canmake-cream-cheek/variant-1.webp",
+        "swatchImage": "images/products/canmake-cream-cheek/swatch-1.webp",
+        "swatchHex": "#EB5651"
+      },
+      {
+        "code": "16",
+        "name": "杏仁赤陶",
+        "jpName": "Almond Terracotta｜大人な血色感のレンガ色",
+        "note": "成熟血色感的磚紅色",
+        "image": "images/products/canmake-cream-cheek/variant-2.webp",
+        "swatchImage": "images/products/canmake-cream-cheek/swatch-2.webp",
+        "swatchHex": "#BF4E42"
+      },
+      {
+        "code": "21",
+        "name": "橘子茶",
+        "jpName": "Tangerine Tea｜まろやかやさしげコーラルベージュ",
+        "note": "溫潤柔和的珊瑚米色",
+        "image": "images/products/canmake-cream-cheek/variant-3.webp",
+        "swatchImage": "images/products/canmake-cream-cheek/swatch-3.webp",
+        "swatchHex": "#D15F5A"
+      },
+      {
+        "code": "23",
+        "name": "邱比特粉",
+        "jpName": "Cupid Pink｜ふんわり儚げなミルキーピンク",
+        "note": "輕柔夢幻的牛奶粉｜新色",
+        "image": "images/products/canmake-cream-cheek/variant-4.webp",
+        "swatchImage": "images/products/canmake-cream-cheek/swatch-4.webp",
+        "swatchHex": "#F3B3C2"
+      },
+      {
+        "code": "24",
+        "name": "蜜桃慕斯",
+        "jpName": "Peach Mousse｜ウブで愛らしいミルキーピーチ",
+        "note": "青澀可愛的牛奶蜜桃｜新色",
+        "image": "images/products/canmake-cream-cheek/variant-5.webp",
+        "swatchImage": "images/products/canmake-cream-cheek/swatch-5.webp",
+        "swatchHex": "#E57878"
+      },
+      {
+        "code": "25",
+        "name": "櫻桃鮮奶油",
+        "jpName": "Sakurambo Whip｜ほんのり甘くて上品なチェリーピンク",
+        "note": "微甜高雅的櫻桃粉｜新色",
+        "image": "images/products/canmake-cream-cheek/variant-6.webp",
+        "swatchImage": "images/products/canmake-cream-cheek/swatch-6.webp",
+        "swatchHex": "#BF6070"
+      }
+    ]
+  },
+  {
+    "id": "canmake-cream-cheek-pearl-type",
+    "brand": "CANMAKE",
+    "name": "腮紅霜（珠光款）",
+    "jpName": "クリームチーク（パールタイプ）",
+    "type": "頰彩",
+    "tags": [
+      "新色"
+    ],
+    "specs": [
+      {
+        "label": "備註",
+        "value": "全色號含珠光・亮片。填充時的氣泡可能呈黑點或線狀，品質無虞；請避免摔落以免內容物偏移"
+      }
+    ],
+    "description": "打造水潤光澤、「Q 彈」質地的生腮紅。\n・高比例珠光，呈現濕潤般的光澤\n・Q 彈質地緊密服貼肌膚\n・上妝後轉為清爽觸感，長時間不易移位\n・抗水、汗、皮脂與摩擦",
+    "priceJpyTaxIn": 638,
+    "priceJpyTaxFree": 580,
+    "seriesImage": "images/products/canmake-cream-cheek-pearl-type/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/cream-cheek-pearl-type/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "code": "P01",
+        "name": "蜜桃耀光",
+        "jpName": "Peach Dazzle｜上気したような血色が自然に生まれるピンクコーラル",
+        "note": "自然泛起紅暈的粉珊瑚",
+        "image": "images/products/canmake-cream-cheek-pearl-type/variant-1.webp",
+        "swatchImage": "images/products/canmake-cream-cheek-pearl-type/swatch-1.webp",
+        "swatchHex": "#D6727C"
+      },
+      {
+        "code": "P05",
+        "name": "淡紫丁香",
+        "jpName": "Pale Lilac｜透けるようなピュアな頬を演出するピンクラベンダー",
+        "note": "透亮純淨的粉薰衣草",
+        "image": "images/products/canmake-cream-cheek-pearl-type/variant-2.webp",
+        "swatchImage": "images/products/canmake-cream-cheek-pearl-type/swatch-2.webp",
+        "swatchHex": "#D898B2"
+      },
+      {
+        "code": "P06",
+        "name": "甜心珊瑚",
+        "jpName": "Sweet Coral｜やわらかい血色感を叶えるまろやかなピーチピンク",
+        "note": "柔和血色感的溫潤蜜桃粉",
+        "image": "images/products/canmake-cream-cheek-pearl-type/variant-3.webp",
+        "swatchImage": "images/products/canmake-cream-cheek-pearl-type/swatch-3.webp",
+        "swatchHex": "#E89098"
+      },
+      {
+        "code": "P07",
+        "name": "草莓糖",
+        "jpName": "Strawberry Candy｜きゅるんと甘い頬に仕上がるストロベリーピンク",
+        "note": "甜美的草莓粉｜新色",
+        "image": "images/products/canmake-cream-cheek-pearl-type/variant-4.webp",
+        "swatchImage": "images/products/canmake-cream-cheek-pearl-type/swatch-4.webp",
+        "swatchHex": "#ED979D"
+      }
+    ]
+  },
+  {
+    "id": "canmake-cream-cheek-clear-type",
+    "brand": "CANMAKE",
+    "name": "腮紅霜（透明款）",
+    "jpName": "クリームチーク（クリアタイプ）",
+    "type": "頰彩",
+    "tags": [
+      "可當唇彩"
+    ],
+    "description": "打造水潤血色臉頰的融化系腮紅霜。\n・滋潤卻清爽\n・上臉瞬間融入，像從肌膚內透出的自然紅暈\n・也能當唇彩使用的透明款\n・含潤澤成分",
+    "priceJpyTaxIn": 638,
+    "priceJpyTaxFree": 580,
+    "seriesImage": "images/products/canmake-cream-cheek-clear-type/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/cream-cheek-clear-type/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "code": "CL01",
+        "name": "透明紅心",
+        "jpName": "Clear Red Heart｜まるで本当にほっぺを赤らめたようなキュートな血色感",
+        "note": "宛如真的臉紅般的可愛血色感",
+        "image": "images/products/canmake-cream-cheek-clear-type/variant-1.webp",
+        "swatchImage": "images/products/canmake-cream-cheek-clear-type/swatch-1.webp",
+        "swatchHex": "#E10630"
+      }
+    ]
+  },
+  {
+    "id": "canmake-gradation-cheeks",
+    "brand": "CANMAKE",
+    "name": "漸層腮紅 Gradation Cheeks",
+    "jpName": "グラデーションチークス",
+    "type": "頰彩",
+    "tags": [
+      "即將發售新色"
+    ],
+    "description": "一盒就能輕鬆畫出漸層！同時擁有柔和血色腮紅與高雅光澤打亮。\n・輕盈滑順粉質細緻服貼，色澤與光澤長時間持久\n・不易過量或推不勻，自然暈開\n・腮紅色帶來柔和血色；打亮色含細緻珠光，增添透明感與立體感\n・含美容保濕成分，不易乾燥",
+    "priceJpyTaxIn": 990,
+    "priceJpyTaxFree": 900,
+    "seriesImage": "images/products/canmake-gradation-cheeks/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/gradation-cheeks/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "莓果優格",
+        "jpName": "Berry Yogurt｜可憐な印象を宿す青みピンク",
+        "note": "可人的藍調粉",
+        "image": "images/products/canmake-gradation-cheeks/variant-1.webp",
+        "swatchImage": "images/products/canmake-gradation-cheeks/swatch-1.webp",
+        "swatchHex": "#DFB8C8"
+      },
+      {
+        "code": "02",
+        "name": "蜜桃奶茶",
+        "jpName": "Momo Milk Tea｜やわらかな印象のコーラル",
+        "note": "柔和印象的珊瑚色",
+        "image": "images/products/canmake-gradation-cheeks/variant-2.webp",
+        "swatchImage": "images/products/canmake-gradation-cheeks/swatch-2.webp",
+        "swatchHex": "#E6B5AB"
+      },
+      {
+        "code": "03",
+        "name": "柔和花開",
+        "jpName": "Mellow Blossom｜愛らしい印象をまとうニュートラルピンク",
+        "note": "可愛的中性粉｜即將發售（2026/12 下旬先行，2027/4 起常態販售）",
+        "image": "images/products/canmake-gradation-cheeks/variant-3.webp",
+        "swatchImage": "images/products/canmake-gradation-cheeks/swatch-3.webp",
+        "swatchHex": "#E1B2BA"
+      }
     ]
   },
   {

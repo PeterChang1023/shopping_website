@@ -2,7 +2,7 @@
 // 用法：node scripts/scrape-canmake.mjs [商品網址] [商品id]
 //   例：node scripts/scrape-canmake.mjs https://www.canmake.com/item/detail/nail-oil/ canmake-nail-oil
 import * as cheerio from 'cheerio'
-import { clean, downloadImage, fetchHtml, saveRaw, taxFree } from './scraper-utils.mjs'
+import { clean, downloadImage, fetchHtml, optimizeImage, saveRaw, taxFree } from './scraper-utils.mjs'
 
 const REFERER = 'https://www.canmake.com/'
 const url = process.argv[2] || 'https://www.canmake.com/item/detail/nail-oil/'
@@ -43,24 +43,25 @@ const commonImages = $('.common-image-slide img')
 
 console.log(`商品：${jpTitle}（${line}） ¥${priceJpyTaxIn}，${groups.length} 個品項`)
 
-// 3. 圖片本地化
+// 3. 圖片本地化：原圖存 .cache/（不上線），網站使用壓縮後的 WebP
+const dl = async (u, name, opts = {}) =>
+  optimizeImage(await downloadImage(u, id, name, REFERER, { cache: true }), id, name, opts)
+
 // 系列主圖：第 1 個品項的商品照（官網共用圖多為特寫，另存為 detail-N）
 const firstImg = groups[0]?.item_child_group?.[0]?.color_image_url || commonImages[0]
-const seriesImage = firstImg ? await downloadImage(firstImg, id, 'main', REFERER) : null
+const seriesImage = firstImg ? await dl(firstImg, 'main', { max: 720 }) : null
 const detailImages = []
-for (const [j, u] of commonImages.entries()) detailImages.push(await downloadImage(u, id, `detail-${j + 1}`, REFERER))
+for (const [j, u] of commonImages.entries()) detailImages.push(await dl(u, `detail-${j + 1}`))
 
 const shades = []
 for (const [i, g] of groups.entries()) {
   const n = i + 1
   const lines = clean(g.item_color_text).split('\n').map((s) => s.trim())
   const imgs = (g.item_child_group || []).map((c) => c.color_image_url).filter(Boolean)
-  const image = imgs[0] ? await downloadImage(imgs[0], id, `variant-${n}`, REFERER) : null
+  const image = imgs[0] ? await dl(imgs[0], `variant-${n}`) : null
   const extraImages = []
-  for (const [j, u] of imgs.slice(1).entries()) extraImages.push(await downloadImage(u, id, `variant-${n}-${j + 2}`, REFERER))
-  const swatchImage = g.item_color_thumbnail_url
-    ? await downloadImage(g.item_color_thumbnail_url, id, `swatch-${n}`, REFERER)
-    : null
+  for (const [j, u] of imgs.slice(1).entries()) extraImages.push(await dl(u, `variant-${n}-${j + 2}`))
+  const swatchImage = g.item_color_thumbnail_url ? await dl(g.item_color_thumbnail_url, `swatch-${n}`, { max: 160 }) : null
   shades.push({
     code: g.item_color_sku || null,
     nameEn: g.item_color_name_en || g.item_color_name,
@@ -70,6 +71,7 @@ for (const [i, g] of groups.entries()) {
     enText: clean(g.item_color_text_en),
     jpRemark: clean(g.item_color_note),
     isNew: !!g.item_color_new_fragrance_start || !!g.item_color_new_start,
+    isLimited: !!g.item_color_limited_edition_start,
     image,
     extraImages,
     swatchImage,
