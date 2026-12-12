@@ -1102,5 +1102,1479 @@
         "swatchImage": "images/products/canmake-gradation-cheeks/swatch-3.webp"
       }
     ]
+  },
+  {
+    "id": "canmake-color-mixing-concealer",
+    "brand": "CANMAKE",
+    "line": "コンシーラー",
+    "jpName": "コンシーラー カラーミキシングコンシーラー",
+    "jpTitle": "カラーミキシングコンシーラー",
+    "jpDescription": "これ1つで自分だけの色が作れる\nサラサラ仕上げの3色入りパレットコンシーラー\n♥便利な3色入りパレット\n・ライトカラー・ナチュラルカラー・ダークカラーの3色でお肌の隠したい部分をマルチに高カバー\n・カスタマイズできるMIXスペース付で自分だけの色が作れる\n・ミラー・ダブルエンドのチップ＆ブラシ付\n♥保湿成分配合\nヒアルロン酸･スクワラン・ラウロイルグルタミン酸ジ（フィトステリル/オクチルドデシル）\n♥お肌のことを考えた処方\nタール系色素・防腐剤・紫外線吸収剤・香料　フリー\n♥ノンケミカル処方（紫外線吸収剤不使用）",
+    "priceJpyTaxIn": 825,
+    "priceJpyTaxFree": 750,
+    "seriesImage": "images/products/canmake-color-mixing-concealer/main.webp",
+    "detailImages": [
+      "images/products/canmake-color-mixing-concealer/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/color-mixing-concealer/",
+    "scrapedAt": "2026-12-12T17:15:51.887Z",
+    "shades": [
+      {
+        "code": null,
+        "nameEn": "[01]Light Beige",
+        "jpName": "明るめトーンのベージュパレット",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "For those with pale to brighter average complexions",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-color-mixing-concealer/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-color-mixing-concealer/variant-1-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-color-mixing-concealer/swatch-1.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "[02]Natural Beige",
+        "jpName": "標準的なトーンのベージュパレット",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "For those with average to dark complexions",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-color-mixing-concealer/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-color-mixing-concealer/variant-2-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-color-mixing-concealer/swatch-2.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "[03]Orange Beige",
+        "jpName": "青クマカバーにオススメのオレンジ+ベージュパレット",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "For concealing purple under-eye shadows caused by poor circulation",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-color-mixing-concealer/variant-3.webp",
+        "extraImages": [
+          "images/products/canmake-color-mixing-concealer/variant-3-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-color-mixing-concealer/swatch-3.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "[04]Red Beige",
+        "jpName": "赤を仕込んでしっかりカバーできる赤+ベージュパレット",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "For those who want to add a touch of red for complete coverage",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-color-mixing-concealer/variant-4.webp",
+        "extraImages": [
+          "images/products/canmake-color-mixing-concealer/variant-4-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-color-mixing-concealer/swatch-4.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-color-stick-concealer",
+    "brand": "CANMAKE",
+    "line": "コンシーラー",
+    "jpName": "コンシーラー カラースティックコンシーラー",
+    "jpTitle": "カラースティックコンシーラー",
+    "jpDescription": "するするとなめらかに塗れる\n高カバーでヨレにくいスティックコンシーラー\n♥なめらかな使い心地\n・なめらかなテクスチャーでお肌になじみ、ニキビ跡・シミ・小鼻の赤みなどをマルチに高カバー\n・長時間崩れにくく、保湿成分配合でお肌のうるおいを保ちます\n・シワに溜まりにくく乾燥しにくいので、目元や口元のカバーにもオススメ！\n♥塗りやすいカットスティック\n♥保湿成分配合",
+    "priceJpyTaxIn": 715,
+    "priceJpyTaxFree": 650,
+    "seriesImage": "images/products/canmake-color-stick-concealer/main.webp",
+    "detailImages": [
+      "images/products/canmake-color-stick-concealer/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/color-stick-concealer/",
+    "scrapedAt": "2026-12-12T17:15:54.619Z",
+    "shades": [
+      {
+        "code": null,
+        "nameEn": "[01]Natural Beige",
+        "jpName": "ニキビ跡・シミのカバーに",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "For concealing acne scars and blemishes.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-color-stick-concealer/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-color-stick-concealer/variant-1-2.webp",
+          "images/products/canmake-color-stick-concealer/variant-1-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-color-stick-concealer/swatch-1.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "[02]Beige Ochre",
+        "jpName": "濃いニキビ跡・シミのカバーに",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "For concealing blemishes and darker acne scars.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-color-stick-concealer/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-color-stick-concealer/variant-2-2.webp",
+          "images/products/canmake-color-stick-concealer/variant-2-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-color-stick-concealer/swatch-2.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-eye-bags-concealer",
+    "brand": "CANMAKE",
+    "line": "コンシーラー",
+    "jpName": "コンシーラー アイバッグコンシーラー",
+    "jpTitle": "アイバッグコンシーラー",
+    "jpDescription": "ぷっくり生まれつき風涙袋を作る細芯コンシーラー\n♥生まれつき風涙袋を作る\n・ぷっくり自然な生まれつき風涙袋を作る3mmの細芯コンシーラー\n・ラインを描いた後すぐはぼかしやすく、乾いた後はお肌に高密着\n♥水・汗・涙・皮脂・こすれに強い\n描きたての仕上がりを長時間キープ",
+    "priceJpyTaxIn": 715,
+    "priceJpyTaxFree": 650,
+    "seriesImage": "images/products/canmake-eye-bags-concealer/main.webp",
+    "detailImages": [],
+    "sourceUrl": "https://www.canmake.com/item/detail/eye-bags-concealer/",
+    "scrapedAt": "2026-12-12T17:15:58.357Z",
+    "shades": [
+      {
+        "code": "BCC-22034_20220414_SD_01_01",
+        "nameEn": " [01]Yellow Beige",
+        "jpName": "黄みよりの明るいベージュ",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A bright, yellowish beige. For yellow-toned skin",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-eye-bags-concealer/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-eye-bags-concealer/variant-1-2.webp",
+          "images/products/canmake-eye-bags-concealer/variant-1-3.webp",
+          "images/products/canmake-eye-bags-concealer/variant-1-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-eye-bags-concealer/swatch-1.webp"
+      },
+      {
+        "code": "BCC-22034_20220414_SD_01_02",
+        "nameEn": "[02]Pink Beige",
+        "jpName": "ピンクよりの明るいベージュ",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A bright, pinkish beige. For blue-toned skin",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-eye-bags-concealer/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-eye-bags-concealer/variant-2-2.webp",
+          "images/products/canmake-eye-bags-concealer/variant-2-3.webp",
+          "images/products/canmake-eye-bags-concealer/variant-2-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-eye-bags-concealer/swatch-2.webp"
+      },
+      {
+        "code": "BCC-22034_20220414_SD_01_04",
+        "nameEn": "[04]Foggy Rose",
+        "jpName": "血色感とモード感をプラスする彩度をおさえたローズベージュ",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A toned-down rose beige that combines fashionability with a rosy luminosity.",
+        "jpRemark": "",
+        "isNew": true,
+        "isLimited": false,
+        "image": "images/products/canmake-eye-bags-concealer/variant-3.webp",
+        "extraImages": [
+          "images/products/canmake-eye-bags-concealer/variant-3-2.webp",
+          "images/products/canmake-eye-bags-concealer/variant-3-3.webp",
+          "images/products/canmake-eye-bags-concealer/variant-3-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-eye-bags-concealer/swatch-3.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-airy-cover-fit-concealer",
+    "brand": "CANMAKE",
+    "line": "コンシーラー",
+    "jpName": "コンシーラー エアリーカバーフィットコンシーラー",
+    "jpTitle": "エアリーカバーフィットコンシーラー",
+    "jpDescription": "高カバー× 薄膜感♡\n美肌仕上げのリキッドコンシーラー\n♥高カバー× 薄膜感\n・ハイカバーなのに薄く軽いつけ心地！\n・厚塗り感のない自然な美肌に仕上がります\n・お肌にピタッと密着！なめらかなテクスチャーで伸びが良く、ムラになりにくい\n♥長時間ヨレにくい\n・水※・汗・皮脂に強い　※メイクアップ効果に関して\n♥うるおい持続\n♥8種の美容保湿成分配合\nヒアルロン酸Na、加水分解ヒアルロン酸、ホホバ種子油、マカデミア種子油、セラミドNP、シア脂、カミツレ花エキス、オリーブ果実油",
+    "priceJpyTaxIn": 880,
+    "priceJpyTaxFree": 800,
+    "seriesImage": "images/products/canmake-airy-cover-fit-concealer/main.webp",
+    "detailImages": [],
+    "sourceUrl": "https://www.canmake.com/item/detail/airy-cover-fit-concealer/",
+    "scrapedAt": "2026-12-12T17:16:02.030Z",
+    "shades": [
+      {
+        "code": null,
+        "nameEn": "[01]ライトベージュ",
+        "jpName": "やや明るめのライトベージュ",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "",
+        "jpRemark": "※2026年5月下旬発売予定\n※2026年7月以降定番導入予定",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-airy-cover-fit-concealer/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-airy-cover-fit-concealer/variant-1-2.webp",
+          "images/products/canmake-airy-cover-fit-concealer/variant-1-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-airy-cover-fit-concealer/swatch-1.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "[02]ナチュラルベージュ",
+        "jpName": "標準的な明るさのナチュラルベージュ",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "",
+        "jpRemark": "※2026年5月下旬発売予定\n※2026年7月以降定番導入予定",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-airy-cover-fit-concealer/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-airy-cover-fit-concealer/variant-2-2.webp",
+          "images/products/canmake-airy-cover-fit-concealer/variant-2-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-airy-cover-fit-concealer/swatch-2.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-fit-glow-cushion",
+    "brand": "CANMAKE",
+    "line": "ファンデーション",
+    "jpName": "ファンデーション フィットグロウクッション",
+    "jpTitle": "フィットグロウクッション",
+    "jpDescription": "追求したのは、“薄膜×ツヤ×崩れにくさ”\n透明つや肌仕上げの、うるんと水分感をまとう\nクッションファンデーション\n♥薄膜、ツヤ、崩れにくさのすべてを追求\n・塗っていないみたいに薄膜で、ムラなくお肌にフィット！\n・厚塗り感のない、みずみずしく軽い付け心地\n♥水・汗・皮脂に強く、ヨレにくい\n塗りたてのキレイな仕上がりが続きます。\n♥11種の美容保湿成分配合\n６種のヒアルロン酸、セラミドNP、ナイアシンアミド、レチノール、ツボクサエキス、マカデミア種子油\n♥細かい部分まで塗りやすい！しずく型パフ\n※鏡の保護シールについて\nつまようじなどでシールの端を持ち上げてはがしてください。\nその際に、鏡を傷つけないようにご注意ください。\n金属など、かたいものを用いると傷が付く恐れがあります。",
+    "priceJpyTaxIn": 1650,
+    "priceJpyTaxFree": 1500,
+    "seriesImage": "images/products/canmake-fit-glow-cushion/main.webp",
+    "detailImages": [
+      "images/products/canmake-fit-glow-cushion/detail-1.webp",
+      "images/products/canmake-fit-glow-cushion/detail-2.webp",
+      "images/products/canmake-fit-glow-cushion/detail-3.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/fit-glow-cushion/",
+    "scrapedAt": "2026-12-12T17:16:06.666Z",
+    "shades": [
+      {
+        "code": "BCC-22034_20250123_FD_01_02",
+        "nameEn": "[02]Natural",
+        "jpName": "自然なベージュ",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A natural-looking beige",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-fit-glow-cushion/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-fit-glow-cushion/variant-1-2.webp",
+          "images/products/canmake-fit-glow-cushion/variant-1-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-fit-glow-cushion/swatch-1.webp"
+      },
+      {
+        "code": "BCC-22034_20250123_FD_01_03",
+        "nameEn": "[03]Pink Natural",
+        "jpName": "明るめピンクベージュ",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A bright pinkish beige",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-fit-glow-cushion/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-fit-glow-cushion/variant-2-2.webp",
+          "images/products/canmake-fit-glow-cushion/variant-2-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-fit-glow-cushion/swatch-2.webp"
+      },
+      {
+        "code": "BCC-22034_20250123_FD_01_04",
+        "nameEn": "[04]Neutral Beige",
+        "jpName": "黄みや赤みに偏りのない明るめのニュートラルなベージュ",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A bright neutral beige without yellow or red tones.",
+        "jpRemark": "※2026年9月下旬発売予定",
+        "isNew": true,
+        "isLimited": false,
+        "image": "images/products/canmake-fit-glow-cushion/variant-3.webp",
+        "extraImages": [
+          "images/products/canmake-fit-glow-cushion/variant-3-2.webp",
+          "images/products/canmake-fit-glow-cushion/variant-3-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-fit-glow-cushion/swatch-3.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-marshmallow-finish-powder-mini",
+    "brand": "CANMAKE",
+    "line": "フェイスパウダー",
+    "jpName": "フェイスパウダー マシュマロフィニッシュパウダー mini",
+    "jpTitle": "マシュマロフィニッシュパウダー mini",
+    "jpDescription": "持ち運びにも便利！サイズが小さくなりました！\n大人気マシュマロフィニッシュパウダーのminiサイズ\n♥ふわっふわマットなマシュマロ肌に\n・ベタつきもテカリもサラリとかわして、思わず触りたくなるようなふんわり美肌に\n・毛穴や色ムラをキレイにカバーしてくれるのに、厚塗り感なしでナチュラルな仕上がり\n・まるでやわらかいマシュマロみたいな白美肌に\n♥美容液成分配合\n♥お肌のことを考えた処方\n無香料 / アルコールフリー\n♥パフもそのままminiサイズに",
+    "priceJpyTaxIn": 880,
+    "priceJpyTaxFree": 800,
+    "seriesImage": "images/products/canmake-marshmallow-finish-powder-mini/main.webp",
+    "detailImages": [
+      "images/products/canmake-marshmallow-finish-powder-mini/detail-1.webp",
+      "images/products/canmake-marshmallow-finish-powder-mini/detail-2.webp",
+      "images/products/canmake-marshmallow-finish-powder-mini/detail-3.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/marshmallow-finish-powder-mini/",
+    "scrapedAt": "2026-12-12T17:16:11.405Z",
+    "shades": [
+      {
+        "code": null,
+        "nameEn": "[MO]Matte Ochre",
+        "jpName": "[MO]マットオークル",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-marshmallow-finish-powder-mini/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-marshmallow-finish-powder-mini/variant-1-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder-mini/swatch-1.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "[MB]Matte Beige Ochre",
+        "jpName": "[MB]マットベージュオークル",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-marshmallow-finish-powder-mini/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-marshmallow-finish-powder-mini/variant-2-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder-mini/swatch-2.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "[ML]Matte Light Ochre",
+        "jpName": "[ML]マットライトオークル",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-marshmallow-finish-powder-mini/variant-3.webp",
+        "extraImages": [
+          "images/products/canmake-marshmallow-finish-powder-mini/variant-3-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder-mini/swatch-3.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "[MI]Matte Ivory Ochre",
+        "jpName": "[MI]マットアイボリーオークル",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-marshmallow-finish-powder-mini/variant-4.webp",
+        "extraImages": [
+          "images/products/canmake-marshmallow-finish-powder-mini/variant-4-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder-mini/swatch-4.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-marshmallow-finish-powder-puff",
+    "brand": "CANMAKE",
+    "line": "フェイスパウダー",
+    "jpName": "フェイスパウダー マシュマロフィニッシュパウダー替えパフ",
+    "jpTitle": "マシュマロフィニッシュパウダー替えパフ",
+    "jpDescription": "マシュマロフィニッシュパウダーに使える替えパフ\n♥2個入り",
+    "priceJpyTaxIn": 330,
+    "priceJpyTaxFree": 300,
+    "seriesImage": "images/products/canmake-marshmallow-finish-powder-puff/main.webp",
+    "detailImages": [
+      "images/products/canmake-marshmallow-finish-powder-puff/detail-1.webp",
+      "images/products/canmake-marshmallow-finish-powder-puff/detail-2.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/marshmallow-finish-powder-puff/",
+    "scrapedAt": "2026-12-12T17:16:13.361Z",
+    "shades": [
+      {
+        "code": null,
+        "nameEn": "",
+        "jpName": "",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "",
+        "jpRemark": "※こちらの商品は通販サイト「 メイクアップソリューションオンライン」 限定での販売となっております。\n店頭ではお取り扱いがございませんのでご注意ください。",
+        "isNew": false,
+        "isLimited": false,
+        "image": null,
+        "extraImages": [],
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder-puff/swatch-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-illuminating-finish-powder-abloom",
+    "brand": "CANMAKE",
+    "line": "フェイスパウダー",
+    "jpName": "フェイスパウダー イルミネイティングフィニッシュパウダー　～Abloom～",
+    "jpTitle": "イルミネイティングフィニッシュパウダー　～Abloom～",
+    "jpDescription": "磨いたような光沢ツヤ長時間続く\nツヤ肌仕上げのフェイスパウダー\n♥ひと塗りで透明感のある光沢ツヤ肌に\n・マシュマロフィニッシュパウダー ～Abloom～の繊細パール配合のツヤ肌タイプ\n・5色を混ぜて使うことで、肌のくすみや色ムラを補正し、顔色をトーンUP\n・濁りのない澄んだ肌が長時間続く\n・長時間乾燥しにくい\n♥水・汗に強く、長時間メイク崩れを防ぐ\n♥素肌感のある軽い仕上がりになる天然ミネラル成分配合\n♥美容液成分配合\n※パウダー表面に丸い跡が見えることがあります。これはパウダーを充填する際にできる跡です。品質上問題はございません。\n数量限定シェル調容器（01）\n※2026年10月下旬数量限定発売予定\n※02の限定容器の発売はございません",
+    "priceJpyTaxIn": 1034,
+    "priceJpyTaxFree": 940,
+    "seriesImage": "images/products/canmake-illuminating-finish-powder-abloom/main.webp",
+    "detailImages": [
+      "images/products/canmake-illuminating-finish-powder-abloom/detail-1.webp",
+      "images/products/canmake-illuminating-finish-powder-abloom/detail-2.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom/",
+    "scrapedAt": "2026-12-12T17:16:17.201Z",
+    "shades": [
+      {
+        "code": "BCC-22034_20240415_FD_01_01",
+        "nameEn": "[01]Hydrangea Garden",
+        "jpName": "ラベンダーカラーで儚げ透明感UP",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "With a lavender shade that delicately boosts translucence!",
+        "jpRemark": "※一部店舗での販売商品です。\n※パウダー表面に丸い跡が見えることがあります。これはパウダーを充填する際にできる跡です。\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品です。\nいずれも品質上問題はございません。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-illuminating-finish-powder-abloom/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-illuminating-finish-powder-abloom/variant-1-2.webp",
+          "images/products/canmake-illuminating-finish-powder-abloom/variant-1-3.webp",
+          "images/products/canmake-illuminating-finish-powder-abloom/variant-1-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-illuminating-finish-powder-abloom/swatch-1.webp"
+      },
+      {
+        "code": "BCC-22034_20240415_FD_01_02",
+        "nameEn": "[02]Emerald Herbarium",
+        "jpName": "5色のカラーで自然に明るくトーンUP",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "5 shades that give skin a naturally brighter-looking appearance",
+        "jpRemark": "※パウダー表面に丸い跡が見えることがあります。これはパウダーを充填する際にできる跡です。\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品です。\nいずれも品質上問題はございません。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-illuminating-finish-powder-abloom/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-illuminating-finish-powder-abloom/variant-2-2.webp",
+          "images/products/canmake-illuminating-finish-powder-abloom/variant-2-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-illuminating-finish-powder-abloom/swatch-2.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-secret-beauty-powder",
+    "brand": "CANMAKE",
+    "line": "フェイスパウダー",
+    "jpName": "フェイスパウダー シークレットビューティーパウダー",
+    "jpTitle": "シークレットビューティーパウダー",
+    "jpDescription": "日中も夜も！24時間使えるクリアパウダー\n♥ソフトフォーカス効果パウダーでお肌にヴェールをかけたみたい\n・メイクしたくないけど美肌でいたい、メイクできないけど美肌でいたい･･･そんな時にこっそりキレイをプラス♪\n・厚塗り感なし！内緒で理想の透明肌に\n※容器順次リニューアル\n※パフ順次リニューアル\n♥美容保湿成分配合\n♥お肌のことを考えた処方\n無香料 / 無鉱物油 / 無エタノール\n無タール系色素 / 紫外線吸収剤フリー",
+    "priceJpyTaxIn": 935,
+    "priceJpyTaxFree": 850,
+    "seriesImage": "images/products/canmake-secret-beauty-powder/main.webp",
+    "detailImages": [
+      "images/products/canmake-secret-beauty-powder/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/secret-beauty-powder/",
+    "scrapedAt": "2026-12-12T17:16:20.431Z",
+    "shades": [
+      {
+        "code": null,
+        "nameEn": " [01]Clear",
+        "jpName": "白浮きせず隠しすぎない透明感あふれるピュア肌に",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "Non-powdery and won't conceal too much. For pure, translucent-looking skin.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-secret-beauty-powder/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-secret-beauty-powder/variant-1-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-secret-beauty-powder/swatch-1.webp"
+      },
+      {
+        "code": null,
+        "nameEn": " [02]Natural",
+        "jpName": "色ムラを抑えて明るく均一なお肌に",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "Conceals skin tone irregularities for a bright and even complexion.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-secret-beauty-powder/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-secret-beauty-powder/variant-2-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-secret-beauty-powder/swatch-2.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-marshmallow-finish-powder",
+    "brand": "CANMAKE",
+    "line": "フェイスパウダー",
+    "jpName": "フェイスパウダー マシュマロフィニッシュパウダー",
+    "jpTitle": "マシュマロフィニッシュパウダー",
+    "jpDescription": "ふわっふわのマシュマロ美肌に♡\nサラッと軽いフェイスパウダー\n♥マシュマロみたいにふわっふわとした仕上がり\n・ベタつきもテカリもサラリとかわして、思わず触りたくなるようなふんわり美肌に\n・毛穴や色ムラをキレイにカバーしてくれるのに、厚塗り感なしでナチュラルな仕上がり\n・まるでやわらかいマシュマロみたいな白美肌に\n♥美容液成分配合\n♥お肌のことを考えた処方\n無香料 / アルコールフリー\n※パフ順次リニューアル\n※金皿サイズはリニューアル前と変わりません。リフィルは新容器にも詰め替え可能です。",
+    "priceJpyTaxIn": 1034,
+    "priceJpyTaxFree": 940,
+    "seriesImage": "images/products/canmake-marshmallow-finish-powder/main.webp",
+    "detailImages": [
+      "images/products/canmake-marshmallow-finish-powder/detail-1.webp",
+      "images/products/canmake-marshmallow-finish-powder/detail-2.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+    "scrapedAt": "2026-12-12T17:16:24.215Z",
+    "shades": [
+      {
+        "code": "BCC-22034_20190307_FD_03_01",
+        "nameEn": " [MO]Matte Ochre",
+        "jpName": "[MO]マットオークル",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-marshmallow-finish-powder/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-marshmallow-finish-powder/variant-1-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder/swatch-1.webp"
+      },
+      {
+        "code": "BCC-22034_20190307_FD_03_02",
+        "nameEn": "[MB]Matte Beige Ochre",
+        "jpName": "[MB]マットベージュオークル",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-marshmallow-finish-powder/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-marshmallow-finish-powder/variant-2-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder/swatch-2.webp"
+      },
+      {
+        "code": "BCC-22034_20190307_FD_03_03",
+        "nameEn": "[ML]Matte Light Ochre",
+        "jpName": "[ML]マットライトオークル",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-marshmallow-finish-powder/variant-3.webp",
+        "extraImages": [
+          "images/products/canmake-marshmallow-finish-powder/variant-3-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder/swatch-3.webp"
+      },
+      {
+        "code": "BCC-22034_20190307_FD_03_05",
+        "nameEn": "[MI]Matte Ivory Ochre",
+        "jpName": "[MI]マットアイボリーオークル",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-marshmallow-finish-powder/variant-4.webp",
+        "extraImages": [
+          "images/products/canmake-marshmallow-finish-powder/variant-4-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder/swatch-4.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-marshmallow-finish-powder-abloom",
+    "brand": "CANMAKE",
+    "line": "フェイスパウダー",
+    "jpName": "フェイスパウダー マシュマロフィニッシュパウダー　～Abloom～",
+    "jpTitle": "マシュマロフィニッシュパウダー　～Abloom～",
+    "jpDescription": "長時間崩れにくい\n澄んだマシュマロ肌仕上げのフェイスパウダー\n♥ワントーンアップした透明美肌に仕上がるAbloomタイプ\n・マシュマロフィニッシュパウダーのふわふわマットな仕上がりはそのまま♥\n・5色を混ぜて使うことで、顔色補正効果＆トーンUP！\n・濁りのない澄んだ肌が長時間続く\n♥汗・皮脂に強く、長時間メイク崩れを防ぐ\n♥天然ミネラル成分配合\n♥美容液成分配合\n♥皮脂吸収パウダー配合\n数量限定シェル調容器（01）\n※2026年10月上旬プラザ先行発売予定\n※2026年10月下旬数量限定発売予定\n※02・03の限定容器の発売はございません",
+    "priceJpyTaxIn": 1034,
+    "priceJpyTaxFree": 940,
+    "seriesImage": "images/products/canmake-marshmallow-finish-powder-abloom/main.webp",
+    "detailImages": [
+      "images/products/canmake-marshmallow-finish-powder-abloom/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/",
+    "scrapedAt": "2026-12-12T17:16:28.250Z",
+    "shades": [
+      {
+        "code": "BCC-22034_20220614_FD_01_01",
+        "nameEn": " [01]Dearest Bouquet",
+        "jpName": "くすみ補正＆トーンアップしてくれる",
+        "jpCatch": "5色のコントロールカラー",
+        "jpNotes": "",
+        "enText": "5 color-correcting shades that provide a well-balanced brightening effect.",
+        "jpRemark": "※一部店舗での販売商品です。\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品のため、品質上問題ございません。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-marshmallow-finish-powder-abloom/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-marshmallow-finish-powder-abloom/variant-1-2.webp",
+          "images/products/canmake-marshmallow-finish-powder-abloom/variant-1-3.webp",
+          "images/products/canmake-marshmallow-finish-powder-abloom/variant-1-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder-abloom/swatch-1.webp"
+      },
+      {
+        "code": "BCC-22034_20220614_FD_01_02",
+        "nameEn": " [02]Sakura Tulle",
+        "jpName": "血色感をアップしてくれる",
+        "jpCatch": "やわらかいピンク系のカラー",
+        "jpNotes": "",
+        "enText": "Enhance rosy luminosity with soft pink-toned shades.",
+        "jpRemark": "※一部店舗での販売商品です。\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品のため、品質上問題ございません。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-marshmallow-finish-powder-abloom/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-marshmallow-finish-powder-abloom/variant-2-2.webp",
+          "images/products/canmake-marshmallow-finish-powder-abloom/variant-2-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder-abloom/swatch-2.webp"
+      },
+      {
+        "code": "BCC-22034_20220614_FD_01_03",
+        "nameEn": "[03]Plumeria Wreath",
+        "jpName": "軽やかな華やかさをUPしてくれる",
+        "jpCatch": "フレッシュカラー",
+        "jpNotes": "",
+        "enText": "Fresh-looking shades enhance your lightweight glamor.",
+        "jpRemark": "※一部店舗での販売商品です。\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品のため、品質上問題ございません。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-marshmallow-finish-powder-abloom/variant-3.webp",
+        "extraImages": [
+          "images/products/canmake-marshmallow-finish-powder-abloom/variant-3-2.webp",
+          "images/products/canmake-marshmallow-finish-powder-abloom/variant-3-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder-abloom/swatch-3.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-silky-loose-moist-powder",
+    "brand": "CANMAKE",
+    "line": "フェイスパウダー",
+    "jpName": "フェイスパウダー シルキールースモイストパウダー",
+    "jpTitle": "シルキールースモイストパウダー",
+    "jpDescription": "素肌キレイ見え！シルク肌仕上がり！\n乾燥による化粧崩れを防ぐ、保湿ルースパウダー\n♥塗った瞬間、まるでシルクのヴェールをまとったようなサラサラのお肌に\n・保湿タイプのルースパウダー\n・お肌に溶け込むような粒子の細かいパウダー\n・石けんでオフOK（単品使用時）\n・SPF23・PA++\n・27種の美容液成分配合（うち3種は、お肌引き締め成分）\n♥毛足3mmのふわっふわパフ",
+    "priceJpyTaxIn": 968,
+    "priceJpyTaxFree": 880,
+    "seriesImage": "images/products/canmake-silky-loose-moist-powder/main.webp",
+    "detailImages": [
+      "images/products/canmake-silky-loose-moist-powder/detail-1.webp",
+      "images/products/canmake-silky-loose-moist-powder/detail-2.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/silky-loose-moist-powder/",
+    "scrapedAt": "2026-12-12T17:16:30.831Z",
+    "shades": [
+      {
+        "code": null,
+        "nameEn": "[01]Silky Beige",
+        "jpName": "お肌に自然になじむベージュ",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A beige that blends in naturally with your skin.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-silky-loose-moist-powder/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-silky-loose-moist-powder/variant-1-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-silky-loose-moist-powder/swatch-1.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "[02]Sheer Lavender",
+        "jpName": "トーンUPするラベンダー",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A lavender shade that enhances translucence.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-silky-loose-moist-powder/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-silky-loose-moist-powder/variant-2-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-silky-loose-moist-powder/swatch-2.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-marshmallow-finish-powder-abloom-mini",
+    "brand": "CANMAKE",
+    "line": "ベースメイク",
+    "jpName": "ベースメイク マシュマロフィニッシュパウダー　～Abloom～　mini",
+    "jpTitle": "マシュマロフィニッシュパウダー　～Abloom～　mini",
+    "jpDescription": "長時間崩れにくい\n澄んだマシュマロ肌仕上げのフェイスパウダーのminiサイズ\n♥ワントーンアップした透明美肌に仕上がるAbloomタイプ\n・マシュマロフィニッシュパウダーのふわふわマットな仕上がりはそのまま♥\n・5色を混ぜて使うことで、顔色補正効果＆トーンUP！\n・濁りのない澄んだ肌が長時間続く\n♥汗・皮脂に強く、長時間メイク崩れを防ぐ\n♥天然ミネラル成分配合\n♥美容液成分配合\n♥皮脂吸収パウダー配合",
+    "priceJpyTaxIn": 880,
+    "priceJpyTaxFree": 800,
+    "seriesImage": "images/products/canmake-marshmallow-finish-powder-abloom-mini/main.webp",
+    "detailImages": [
+      "images/products/canmake-marshmallow-finish-powder-abloom-mini/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom-mini/",
+    "scrapedAt": "2026-12-12T17:16:36.583Z",
+    "shades": [
+      {
+        "code": null,
+        "nameEn": " [01]Dearest Bouquet",
+        "jpName": "くすみ補正＆トーンアップしてくれる",
+        "jpCatch": "5色のコントロールカラー",
+        "jpNotes": "",
+        "enText": "5 color-correcting shades that provide a well-balanced brightening effect.",
+        "jpRemark": "※一部店舗での販売商品です。\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品のため、品質上問題ございません。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-marshmallow-finish-powder-abloom-mini/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-marshmallow-finish-powder-abloom-mini/variant-1-2.webp",
+          "images/products/canmake-marshmallow-finish-powder-abloom-mini/variant-1-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder-abloom-mini/swatch-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-illuminating-finish-powder-abloom-mini",
+    "brand": "CANMAKE",
+    "line": "ベースメイク",
+    "jpName": "ベースメイク イルミネイティングフィニッシュパウダー　～Abloom～　mini",
+    "jpTitle": "イルミネイティングフィニッシュパウダー　～Abloom～　mini",
+    "jpDescription": "繊細パールでトーンUPが続く！\nイルミネイティングフィニッシュパウダー　～Abloom～の持ち歩きやすいminiサイズ！\n♥ひと塗りで透明感のある光沢ツヤ肌に\n・マシュマロフィニッシュパウダー ～Abloom～の繊細パール配合のツヤ肌タイプ\n・5色を混ぜて使うことで、肌のくすみや色ムラを補正し、顔色をトーンUP\n・濁りのない澄んだ肌が長時間続く\n・長時間乾燥しにくい\n♥水・汗に強く、長時間メイク崩れを防ぐ\n♥素肌感のある軽い仕上がりになる天然ミネラル成分配合\n♥美容液成分配合\n※パウダー表面に丸い跡が見えることがあります。これはパウダーを充填する際にできる跡です。品質上問題はございません。",
+    "priceJpyTaxIn": 880,
+    "priceJpyTaxFree": 800,
+    "seriesImage": "images/products/canmake-illuminating-finish-powder-abloom-mini/main.webp",
+    "detailImages": [
+      "images/products/canmake-illuminating-finish-powder-abloom-mini/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom-mini/",
+    "scrapedAt": "2026-12-12T17:16:38.656Z",
+    "shades": [
+      {
+        "code": null,
+        "nameEn": "[01]Hydrangea Garden",
+        "jpName": "ラベンダーカラーで儚げ透明感UP",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "With a lavender shade that delicately boosts translucence!",
+        "jpRemark": "※一部店舗での販売商品です。\n※パウダー表面に丸い跡が見えることがあります。これはパウダーを充填する際にできる跡です。\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品です。\nいずれも品質上問題はございません。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-illuminating-finish-powder-abloom-mini/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-illuminating-finish-powder-abloom-mini/variant-1-2.webp",
+          "images/products/canmake-illuminating-finish-powder-abloom-mini/variant-1-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-illuminating-finish-powder-abloom-mini/swatch-1.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "",
+        "jpName": "",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": null,
+        "extraImages": [],
+        "swatchImage": null
+      }
+    ]
+  },
+  {
+    "id": "canmake-clear-veil-setting-powder",
+    "brand": "CANMAKE",
+    "line": "ベースメイク",
+    "jpName": "ベースメイク クリアヴェールセッティングパウダー",
+    "jpTitle": "クリアヴェールセッティングパウダー",
+    "jpDescription": "まるで極薄の粉ヴェール💙\n崩れにくい&テカリ防止の透明感セッティングパウダー\n♥軽いつけ心地でサラサラ\n・微細なパウダーを使用し、フリーズドライ処方で、軽いつけ心地となめらかなテクスチャーを実現\n・まるで極薄ヴェールのように粉っぽさが少ない使用感なのに、サラサラとした仕上がりが続く\n♥崩れにくいのに乾燥しにくい\n♥ノンパールながらも程よいツヤ\n・高い透明性と光沢感が特徴の「合成フルオロフロゴパイト」を配合\n・それによって、ノンパールながらも程よいツヤがある肌に\n・塗り重ねても白っぽく感じず、ベースメイク(化粧下地、ファンデーション等)のツヤ仕上がりを打ち消さずに程よい光沢感を演出\n8種の保湿成分配合\n*スクワラン、グリセリン、水添レシチン、ヒマワリ種子油、ヒアルロン酸Na、ホホバ種子油、ナイアシンアミド、ローズマリー葉エキス\nバラベン、香料、タール色素、鉱物油、アルコール\n→フリー",
+    "priceJpyTaxIn": 1078,
+    "priceJpyTaxFree": 980,
+    "seriesImage": "images/products/canmake-clear-veil-setting-powder/main.webp",
+    "detailImages": [
+      "images/products/canmake-clear-veil-setting-powder/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/clear-veil-setting-powder/",
+    "scrapedAt": "2026-12-12T17:16:41.612Z",
+    "shades": [
+      {
+        "code": null,
+        "nameEn": " [01]Mystic Clear",
+        "jpName": "まるで塗っていないかのような、万能クリア",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "Versatile clear formula looks like you’re wearing nothing at all.",
+        "jpRemark": "※2026年3月上旬プラザ先行発売予定\n※2026年3月下旬ロフト先行発売予定\n※2026年4月上旬一部イオン先行発売予定\n※2026年4月下旬先行発売予定\n※2026年10月以降定番導入予定",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-clear-veil-setting-powder/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-clear-veil-setting-powder/variant-1-2.webp",
+          "images/products/canmake-clear-veil-setting-powder/variant-1-3.webp",
+          "images/products/canmake-clear-veil-setting-powder/variant-1-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-clear-veil-setting-powder/swatch-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-moon-glow-hightlighter",
+    "brand": "CANMAKE",
+    "line": "ハイライター",
+    "jpName": "ハイライター ムーングロウハイライター",
+    "jpTitle": "ムーングロウハイライター",
+    "jpDescription": "月光のような上品つやで立体感\nベイクド製法のハイライター\n★上品な華やかさと自然な立体感を演出\n・パールを潰さずに焼き固める事で、パールの輝きを活かせるベイクド製法を採用\n・面で光り輝いているような仕上がりに\n★繊細パール高配合",
+    "priceJpyTaxIn": 880,
+    "priceJpyTaxFree": 800,
+    "seriesImage": "images/products/canmake-moon-glow-hightlighter/main.webp",
+    "detailImages": [],
+    "sourceUrl": "https://www.canmake.com/item/detail/moon-glow-hightlighter/",
+    "scrapedAt": "2026-12-12T17:16:44.748Z",
+    "shades": [
+      {
+        "code": "BCC-22034_20250430_FCP_01_01",
+        "nameEn": "[01]Moon Glow White",
+        "jpName": "透明感のある肌に魅せるホワイトベージュ",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A white-beige that gives skin a luxurious appearance.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-moon-glow-hightlighter/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-moon-glow-hightlighter/variant-1-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-moon-glow-hightlighter/swatch-1.webp"
+      },
+      {
+        "code": "BCC-22034_20250430_FCP_01_02",
+        "nameEn": "[02]Moon Glow Pink",
+        "jpName": "愛らしさをプラスするライトピンク",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A light pink that adds a touch of sweetness.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-moon-glow-hightlighter/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-moon-glow-hightlighter/variant-2-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-moon-glow-hightlighter/swatch-2.webp"
+      },
+      {
+        "code": "BCC-22034_20250430_FCP_01_03",
+        "nameEn": "[03]Moon Glow Lilac",
+        "jpName": "透明感とかわいらしさを引き出すライラックピンク",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A lilac pink that brings out your translucent prettiness.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-moon-glow-hightlighter/variant-3.webp",
+        "extraImages": [
+          "images/products/canmake-moon-glow-hightlighter/variant-3-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-moon-glow-hightlighter/swatch-3.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-munyutto-highlighter",
+    "brand": "CANMAKE",
+    "line": "ハイライター",
+    "jpName": "ハイライター むにゅっとハイライター",
+    "jpTitle": "むにゅっとハイライター",
+    "jpDescription": "むにゅっと生レアな質感♡\n繊細パールぎっしり配合のハイライター\n★“むにゅっ”とした質感で、お肌にぴたっと密着\n・あふれ出すようなうるっとツヤで、透明感のある光沢肌に仕上がる\n・塗るとサラッとした仕上がりで長時間ヨレにくい\n★水・汗・皮脂に強い\n★こすれ落ちしにくい\n★長時間ヨレにくい\n★7種の美容保湿成分配合\nスクワラン・ホホバ種子油・オリーブ果実油・カニナバラ果実油・セラミドNP・パルミチン酸レチノール・ツボクサ葉エキス",
+    "priceJpyTaxIn": 638,
+    "priceJpyTaxFree": 580,
+    "seriesImage": "images/products/canmake-munyutto-highlighter/main.webp",
+    "detailImages": [],
+    "sourceUrl": "https://www.canmake.com/item/detail/munyutto-highlighter/",
+    "scrapedAt": "2026-12-12T17:16:52.017Z",
+    "shades": [
+      {
+        "code": "BCC-22034_20221017_FCP_01_01",
+        "nameEn": "[01]Moonlight Gem",
+        "jpName": "光沢感のあるホワイトベージュ",
+        "jpCatch": "《シルバー・ベージュ・ゴールド偏光パール配合》",
+        "jpNotes": "",
+        "enText": "A lustrous white beige containing silver, beige, and gold light-polarizing pearl.",
+        "jpRemark": "※パール・ラメ配合色\n※充填時に入った気泡が点や線状に黒または白く見えることがありますが、品質上問題はございません。\n※指で強く押しすぎると、中身が崩れる可能性がございますので、ご注意ください。\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-munyutto-highlighter/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-munyutto-highlighter/variant-1-2.webp",
+          "images/products/canmake-munyutto-highlighter/variant-1-3.webp",
+          "images/products/canmake-munyutto-highlighter/variant-1-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-munyutto-highlighter/swatch-1.webp"
+      },
+      {
+        "code": "BCC-22034_20221017_FCP_01_02",
+        "nameEn": "[02]Rose Quartz",
+        "jpName": "肌なじみのいいピンク",
+        "jpCatch": "《シルバー・レッド偏光・ベージュ・レッドパール配合》",
+        "jpNotes": "",
+        "enText": "A pink that blends in well with your skin, containing red light-polarizing pearl, and silver, beige, and red pearl.",
+        "jpRemark": "※パール・ラメ配合色\n※充填時に入った気泡が点や線状に黒または白く見えることがありますが、品質上問題はございません。\n※指で強く押しすぎると、中身が崩れる可能性がございますので、ご注意ください。\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-munyutto-highlighter/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-munyutto-highlighter/variant-2-2.webp",
+          "images/products/canmake-munyutto-highlighter/variant-2-3.webp",
+          "images/products/canmake-munyutto-highlighter/variant-2-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-munyutto-highlighter/swatch-2.webp"
+      },
+      {
+        "code": "BCC-22034_20221017_FCP_01_03",
+        "nameEn": "[03]Warm Rutile",
+        "jpName": "肌なじみバツグンなベージュ",
+        "jpCatch": "《シルバー・ベージュ・ゴールド偏光・レッド偏光パール配合》",
+        "jpNotes": "",
+        "enText": "A beige that blends in perfectly with your skin, enhanced with silver, beige.",
+        "jpRemark": "※パール・ラメ配合色\n※充填時に入った気泡が点や線状に黒または白く見えることがありますが、品質上問題はございません。\n※指で強く押しすぎると、中身が崩れる可能性がございますので、ご注意ください。\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-munyutto-highlighter/variant-3.webp",
+        "extraImages": [
+          "images/products/canmake-munyutto-highlighter/variant-3-2.webp",
+          "images/products/canmake-munyutto-highlighter/variant-3-3.webp",
+          "images/products/canmake-munyutto-highlighter/variant-3-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-munyutto-highlighter/swatch-3.webp"
+      },
+      {
+        "code": "BCC-22034_20221017_FCP_01_04",
+        "nameEn": "[04]Blue Topaz",
+        "jpName": "透き通るような涼しげブルー",
+        "jpCatch": "《シルバー・ブルー偏光・ブルーのパール配合》",
+        "jpNotes": "",
+        "enText": "A blue that creates a delicate translucence with silver, blue, and blue light-polarizing pearl.",
+        "jpRemark": "※パール・ラメ配合色\n※充填時に入った気泡が点や線状に黒または白く見えることがありますが、品質上問題はございません。\n※指で強く押しすぎると、中身が崩れる可能性がございますので、ご注意ください。\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-munyutto-highlighter/variant-4.webp",
+        "extraImages": [
+          "images/products/canmake-munyutto-highlighter/variant-4-2.webp",
+          "images/products/canmake-munyutto-highlighter/variant-4-3.webp",
+          "images/products/canmake-munyutto-highlighter/variant-4-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-munyutto-highlighter/swatch-4.webp"
+      },
+      {
+        "code": "BCC-22034_20221017_FCP_01_05",
+        "nameEn": "[05]Amethyst Bloom",
+        "jpName": "儚さのある上品な白みパープル",
+        "jpCatch": "《シルバー·ブルー·レッド·ブルー偏光·パープル偏光のパールを配合》",
+        "jpNotes": "",
+        "enText": "A delicate, sophisticated white-purple with silver, blue, red,",
+        "jpRemark": "※充填時に入った気泡が点や線状に黒または白く見えることがありますが、品質上問題はございません。\n※指で強く押しすぎると、中身が崩れる可能性がございますので、ご注意ください。\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "isNew": true,
+        "isLimited": false,
+        "image": "images/products/canmake-munyutto-highlighter/variant-5.webp",
+        "extraImages": [
+          "images/products/canmake-munyutto-highlighter/variant-5-2.webp",
+          "images/products/canmake-munyutto-highlighter/variant-5-3.webp",
+          "images/products/canmake-munyutto-highlighter/variant-5-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-munyutto-highlighter/swatch-5.webp"
+      },
+      {
+        "code": "BCC-22034_20221017_FCP_01_06",
+        "nameEn": "[06]Pink Topaz",
+        "jpName": "かわいさあふれる透明感ピンク",
+        "jpCatch": "《シルバー·ピンク·レッド偏光·パープル偏光のパールを配合》",
+        "jpNotes": "",
+        "enText": "An adorable translucent pink with silver, pink, and red and purple light-polarizing pearl.",
+        "jpRemark": "※2026年11月下旬先行発売予定\n※2027年4月以降順次定番導入予定\n\n※パール・ラメ配合色\n※充填時に入った気泡が点や線状に黒または白く見えることがありますが、品質上問題はございません。\n※指で強く押しすぎると、中身が崩れる可能性がございますので、ご注意ください。\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "isNew": true,
+        "isLimited": false,
+        "image": "images/products/canmake-munyutto-highlighter/variant-6.webp",
+        "extraImages": [
+          "images/products/canmake-munyutto-highlighter/variant-6-2.webp",
+          "images/products/canmake-munyutto-highlighter/variant-6-3.webp",
+          "images/products/canmake-munyutto-highlighter/variant-6-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-munyutto-highlighter/swatch-6.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-star-lumiere-highlighter",
+    "brand": "CANMAKE",
+    "line": "ハイライター",
+    "jpName": "ハイライター スタールミエールハイライター",
+    "jpTitle": "スタールミエールハイライター",
+    "jpDescription": "高輝度ラメが星のように輝く\nきらめくリキッドハイライター\n★高輝度のラメを配合\n・面で光るパールと、光をキラキラと反射するラメを組み合わせているため、角度によって変化する奥行きのある輝きを演出\n・星のような美しい輝きが持続！\n★うるんだツヤ感\n・透き通ったうるんだようなツヤ感を演出するため、粉っぽい隠ぺい感が苦手な方にもおすすめ！\n★リキッドならではのうるおう使用感\n・みずみずしく伸び広がり、しっとりうるおう使用感\n・乾くとツヤがあるのにべたつきにくい\n★水・汗・皮脂に強く、崩れにくい\n・高密着処方のため、水・汗・皮脂に強く、崩れにくい\n・ラメが毛穴に溜まりにくく、お肌の凹凸が目立ちにくい\n★塗りやすい斜めチップ\n・ピンポイントにのせやすい、斜めチップを採用\n・チップの面が斜めにカットされているので点置きしやすく、 先細部分は目頭などの細かい場所にも塗りやすい\n★7種の保湿成分配合\nグリチルリチン酸2K、スクワラン、セラミドNP、ナイアシンアミド、ヒアルロン酸Na、ソメイヨシノ葉エキス、ローズマリー葉エキス\n★フリー成分\nパラベン、アルコール、鉱物油⇒フリー",
+    "priceJpyTaxIn": 880,
+    "priceJpyTaxFree": 800,
+    "seriesImage": "images/products/canmake-star-lumiere-highlighter/main.webp",
+    "detailImages": [
+      "images/products/canmake-star-lumiere-highlighter/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/star-lumiere-highlighter/",
+    "scrapedAt": "2026-12-12T17:16:54.672Z",
+    "shades": [
+      {
+        "code": "BCC-22034_20261009_FCP_01_01",
+        "nameEn": "[01] Stardust White",
+        "jpName": "ホワイトとブルーの高輝度ラメを配合した、上品に輝くホワイト系",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "White-toned highlighter with a sophisticated sparkle, containing high-intensity white, white light-polarizing, and blue light-polarizing glitter.",
+        "jpRemark": "※2026年8月下旬ロフト先行発売予定\n※2026年9月下旬プラザ先行発売予定\n※2026年10月下旬先行発売予定\n※2026年12月下旬以降順次定番導入予定",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-star-lumiere-highlighter/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-star-lumiere-highlighter/variant-1-2.webp",
+          "images/products/canmake-star-lumiere-highlighter/variant-1-3.webp",
+          "images/products/canmake-star-lumiere-highlighter/variant-1-4.webp"
+        ],
+        "swatchImage": "images/products/canmake-star-lumiere-highlighter/swatch-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-shading-powder",
+    "brand": "CANMAKE",
+    "line": "シェーディング",
+    "jpName": "シェーディング シェーディングパウダー",
+    "jpTitle": "シェーディングパウダー",
+    "jpDescription": "サッとひと刷けで、憧れの立体小顔美人に\n♥フェイスラインにキレイな立体感を出して、小顔に仕上げるシェーディングパウダー\n♥毛量たっぷり！やわらかなダブルエンドブラシ付\n・自然な陰影が出せる平ブラシ付で、持ち運びにも便利",
+    "priceJpyTaxIn": 748,
+    "priceJpyTaxFree": 680,
+    "seriesImage": "images/products/canmake-shading-powder/main.webp",
+    "detailImages": [
+      "images/products/canmake-shading-powder/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/shading-powder/",
+    "scrapedAt": "2026-12-12T17:16:59.305Z",
+    "shades": [
+      {
+        "code": "BCC-22034_20190611_FCP_01_01",
+        "nameEn": "[01]Danish Brown",
+        "jpName": "迷ったらコレ！",
+        "jpCatch": "肌なじみの良いイエローブラウン",
+        "jpNotes": "",
+        "enText": "A yellowish brown, which creates a soft, natural shadow. Recommended for those with a fair complexion and those who are new to the art of shading.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-shading-powder/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-shading-powder/variant-1-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-shading-powder/swatch-1.webp"
+      },
+      {
+        "code": "BCC-22034_20190611_FCP_01_03",
+        "nameEn": "[04]Ice Gray Brown",
+        "jpName": "ほんのり色づく青みのあるグレー系ブラウン",
+        "jpCatch": "ブルーベースさんや色白さんにオススメ",
+        "jpNotes": "",
+        "enText": "A blue-tinged gray-brown for delicate shading.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-shading-powder/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-shading-powder/variant-2-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-shading-powder/swatch-2.webp"
+      },
+      {
+        "code": "BCC-22034_20190611_FCP_01_04",
+        "nameEn": "[05]Moon Greige",
+        "jpName": "ほんのり色づく黄みのあるグレージュ",
+        "jpCatch": "イエローベースさんにオススメ",
+        "jpNotes": "",
+        "enText": "A greige that provides a delicate touch of yellow.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-shading-powder/variant-3.webp",
+        "extraImages": [
+          "images/products/canmake-shading-powder/variant-3-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-shading-powder/swatch-3.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-nose-shadow-maker",
+    "brand": "CANMAKE",
+    "line": "シェーディング",
+    "jpName": "シェーディング ノーズシャドウメーカー",
+    "jpTitle": "ノーズシャドウメーカー",
+    "jpDescription": "光と影で理想の鼻筋メイク\nノーズ用シェーディング×ハイライト\n♥ノーズメイクに特化したシェーディング×ハイライトのパレット\n・メリハリのある鼻筋に仕上がり、顔に立体感が生まれます\n・シェーディングはより自然に近い影色のグレー系で、わざとらしくない鼻筋を演出\n・ハイライトは悪目立ちしない繊細パールで、白浮きしにくく自然なツヤに…♡\n♥ノーズメイクに特化したダブルエンドブラシ",
+    "priceJpyTaxIn": 748,
+    "priceJpyTaxFree": 680,
+    "seriesImage": "images/products/canmake-nose-shadow-maker/main.webp",
+    "detailImages": [
+      "images/products/canmake-nose-shadow-maker/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/nose-shadow-maker/",
+    "scrapedAt": "2026-12-12T17:17:02.450Z",
+    "shades": [
+      {
+        "code": "BCC-22034_20230310_FCP_01_01",
+        "nameEn": "[01]Greige Yellow",
+        "jpName": "暖色系グレーシェーディング×イエロー寄りハイライト",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "Warm-toned gray contouring powder teamed with a yellowish highlighter.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-nose-shadow-maker/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-nose-shadow-maker/variant-1-2.webp",
+          "images/products/canmake-nose-shadow-maker/variant-1-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-nose-shadow-maker/swatch-1.webp"
+      },
+      {
+        "code": "BCC-22034_20230310_FCP_01_02",
+        "nameEn": "[02]Grayish Pink",
+        "jpName": "寒色系グレーシェーディング×ピンク寄りハイライト",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "Cool-toned gray contouring powder teamed with a pinkish highlighter.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-nose-shadow-maker/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-nose-shadow-maker/variant-2-2.webp",
+          "images/products/canmake-nose-shadow-maker/variant-2-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-nose-shadow-maker/swatch-2.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-moist-prism-primer",
+    "brand": "CANMAKE",
+    "line": "ベース",
+    "jpName": "ベース モイストプリズムプライマー",
+    "jpTitle": "モイストプリズムプライマー",
+    "jpDescription": "内側から発光するようなお肌へ♡\n立体ツヤ肌仕上げの美容液保湿下地\n♥立体感とうるおいのあるツヤ肌に\n・高輝度パール×17種の美容保湿成分配合\n・みずみずしいテクスチャーで伸びがよく、ムラなく塗れる\n・色ムラ・毛穴・くすみも自然にカバーし、透明感のあるお肌に\n♥使いやすいポンプタイプ",
+    "priceJpyTaxIn": 990,
+    "priceJpyTaxFree": 900,
+    "seriesImage": "images/products/canmake-moist-prism-primer/main.webp",
+    "detailImages": [
+      "images/products/canmake-moist-prism-primer/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/moist-prism-primer/",
+    "scrapedAt": "2026-12-12T17:17:05.360Z",
+    "shades": [
+      {
+        "code": null,
+        "nameEn": "[01]Light Beige",
+        "jpName": "顔色を自然に整えるベージュ",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A beige that naturally evens out your complexion",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-moist-prism-primer/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-moist-prism-primer/variant-1-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-moist-prism-primer/swatch-1.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "[02]Sweet Pink",
+        "jpName": "血色感をプラスするピンク",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A pink that adds a touch of rosiness to your complexion",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-moist-prism-primer/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-moist-prism-primer/variant-2-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-moist-prism-primer/swatch-2.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "[03]Pale Blue",
+        "jpName": "透明感を演出するブルー",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A blue that enhances translucence",
+        "jpRemark": "※一部店舗での販売商品です。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-moist-prism-primer/variant-3.webp",
+        "extraImages": [
+          "images/products/canmake-moist-prism-primer/variant-3-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-moist-prism-primer/swatch-3.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-mermaid-skin-gel-uv",
+    "brand": "CANMAKE",
+    "line": "ベース",
+    "jpName": "ベース マーメイドスキンジェルUV",
+    "jpTitle": "マーメイドスキンジェルUV",
+    "jpDescription": "パシャッと爽快！\n化粧水感覚で使えるUVジェル\n♥国内最強レベルのUVカット効果で紫外線から肌を守る\n・肌にのばすとパシャッとはじける水感ジェルでみずみずしく軽い仕上がり\n・顔だけでなく全身にも使用可能\n・洗顔後、これ１本でスキンケア・保湿下地・UVカット下地として使用可能\n※2～3時間ごとにこまめに塗り直しをしてください。\nまた、肌をタオル等で拭いた際も塗り直しを推奨いたします。",
+    "priceJpyTaxIn": 770,
+    "priceJpyTaxFree": 700,
+    "seriesImage": "images/products/canmake-mermaid-skin-gel-uv/main.webp",
+    "detailImages": [],
+    "sourceUrl": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv/",
+    "scrapedAt": "2026-12-12T17:17:09.400Z",
+    "shades": [
+      {
+        "code": null,
+        "nameEn": "[01]Clear",
+        "jpName": "どんな肌色の人でも使える無色タイプ",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "Colorless type ideal for any complexion.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-mermaid-skin-gel-uv/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-mermaid-skin-gel-uv/variant-1-2.webp",
+          "images/products/canmake-mermaid-skin-gel-uv/variant-1-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-mermaid-skin-gel-uv/swatch-1.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "[02]White",
+        "jpName": "白肌を演出する白色タイプ",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "White type to showcase your fairness",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-mermaid-skin-gel-uv/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-mermaid-skin-gel-uv/variant-2-2.webp",
+          "images/products/canmake-mermaid-skin-gel-uv/variant-2-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-mermaid-skin-gel-uv/swatch-2.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "[C01]Cica* Mint",
+        "jpName": "【CICAエキス※配合タイプ】※ツボクサ葉エキス（整肌成分）",
+        "jpCatch": "赤み&くすみを補正するグリーンタイプ",
+        "jpNotes": "",
+        "enText": "*Centella asiatica leaf extract\nGreen-tinted formula corrects redness and dullness to enhance translucence.",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-mermaid-skin-gel-uv/variant-3.webp",
+        "extraImages": [
+          "images/products/canmake-mermaid-skin-gel-uv/variant-3-2.webp",
+          "images/products/canmake-mermaid-skin-gel-uv/variant-3-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-mermaid-skin-gel-uv/swatch-3.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "【Formulated with niacinamide*3】 *3 Moisturizing ingredient Purple-tinted formula corrects yellowness and dullness.",
+        "jpName": "【ナイアシンアミド※配合タイプ】※保湿成分",
+        "jpCatch": "黄み＆くすみを補正するパープル",
+        "jpNotes": "",
+        "enText": "Splash! Feel as fresh as a mermaid princess♥",
+        "jpRemark": "",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-mermaid-skin-gel-uv/variant-4.webp",
+        "extraImages": [
+          "images/products/canmake-mermaid-skin-gel-uv/variant-4-2.webp",
+          "images/products/canmake-mermaid-skin-gel-uv/variant-4-3.webp"
+        ],
+        "swatchImage": "images/products/canmake-mermaid-skin-gel-uv/swatch-4.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-poreless-airy-base",
+    "brand": "CANMAKE",
+    "line": "ベース",
+    "jpName": "ベース ポアレスエアリーベース",
+    "jpTitle": "ポアレスエアリーベース",
+    "jpDescription": "凹凸も毛穴も補正する毛穴下地\n♥お肌のお悩みなかったことに\n・気になる凹凸・毛穴・テカリをカバーするスフレ状化粧下地\n・ふわっと軽いつけ心地でフラットなサラサラ肌を演出\n♥美容保湿成分配合\n・乾燥によるカサつきも防止\n♥ノンケミカル処方（紫外線吸収剤不使用）",
+    "priceJpyTaxIn": 770,
+    "priceJpyTaxFree": 700,
+    "seriesImage": "images/products/canmake-poreless-airy-base/main.webp",
+    "detailImages": [],
+    "sourceUrl": "https://www.canmake.com/item/detail/poreless-airy-base/",
+    "scrapedAt": "2026-12-12T17:17:11.985Z",
+    "shades": [
+      {
+        "code": null,
+        "nameEn": "[01]Pure White",
+        "jpName": "トーンUP効果のあるホワイト",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "White brightens your skin tone.",
+        "jpRemark": "※一部店舗での販売商品です。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-poreless-airy-base/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-poreless-airy-base/variant-1-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-poreless-airy-base/swatch-1.webp"
+      },
+      {
+        "code": null,
+        "nameEn": "[02]Natural Beige",
+        "jpName": "くすみ・色ムラをカバーするベージュ",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "A beige that blends in well with your skin, while concealing any unevenness of tone.",
+        "jpRemark": "※一部店舗での販売商品です。",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-poreless-airy-base/variant-2.webp",
+        "extraImages": [
+          "images/products/canmake-poreless-airy-base/variant-2-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-poreless-airy-base/swatch-2.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-mermaid-skin-gel-uv-oil-block",
+    "brand": "CANMAKE",
+    "line": "ベースメイク",
+    "jpName": "ベースメイク マーメイドスキンジェルUV(オイルブロック)",
+    "jpTitle": "マーメイドスキンジェルUV(オイルブロック)",
+    "jpDescription": "化粧水感覚のみずみずしい日焼け止めジェル\n「マーメイドスキンジェルUV」のオイルブロックタイプ\n♥サラサラ肌持続のオイルブロックタイプ\n・皮脂吸着成分配合で化粧崩れの原因となる皮脂(ベタつきやテカリ)を吸着し、メイク崩れしにくく、テカリを防止\n・サラサラ肌が持続\n・汗でも崩れにくい\n♥みずみずしいUVカットの日焼け止め\n・ベタつきにくく、お肌にみずみずしくなじむ水感ジェル\n♥化粧水感覚でメイク下地まで完成\n・保湿下地·UVカット下地として使用できます\n・肌にうるおいを与えて、ファンデーションのノリ・つきを高めます\n♥8種の美容保湿成分配合\nヒアルロン酸Na、グルコシルセラミド、ハトムギ種子エキス、\nツボクサエキス、スクワラン、ホホバ種子油、\nメマツヨイグサ種子エキス、アーチチョーク葉エキス\n♥単品使用時は洗顔料·石けんでオフOK",
+    "priceJpyTaxIn": 770,
+    "priceJpyTaxFree": 700,
+    "seriesImage": "images/products/canmake-mermaid-skin-gel-uv-oil-block/main.webp",
+    "detailImages": [],
+    "sourceUrl": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv-oil-block/",
+    "scrapedAt": "2026-12-12T17:17:14.185Z",
+    "shades": [
+      {
+        "code": null,
+        "nameEn": "［01] Clear White",
+        "jpName": "白浮きしにくい万能な クリアホワイト",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "Versatile clear formula that",
+        "jpRemark": "※2026年4月下旬先行発売予定\n※2026年7月以降定番導入予定",
+        "isNew": false,
+        "isLimited": false,
+        "image": "images/products/canmake-mermaid-skin-gel-uv-oil-block/variant-1.webp",
+        "extraImages": [
+          "images/products/canmake-mermaid-skin-gel-uv-oil-block/variant-1-2.webp"
+        ],
+        "swatchImage": "images/products/canmake-mermaid-skin-gel-uv-oil-block/swatch-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "canmake-marshmallow-finish-powder-brush",
+    "brand": "CANMAKE",
+    "line": "ツール",
+    "jpName": "ツール マシュマロフィニッシュパウダーブラシ",
+    "jpTitle": "マシュマロフィニッシュパウダーブラシ",
+    "jpDescription": "持ち運びに便利♡\nマシュマロフィニッシュパウダーシリーズ専用フェイスブラシ\n♥パフよりもナチュラルなふわっふわマット肌に仕上げたい方にオススメ\n・肌当たりなめらかな“毛量たっぷりラウンドブラシ”\n♥マシュマロフィニッシュパウダーシリーズのコンパクトに収納できるので、外でも手軽にお直し可能\nMADE IN CHINA",
+    "priceJpyTaxIn": 528,
+    "priceJpyTaxFree": 480,
+    "seriesImage": "images/products/canmake-marshmallow-finish-powder-brush/main.webp",
+    "detailImages": [
+      "images/products/canmake-marshmallow-finish-powder-brush/detail-1.webp"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/marshmallow-finish-powder-brush/",
+    "scrapedAt": "2026-12-12T17:17:15.962Z",
+    "shades": [
+      {
+        "code": null,
+        "nameEn": "",
+        "jpName": "",
+        "jpCatch": "",
+        "jpNotes": "",
+        "enText": "",
+        "jpRemark": "※一部店舗での販売商品です。",
+        "isNew": false,
+        "isLimited": false,
+        "image": null,
+        "extraImages": [],
+        "swatchImage": null
+      }
+    ]
   }
 ]

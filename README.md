@@ -82,7 +82,7 @@ node scripts/scrape-bruleemerize.mjs
 
 ## 資料結構
 
-見 `src/types.ts`。`sample: true` 代表範例資料（目前 CEZANNE／KATE／excel 三款為示意商品與 SVG 圖，`scripts/gen-sample-images.mjs` 產生），卡片上會標示「範例」。
+見 `src/types.ts`。若設 `sample: true`，卡片上會標示「範例」（示意資料用）。
 
 ## 注意
 

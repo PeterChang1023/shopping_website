@@ -6,8 +6,23 @@
     "tagline": "挑色號、試香味，藥妝店一次買齊",
     "dataFile": "data/beauty.json",
     "primaryFacet": "type",
-    "primaryOptions": ["底妝", "唇彩", "眼影", "頰彩", "指彩護甲", "保養"],
-    "secondaryFacets": ["brand"],
+    "primaryOptions": [
+      "妝前・防曬",
+      "氣墊粉餅",
+      "遮瑕",
+      "蜜粉",
+      "打亮",
+      "修容",
+      "頰彩",
+      "唇彩",
+      "眼影",
+      "指彩護甲",
+      "保養",
+      "工具"
+    ],
+    "secondaryFacets": [
+      "brand"
+    ],
     "variantLabel": "色號／香味"
   },
   {
@@ -17,8 +32,19 @@
     "tagline": "各地限定甜點與名產，送人自用都適合",
     "dataFile": "data/souvenir.json",
     "primaryFacet": "region",
-    "primaryOptions": ["東京", "神奈川", "大阪", "京都", "北海道", "福岡", "機場"],
-    "secondaryFacets": ["type", "brand"],
+    "primaryOptions": [
+      "東京",
+      "神奈川",
+      "大阪",
+      "京都",
+      "北海道",
+      "福岡",
+      "機場"
+    ],
+    "secondaryFacets": [
+      "type",
+      "brand"
+    ],
     "variantLabel": "口味／規格"
   }
 ]

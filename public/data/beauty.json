@@ -630,16 +630,22 @@
     ]
   },
   {
-    "id": "cezanne-watery-tint-lip",
-    "brand": "CEZANNE",
-    "name": "水光潤色唇釉",
-    "jpName": "ウォータリーティントリップ",
-    "type": "唇彩",
-    "description": "水感透亮的染唇釉，薄擦自然透色、疊擦顯色飽滿，持色度佳又不易乾燥。（範例資料：名稱、色號與價格為示意，非官方商品資訊）",
-    "priceJpyTaxIn": 660,
-    "priceJpyTaxFree": 600,
-    "seriesImage": "images/products/cezanne-watery-tint-lip/main.svg",
-    "sample": true,
+    "id": "canmake-moist-prism-primer",
+    "brand": "CANMAKE",
+    "name": "光澤保濕妝前乳",
+    "jpName": "モイストプリズムプライマー",
+    "type": "妝前・防曬",
+    "specs": [
+      {
+        "label": "備註",
+        "value": "03 號僅部分門市販售"
+      }
+    ],
+    "description": "打造由內透光般肌膚的美容液保濕妝前乳。\n・高亮度珠光 × 17 種美容保濕成分，呈現立體水潤光澤肌\n・水潤質地好推勻，自然修飾色不均、毛孔與暗沉\n・好用的按壓式設計",
+    "priceJpyTaxIn": 990,
+    "priceJpyTaxFree": 900,
+    "seriesImage": "images/products/canmake-moist-prism-primer/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/moist-prism-primer/",
     "stores": [
       {
         "id": "matsukiyo",
@@ -650,92 +656,11 @@
         "id": "donki",
         "name": "唐吉訶德",
         "mapQuery": "ドン・キホーテ"
-      },
-      {
-        "id": "sundrug",
-        "name": "SUNDRUG",
-        "mapQuery": "サンドラッグ"
       },
       {
         "id": "loft",
         "name": "LOFT",
         "mapQuery": "ロフト LOFT"
-      }
-    ],
-    "shades": [
-      {
-        "code": "01",
-        "name": "珊瑚粉",
-        "jpName": "コーラルピンク",
-        "note": "明亮有元氣的珊瑚粉",
-        "swatchHex": "#E8837A",
-        "image": "images/products/cezanne-watery-tint-lip/variant-1.svg",
-        "swatchImage": "images/products/cezanne-watery-tint-lip/swatch-1.svg"
-      },
-      {
-        "code": "02",
-        "name": "玫瑰紅",
-        "jpName": "ローズ",
-        "note": "優雅好駕馭的玫瑰色",
-        "swatchHex": "#C2556B",
-        "image": "images/products/cezanne-watery-tint-lip/variant-2.svg",
-        "swatchImage": "images/products/cezanne-watery-tint-lip/swatch-2.svg"
-      },
-      {
-        "code": "03",
-        "name": "杏桃橘",
-        "jpName": "アプリコット",
-        "note": "溫暖柔和的杏桃橘",
-        "swatchHex": "#EE9A6B",
-        "image": "images/products/cezanne-watery-tint-lip/variant-3.svg",
-        "swatchImage": "images/products/cezanne-watery-tint-lip/swatch-3.svg"
-      },
-      {
-        "code": "04",
-        "name": "莓果紅",
-        "jpName": "ベリーレッド",
-        "note": "成熟有氣場的莓果紅",
-        "swatchHex": "#A3304A",
-        "image": "images/products/cezanne-watery-tint-lip/variant-4.svg",
-        "swatchImage": "images/products/cezanne-watery-tint-lip/swatch-4.svg"
-      },
-      {
-        "code": "05",
-        "name": "裸膚米",
-        "jpName": "ヌードベージュ",
-        "note": "低調日常的裸膚色",
-        "swatchHex": "#D4A08A",
-        "image": "images/products/cezanne-watery-tint-lip/variant-5.svg",
-        "swatchImage": "images/products/cezanne-watery-tint-lip/swatch-5.svg"
-      }
-    ]
-  },
-  {
-    "id": "kate-layer-eyes",
-    "brand": "KATE",
-    "name": "立體層次四色眼影盤",
-    "jpName": "レイヤードシャドウアイズ",
-    "type": "眼影",
-    "description": "四色一盤，從打底、加深到亮片點綴一次完成，粉質細緻服貼，輕鬆畫出立體深邃眼妝。（範例資料：名稱、色號與價格為示意，非官方商品資訊）",
-    "priceJpyTaxIn": 1540,
-    "priceJpyTaxFree": 1400,
-    "seriesImage": "images/products/kate-layer-eyes/main.svg",
-    "sample": true,
-    "stores": [
-      {
-        "id": "matsukiyo",
-        "name": "松本清藥妝",
-        "mapQuery": "マツモトキヨシ"
-      },
-      {
-        "id": "cocokara",
-        "name": "Cocokara Fine",
-        "mapQuery": "ココカラファイン"
-      },
-      {
-        "id": "donki",
-        "name": "唐吉訶德",
-        "mapQuery": "ドン・キホーテ"
       },
       {
         "id": "plaza",
@@ -745,61 +670,243 @@
     ],
     "shades": [
       {
-        "code": "BR-1",
-        "name": "暖調大地棕",
-        "shortName": "大地棕",
-        "jpName": "ウォームブラウン",
-        "note": "日常百搭的暖棕色系",
-        "swatchHex": "#C49A78",
-        "image": "images/products/kate-layer-eyes/variant-1.svg",
-        "swatchImage": "images/products/kate-layer-eyes/swatch-1.svg"
+        "name": "自然米",
+        "jpName": "Light Beige｜顔色を自然に整えるベージュ",
+        "code": "01",
+        "note": "自然調整膚色的米色",
+        "image": "images/products/canmake-moist-prism-primer/variant-1.webp",
+        "swatchImage": "images/products/canmake-moist-prism-primer/swatch-1.webp",
+        "swatchHex": "#FEEDE3"
       },
       {
-        "code": "RD-1",
-        "name": "乾燥玫瑰",
-        "jpName": "ドライローズ",
-        "note": "溫柔帶點霧感的玫瑰色系",
-        "swatchHex": "#C98C93",
-        "image": "images/products/kate-layer-eyes/variant-2.svg",
-        "swatchImage": "images/products/kate-layer-eyes/swatch-2.svg"
+        "name": "甜心粉",
+        "jpName": "Sweet Pink｜血色感をプラスするピンク",
+        "code": "02",
+        "note": "增添血色感的粉色",
+        "image": "images/products/canmake-moist-prism-primer/variant-2.webp",
+        "swatchImage": "images/products/canmake-moist-prism-primer/swatch-2.webp",
+        "swatchHex": "#F8C7CC"
       },
       {
-        "code": "PK-1",
-        "name": "蜜桃粉嫩",
-        "shortName": "蜜桃粉",
-        "jpName": "ピーチピンク",
-        "note": "甜美透亮的桃粉色系",
-        "swatchHex": "#F0B7A8",
-        "image": "images/products/kate-layer-eyes/variant-3.svg",
-        "swatchImage": "images/products/kate-layer-eyes/swatch-3.svg"
-      },
-      {
-        "code": "GD-1",
-        "name": "香檳金",
-        "jpName": "シャンパンゴールド",
-        "note": "微閃光澤的香檳金色系",
-        "swatchHex": "#DCC08F",
-        "image": "images/products/kate-layer-eyes/variant-4.svg",
-        "swatchImage": "images/products/kate-layer-eyes/swatch-4.svg"
+        "name": "淡藍",
+        "jpName": "Pale Blue｜透明感を演出するブルー",
+        "code": "03",
+        "note": "打造透明感的藍色（部分門市販售）",
+        "image": "images/products/canmake-moist-prism-primer/variant-3.webp",
+        "swatchImage": "images/products/canmake-moist-prism-primer/swatch-3.webp",
+        "swatchHex": "#DAE4F2"
       }
     ]
   },
   {
-    "id": "excel-soft-blush",
-    "brand": "excel",
-    "name": "柔霧光感頰彩",
-    "jpName": "ソフトグロウチーク",
-    "type": "頰彩",
-    "description": "細緻粉質打造由內而外透出的柔霧好氣色，可單擦也可疊加，層次自然不結塊。（範例資料：名稱、色號與價格為示意，非官方商品資訊）",
+    "id": "canmake-poreless-airy-base",
+    "brand": "CANMAKE",
+    "name": "毛孔隱形妝前慕斯",
+    "jpName": "ポアレスエアリーベース",
+    "type": "妝前・防曬",
+    "tags": [
+      "部分門市販售"
+    ],
+    "description": "同時修飾凹凸與毛孔的毛孔妝前乳。\n・舒芙蕾質地，遮蓋在意的凹凸、毛孔與出油\n・輕盈服貼，打造平滑清爽肌\n・含美容保濕成分，防止乾燥起屑\n・無化學防曬劑配方",
+    "priceJpyTaxIn": 770,
+    "priceJpyTaxFree": 700,
+    "seriesImage": "images/products/canmake-poreless-airy-base/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/poreless-airy-base/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "純淨白",
+        "jpName": "Pure White｜トーンUP効果のあるホワイト",
+        "code": "01",
+        "note": "提亮膚色的白色",
+        "image": "images/products/canmake-poreless-airy-base/variant-1.webp",
+        "swatchImage": "images/products/canmake-poreless-airy-base/swatch-1.webp",
+        "swatchHex": "#F0F0F1"
+      },
+      {
+        "name": "自然米",
+        "jpName": "Natural Beige｜くすみ・色ムラをカバーするベージュ",
+        "code": "02",
+        "note": "修飾暗沉與色不均的米色",
+        "image": "images/products/canmake-poreless-airy-base/variant-2.webp",
+        "swatchImage": "images/products/canmake-poreless-airy-base/swatch-2.webp",
+        "swatchHex": "#F6EAE5"
+      }
+    ]
+  },
+  {
+    "id": "canmake-mermaid-skin-gel-uv",
+    "brand": "CANMAKE",
+    "name": "人魚姬水感防曬凝膠",
+    "jpName": "マーメイドスキンジェルUV",
+    "type": "妝前・防曬",
+    "tags": [
+      "臉身兩用"
+    ],
+    "description": "像化妝水一樣使用、一拍就清爽的防曬凝膠。\n・日本國內最高等級的防曬係數，保護肌膚不受紫外線傷害\n・推開時水感爆開，水潤輕盈\n・臉部、身體皆可使用\n・洗臉後一瓶就能完成保養、保濕打底與防曬打底\n※請每 2～3 小時補擦一次，用毛巾擦拭後也建議補擦",
+    "priceJpyTaxIn": 770,
+    "priceJpyTaxFree": 700,
+    "seriesImage": "images/products/canmake-mermaid-skin-gel-uv/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "透明",
+        "jpName": "Clear｜どんな肌色の人でも使える無色タイプ",
+        "code": "01",
+        "note": "任何膚色都適用的無色款",
+        "image": "images/products/canmake-mermaid-skin-gel-uv/variant-1.webp",
+        "swatchImage": "images/products/canmake-mermaid-skin-gel-uv/swatch-1.webp",
+        "swatchHex": "#F5F4F1"
+      },
+      {
+        "name": "亮白",
+        "jpName": "White｜白肌を演出する白色タイプ",
+        "code": "02",
+        "note": "打造白皙感的白色款",
+        "image": "images/products/canmake-mermaid-skin-gel-uv/variant-2.webp",
+        "swatchImage": "images/products/canmake-mermaid-skin-gel-uv/swatch-2.webp",
+        "swatchHex": "#F5F4F1"
+      },
+      {
+        "name": "積雪草薄荷",
+        "jpName": "Cica* Mint｜【CICAエキス※配合タイプ】※ツボクサ葉エキス（整肌成分）",
+        "code": "C01",
+        "note": "含積雪草萃取（整肌成分），修飾泛紅與暗沉的綠色款",
+        "image": "images/products/canmake-mermaid-skin-gel-uv/variant-3.webp",
+        "swatchImage": "images/products/canmake-mermaid-skin-gel-uv/swatch-3.webp",
+        "swatchHex": "#D8FADE"
+      },
+      {
+        "name": "淡紫",
+        "jpName": "【ナイアシンアミド※配合タイプ】※保湿成分",
+        "note": "含菸鹼醯胺（保濕成分），修飾泛黃與暗沉的紫色款",
+        "image": "images/products/canmake-mermaid-skin-gel-uv/variant-4.webp",
+        "swatchImage": "images/products/canmake-mermaid-skin-gel-uv/swatch-4.webp",
+        "swatchHex": "#D5C5D6"
+      }
+    ]
+  },
+  {
+    "id": "canmake-mermaid-skin-gel-uv-oil-block",
+    "brand": "CANMAKE",
+    "name": "人魚姬水感防曬凝膠（控油款）",
+    "jpName": "マーメイドスキンジェルUV（オイルブロック）",
+    "type": "妝前・防曬",
+    "tags": [
+      "控油"
+    ],
+    "description": "「人魚姬水感防曬凝膠」的控油款，像化妝水一樣水潤的防曬凝膠。\n・含皮脂吸附成分，吸附造成脫妝的皮脂，不易脫妝、防止油光\n・清爽觸感持久，流汗也不易脫妝\n・可作為保濕打底與防曬打底，提升粉底服貼度\n・含 8 種美容保濕成分\n・單獨使用時可用洗面乳、肥皂卸除",
+    "priceJpyTaxIn": 770,
+    "priceJpyTaxFree": 700,
+    "seriesImage": "images/products/canmake-mermaid-skin-gel-uv-oil-block/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv-oil-block/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "清透白",
+        "jpName": "Clear White｜白浮きしにくい万能な クリアホワイト",
+        "code": "01",
+        "note": "不易泛白的萬用清透白",
+        "image": "images/products/canmake-mermaid-skin-gel-uv-oil-block/variant-1.webp",
+        "swatchImage": "images/products/canmake-mermaid-skin-gel-uv-oil-block/swatch-1.webp",
+        "swatchHex": "#F6F6F6"
+      }
+    ]
+  },
+  {
+    "id": "canmake-fit-glow-cushion",
+    "brand": "CANMAKE",
+    "name": "服貼光澤氣墊粉餅",
+    "jpName": "フィットグロウクッション",
+    "type": "氣墊粉餅",
+    "tags": [
+      "新色"
+    ],
+    "specs": [
+      {
+        "label": "備註",
+        "value": "鏡面保護貼請用牙籤等從邊緣掀起，避免用金屬等硬物刮傷鏡面"
+      }
+    ],
+    "description": "追求「薄透 × 光澤 × 不易脫妝」，呈現水潤透亮光澤肌的氣墊粉底。\n・像沒擦一樣的薄透感，均勻服貼\n・水潤輕盈不厚重\n・抗水、汗、皮脂，不易移位，剛上妝的美感持久\n・含 11 種美容保濕成分（6 種玻尿酸、神經醯胺 NP、菸鹼醯胺、A 醇、積雪草萃取、夏威夷果油）\n・水滴型粉撲，細節處也好上妝",
     "priceJpyTaxIn": 1650,
     "priceJpyTaxFree": 1500,
-    "seriesImage": "images/products/excel-soft-blush/main.svg",
-    "sample": true,
+    "seriesImage": "images/products/canmake-fit-glow-cushion/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/fit-glow-cushion/",
     "stores": [
       {
-        "id": "atcosme",
-        "name": "@cosme STORE",
-        "mapQuery": "アットコスメストア"
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
       },
       {
         "id": "loft",
@@ -810,50 +917,1190 @@
         "id": "plaza",
         "name": "PLAZA",
         "mapQuery": "PLAZA プラザ"
-      },
-      {
-        "id": "cocokara",
-        "name": "Cocokara Fine",
-        "mapQuery": "ココカラファイン"
       }
     ],
     "shades": [
       {
-        "code": "CS01",
-        "name": "杏仁奶茶",
-        "shortName": "杏仁奶茶",
-        "jpName": "アーモンドミルクティー",
-        "note": "低飽和的奶茶杏色",
-        "swatchHex": "#E3B29A",
-        "image": "images/products/excel-soft-blush/variant-1.svg",
-        "swatchImage": "images/products/excel-soft-blush/swatch-1.svg"
+        "name": "自然色",
+        "jpName": "Natural｜自然なベージュ",
+        "code": "02",
+        "note": "自然的米色",
+        "image": "images/products/canmake-fit-glow-cushion/variant-1.webp",
+        "swatchImage": "images/products/canmake-fit-glow-cushion/swatch-1.webp",
+        "swatchHex": "#E7BE9C"
       },
       {
-        "code": "CS02",
-        "name": "蜜桃粉",
-        "jpName": "ピーチピンク",
-        "note": "白裡透紅的蜜桃粉",
-        "swatchHex": "#EE9F9C",
-        "image": "images/products/excel-soft-blush/variant-2.svg",
-        "swatchImage": "images/products/excel-soft-blush/swatch-2.svg"
+        "name": "粉嫩自然色",
+        "jpName": "Pink Natural｜明るめピンクベージュ",
+        "code": "03",
+        "note": "偏亮的粉米色",
+        "image": "images/products/canmake-fit-glow-cushion/variant-2.webp",
+        "swatchImage": "images/products/canmake-fit-glow-cushion/swatch-2.webp",
+        "swatchHex": "#FBD4C8"
       },
       {
-        "code": "CS03",
-        "name": "玫瑰木",
-        "jpName": "ローズウッド",
-        "note": "沉穩知性的玫瑰木色",
-        "swatchHex": "#BD7A7C",
-        "image": "images/products/excel-soft-blush/variant-3.svg",
-        "swatchImage": "images/products/excel-soft-blush/swatch-3.svg"
+        "name": "中性米",
+        "jpName": "Neutral Beige｜黄みや赤みに偏りのない明るめのニュートラルなベージュ",
+        "code": "04",
+        "note": "不偏黃也不偏紅的明亮中性米色｜新色",
+        "image": "images/products/canmake-fit-glow-cushion/variant-3.webp",
+        "swatchImage": "images/products/canmake-fit-glow-cushion/swatch-3.webp",
+        "swatchHex": "#FBD6BC"
+      }
+    ]
+  },
+  {
+    "id": "canmake-color-mixing-concealer",
+    "brand": "CANMAKE",
+    "name": "三色調色遮瑕盤",
+    "jpName": "カラーミキシングコンシーラー",
+    "type": "遮瑕",
+    "description": "一盒就能調出專屬自己的膚色，質地清爽的三色遮瑕盤。\n・淺色、自然色、深色三色，多方位高遮蓋想遮的部位\n・附可自由調色的混色區\n・附鏡子與雙頭棒狀刷具\n・含保濕成分（玻尿酸、角鯊烷等）\n・無焦油系色素、防腐劑、紫外線吸收劑、香料；無化學防曬劑配方",
+    "priceJpyTaxIn": 825,
+    "priceJpyTaxFree": 750,
+    "seriesImage": "images/products/canmake-color-mixing-concealer/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/color-mixing-concealer/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
       },
       {
-        "code": "CS04",
-        "name": "珊瑚橘",
-        "jpName": "コーラルオレンジ",
-        "note": "健康活力的珊瑚橘",
-        "swatchHex": "#EF9A78",
-        "image": "images/products/excel-soft-blush/variant-4.svg",
-        "swatchImage": "images/products/excel-soft-blush/swatch-4.svg"
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "明亮米",
+        "jpName": "Light Beige｜明るめトーンのベージュパレット",
+        "code": "01",
+        "note": "偏亮色調的米色盤",
+        "image": "images/products/canmake-color-mixing-concealer/variant-1.webp",
+        "swatchImage": "images/products/canmake-color-mixing-concealer/swatch-1.webp",
+        "swatchHex": "#E3B081"
+      },
+      {
+        "name": "自然米",
+        "jpName": "Natural Beige｜標準的なトーンのベージュパレット",
+        "code": "02",
+        "note": "標準色調的米色盤",
+        "image": "images/products/canmake-color-mixing-concealer/variant-2.webp",
+        "swatchImage": "images/products/canmake-color-mixing-concealer/swatch-2.webp",
+        "swatchHex": "#D2996F"
+      },
+      {
+        "name": "橘米",
+        "jpName": "Orange Beige｜青クマカバーにオススメのオレンジ+ベージュパレット",
+        "code": "03",
+        "note": "推薦遮黑眼圈（青色）的橘色＋米色盤",
+        "image": "images/products/canmake-color-mixing-concealer/variant-3.webp",
+        "swatchImage": "images/products/canmake-color-mixing-concealer/swatch-3.webp",
+        "swatchHex": "#E2B386"
+      },
+      {
+        "name": "紅米",
+        "jpName": "Red Beige｜赤を仕込んでしっかりカバーできる赤+ベージュパレット",
+        "code": "04",
+        "note": "加入紅色、確實遮蓋的紅色＋米色盤",
+        "image": "images/products/canmake-color-mixing-concealer/variant-4.webp",
+        "swatchImage": "images/products/canmake-color-mixing-concealer/swatch-4.webp",
+        "swatchHex": "#E4AA84"
+      }
+    ]
+  },
+  {
+    "id": "canmake-color-stick-concealer",
+    "brand": "CANMAKE",
+    "name": "遮瑕筆 Color Stick",
+    "jpName": "カラースティックコンシーラー",
+    "type": "遮瑕",
+    "description": "滑順好塗、高遮蓋又不易移位的條狀遮瑕。\n・滑順質地融入肌膚，多方位高遮蓋痘疤、斑點與鼻翼泛紅\n・長時間不易脫妝，含保濕成分\n・不易卡紋、不易乾燥，眼周與嘴角也適用\n・斜切設計好塗抹",
+    "priceJpyTaxIn": 715,
+    "priceJpyTaxFree": 650,
+    "seriesImage": "images/products/canmake-color-stick-concealer/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/color-stick-concealer/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "自然米",
+        "jpName": "Natural Beige｜ニキビ跡・シミのカバーに",
+        "code": "01",
+        "note": "遮痘疤、斑點",
+        "image": "images/products/canmake-color-stick-concealer/variant-1.webp",
+        "swatchImage": "images/products/canmake-color-stick-concealer/swatch-1.webp",
+        "swatchHex": "#FAD2C0"
+      },
+      {
+        "name": "米赭色",
+        "jpName": "Beige Ochre｜濃いニキビ跡・シミのカバーに",
+        "code": "02",
+        "note": "遮較深的痘疤、斑點",
+        "image": "images/products/canmake-color-stick-concealer/variant-2.webp",
+        "swatchImage": "images/products/canmake-color-stick-concealer/swatch-2.webp",
+        "swatchHex": "#D4B2A4"
+      }
+    ]
+  },
+  {
+    "id": "canmake-eye-bags-concealer",
+    "brand": "CANMAKE",
+    "name": "臥蠶遮瑕筆",
+    "jpName": "アイバッグコンシーラー",
+    "type": "遮瑕",
+    "tags": [
+      "新色"
+    ],
+    "description": "畫出澎潤「天生感」臥蠶的細芯遮瑕筆。\n・3mm 細筆芯，打造自然澎潤的天生臥蠶\n・剛畫完好暈開，乾燥後高度服貼\n・抗水、汗、淚、皮脂與摩擦，長時間維持剛畫好的樣子",
+    "priceJpyTaxIn": 715,
+    "priceJpyTaxFree": 650,
+    "seriesImage": "images/products/canmake-eye-bags-concealer/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/eye-bags-concealer/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "黃調米",
+        "jpName": "Yellow Beige｜黄みよりの明るいベージュ",
+        "code": "01",
+        "note": "偏黃的明亮米色",
+        "image": "images/products/canmake-eye-bags-concealer/variant-1.webp",
+        "swatchImage": "images/products/canmake-eye-bags-concealer/swatch-1.webp",
+        "swatchHex": "#F1E3CA"
+      },
+      {
+        "name": "粉調米",
+        "jpName": "Pink Beige｜ピンクよりの明るいベージュ",
+        "code": "02",
+        "note": "偏粉的明亮米色",
+        "image": "images/products/canmake-eye-bags-concealer/variant-2.webp",
+        "swatchImage": "images/products/canmake-eye-bags-concealer/swatch-2.webp",
+        "swatchHex": "#F1DED9"
+      },
+      {
+        "name": "霧玫瑰",
+        "jpName": "Foggy Rose｜血色感とモード感をプラスする彩度をおさえたローズベージュ",
+        "code": "04",
+        "note": "增添血色與時尚感的低彩度玫瑰米｜新色",
+        "image": "images/products/canmake-eye-bags-concealer/variant-3.webp",
+        "swatchImage": "images/products/canmake-eye-bags-concealer/swatch-3.webp",
+        "swatchHex": "#E5A597"
+      }
+    ]
+  },
+  {
+    "id": "canmake-airy-cover-fit-concealer",
+    "brand": "CANMAKE",
+    "name": "輕透高遮瑕液",
+    "jpName": "エアリーカバーフィットコンシーラー",
+    "type": "遮瑕",
+    "description": "高遮蓋 × 薄透感，打造美肌的遮瑕液。\n・高遮蓋卻輕薄，沒有厚重感\n・緊密服貼，滑順好推、不易不均\n・抗水（指上妝效果）、汗、皮脂，長時間不易移位\n・含 8 種美容保濕成分（玻尿酸、神經醯胺 NP、乳油木果脂等）",
+    "priceJpyTaxIn": 880,
+    "priceJpyTaxFree": 800,
+    "seriesImage": "images/products/canmake-airy-cover-fit-concealer/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/airy-cover-fit-concealer/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "淺米",
+        "jpName": "ライトベージュ｜やや明るめのライトベージュ",
+        "code": "01",
+        "note": "略明亮的淺米色",
+        "image": "images/products/canmake-airy-cover-fit-concealer/variant-1.webp",
+        "swatchImage": "images/products/canmake-airy-cover-fit-concealer/swatch-1.webp",
+        "swatchHex": "#DBBEAD"
+      },
+      {
+        "name": "自然米",
+        "jpName": "ナチュラルベージュ｜標準的な明るさのナチュラルベージュ",
+        "code": "02",
+        "note": "標準亮度的自然米色",
+        "image": "images/products/canmake-airy-cover-fit-concealer/variant-2.webp",
+        "swatchImage": "images/products/canmake-airy-cover-fit-concealer/swatch-2.webp",
+        "swatchHex": "#D2AC99"
+      }
+    ]
+  },
+  {
+    "id": "canmake-marshmallow-finish-powder",
+    "brand": "CANMAKE",
+    "name": "棉花糖蜜粉餅",
+    "jpName": "マシュマロフィニッシュパウダー",
+    "type": "蜜粉",
+    "tags": [
+      "人氣"
+    ],
+    "description": "CANMAKE 人氣蜜粉餅，打造棉花糖般蓬鬆柔霧的美肌。\n・油膩與油光都清爽帶過，讓人忍不住想摸的柔嫩肌\n・漂亮遮飾毛孔與色不均，卻沒有厚重感\n・含美容液成分；無香料、無酒精\n※粉撲陸續改版；粉蕊尺寸與改版前相同，可替換至新盒",
+    "priceJpyTaxIn": 1034,
+    "priceJpyTaxFree": 940,
+    "seriesImage": "images/products/canmake-marshmallow-finish-powder/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "霧面赭",
+        "jpName": "Matte Ochre｜マットオークル",
+        "code": "MO",
+        "note": "霧面赭色（Matte Ochre）",
+        "image": "images/products/canmake-marshmallow-finish-powder/variant-1.webp",
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder/swatch-1.webp",
+        "swatchHex": "#FBDAC8"
+      },
+      {
+        "name": "霧面米赭",
+        "jpName": "Matte Beige Ochre｜マットベージュオークル",
+        "code": "MB",
+        "note": "霧面米赭色（Matte Beige Ochre）",
+        "image": "images/products/canmake-marshmallow-finish-powder/variant-2.webp",
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder/swatch-2.webp",
+        "swatchHex": "#E7BE9C"
+      },
+      {
+        "name": "霧面淺赭",
+        "jpName": "Matte Light Ochre｜マットライトオークル",
+        "code": "ML",
+        "note": "霧面淺赭色（Matte Light Ochre）",
+        "image": "images/products/canmake-marshmallow-finish-powder/variant-3.webp",
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder/swatch-3.webp",
+        "swatchHex": "#FBE2D4"
+      },
+      {
+        "name": "霧面象牙赭",
+        "jpName": "Matte Ivory Ochre｜マットアイボリーオークル",
+        "code": "MI",
+        "note": "霧面象牙赭色（Matte Ivory Ochre）",
+        "image": "images/products/canmake-marshmallow-finish-powder/variant-4.webp",
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder/swatch-4.webp",
+        "swatchHex": "#FFDFE1"
+      }
+    ]
+  },
+  {
+    "id": "canmake-marshmallow-finish-powder-mini",
+    "brand": "CANMAKE",
+    "name": "棉花糖蜜粉餅 mini",
+    "jpName": "マシュマロフィニッシュパウダー mini",
+    "type": "蜜粉",
+    "tags": [
+      "隨身尺寸"
+    ],
+    "description": "人氣棉花糖蜜粉餅的 mini 尺寸，方便隨身攜帶。\n・蓬鬆柔霧的棉花糖肌\n・遮飾毛孔與色不均，不厚重\n・含美容液成分；無香料、無酒精\n・粉撲也是 mini 尺寸",
+    "priceJpyTaxIn": 880,
+    "priceJpyTaxFree": 800,
+    "seriesImage": "images/products/canmake-marshmallow-finish-powder-mini/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/marshmallow-finish-powder-mini/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "霧面赭",
+        "jpName": "Matte Ochre｜マットオークル",
+        "code": "MO",
+        "note": "霧面赭色",
+        "image": "images/products/canmake-marshmallow-finish-powder-mini/variant-1.webp",
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder-mini/swatch-1.webp",
+        "swatchHex": "#FBDAC8"
+      },
+      {
+        "name": "霧面米赭",
+        "jpName": "Matte Beige Ochre｜マットベージュオークル",
+        "code": "MB",
+        "note": "霧面米赭色",
+        "image": "images/products/canmake-marshmallow-finish-powder-mini/variant-2.webp",
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder-mini/swatch-2.webp",
+        "swatchHex": "#E7BE9C"
+      },
+      {
+        "name": "霧面淺赭",
+        "jpName": "Matte Light Ochre｜マットライトオークル",
+        "code": "ML",
+        "note": "霧面淺赭色",
+        "image": "images/products/canmake-marshmallow-finish-powder-mini/variant-3.webp",
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder-mini/swatch-3.webp",
+        "swatchHex": "#FBE2D4"
+      },
+      {
+        "name": "霧面象牙赭",
+        "jpName": "Matte Ivory Ochre｜マットアイボリーオークル",
+        "code": "MI",
+        "note": "霧面象牙赭色",
+        "image": "images/products/canmake-marshmallow-finish-powder-mini/variant-4.webp",
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder-mini/swatch-4.webp",
+        "swatchHex": "#FFDFE1"
+      }
+    ]
+  },
+  {
+    "id": "canmake-marshmallow-finish-powder-abloom",
+    "brand": "CANMAKE",
+    "name": "棉花糖蜜粉餅 Abloom",
+    "jpName": "マシュマロフィニッシュパウダー ～Abloom～",
+    "type": "蜜粉",
+    "tags": [
+      "部分門市販售"
+    ],
+    "specs": [
+      {
+        "label": "備註",
+        "value": "使用一段時間後出現的灰色硬塊是粉盤底部，並非結塊或瑕疵"
+      }
+    ],
+    "description": "長時間不易脫妝，打造清透棉花糖肌的五色蜜粉餅。\n・提亮一階的透明美肌，保留棉花糖蜜粉的蓬鬆柔霧\n・五色混合使用，修飾膚色並提亮\n・抗汗、皮脂，長時間防止脫妝\n・含天然礦物成分、美容液成分、皮脂吸附粉體\n※01 號 2026/10 下旬推出數量限定貝殼造型盒",
+    "priceJpyTaxIn": 1034,
+    "priceJpyTaxFree": 940,
+    "seriesImage": "images/products/canmake-marshmallow-finish-powder-abloom/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "摯愛花束",
+        "jpName": "Dearest Bouquet｜くすみ補正＆トーンアップしてくれる",
+        "code": "01",
+        "note": "修飾暗沉並提亮的五色控色",
+        "image": "images/products/canmake-marshmallow-finish-powder-abloom/variant-1.webp",
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder-abloom/swatch-1.webp",
+        "swatchHex": "#ECE1DB"
+      },
+      {
+        "name": "櫻花薄紗",
+        "jpName": "Sakura Tulle｜血色感をアップしてくれる",
+        "code": "02",
+        "note": "提升血色感的柔粉色系",
+        "image": "images/products/canmake-marshmallow-finish-powder-abloom/variant-2.webp",
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder-abloom/swatch-2.webp",
+        "swatchHex": "#FBDFE0"
+      },
+      {
+        "name": "雞蛋花花環",
+        "jpName": "Plumeria Wreath｜軽やかな華やかさをUPしてくれる",
+        "code": "03",
+        "note": "增添輕盈華麗感的清新色系",
+        "image": "images/products/canmake-marshmallow-finish-powder-abloom/variant-3.webp",
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder-abloom/swatch-3.webp",
+        "swatchHex": "#F5ECD9"
+      }
+    ]
+  },
+  {
+    "id": "canmake-marshmallow-finish-powder-abloom-mini",
+    "brand": "CANMAKE",
+    "name": "棉花糖蜜粉餅 Abloom mini",
+    "jpName": "マシュマロフィニッシュパウダー ～Abloom～ mini",
+    "type": "蜜粉",
+    "tags": [
+      "隨身尺寸",
+      "部分門市販售"
+    ],
+    "description": "棉花糖蜜粉餅 Abloom 的 mini 尺寸。\n・提亮一階的透明美肌，保留蓬鬆柔霧\n・五色混合使用，修飾膚色並提亮\n・抗汗、皮脂，長時間不易脫妝",
+    "priceJpyTaxIn": 880,
+    "priceJpyTaxFree": 800,
+    "seriesImage": "images/products/canmake-marshmallow-finish-powder-abloom-mini/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom-mini/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "摯愛花束",
+        "jpName": "Dearest Bouquet｜くすみ補正＆トーンアップしてくれる",
+        "code": "01",
+        "note": "修飾暗沉並提亮的五色控色",
+        "image": "images/products/canmake-marshmallow-finish-powder-abloom-mini/variant-1.webp",
+        "swatchImage": "images/products/canmake-marshmallow-finish-powder-abloom-mini/swatch-1.webp",
+        "swatchHex": "#ECE1DB"
+      }
+    ]
+  },
+  {
+    "id": "canmake-illuminating-finish-powder-abloom",
+    "brand": "CANMAKE",
+    "name": "光澤蜜粉餅 Abloom",
+    "jpName": "イルミネイティングフィニッシュパウダー ～Abloom～",
+    "type": "蜜粉",
+    "specs": [
+      {
+        "label": "備註",
+        "value": "01 號僅部分門市販售；粉面的圓形痕跡為填充時產生，品質無虞"
+      }
+    ],
+    "description": "打造如拋光般光澤、長時間持續的光澤肌蜜粉餅。\n・棉花糖蜜粉 Abloom 的細緻珠光光澤款\n・五色混合使用，修飾暗沉與色不均並提亮\n・長時間不易乾燥；抗水、汗，防止脫妝\n・含天然礦物成分、美容液成分\n※01 號 2026/10 下旬推出數量限定貝殼造型盒",
+    "priceJpyTaxIn": 1034,
+    "priceJpyTaxFree": 940,
+    "seriesImage": "images/products/canmake-illuminating-finish-powder-abloom/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "繡球花園",
+        "jpName": "Hydrangea Garden｜ラベンダーカラーで儚げ透明感UP",
+        "code": "01",
+        "note": "薰衣草色，打造夢幻透明感",
+        "image": "images/products/canmake-illuminating-finish-powder-abloom/variant-1.webp",
+        "swatchImage": "images/products/canmake-illuminating-finish-powder-abloom/swatch-1.webp",
+        "swatchHex": "#DBD4E2"
+      },
+      {
+        "name": "翡翠植物標本",
+        "jpName": "Emerald Herbarium｜5色のカラーで自然に明るくトーンUP",
+        "code": "02",
+        "note": "五色自然提亮",
+        "image": "images/products/canmake-illuminating-finish-powder-abloom/variant-2.webp",
+        "swatchImage": "images/products/canmake-illuminating-finish-powder-abloom/swatch-2.webp",
+        "swatchHex": "#E9DAD8"
+      }
+    ]
+  },
+  {
+    "id": "canmake-illuminating-finish-powder-abloom-mini",
+    "brand": "CANMAKE",
+    "name": "光澤蜜粉餅 Abloom mini",
+    "jpName": "イルミネイティングフィニッシュパウダー ～Abloom～ mini",
+    "type": "蜜粉",
+    "tags": [
+      "隨身尺寸",
+      "部分門市販售"
+    ],
+    "description": "光澤蜜粉餅 Abloom 的隨身 mini 尺寸，細緻珠光讓提亮效果持續。\n・五色混合使用，修飾暗沉與色不均\n・抗水、汗，長時間不易脫妝\n・含天然礦物成分、美容液成分",
+    "priceJpyTaxIn": 880,
+    "priceJpyTaxFree": 800,
+    "seriesImage": "images/products/canmake-illuminating-finish-powder-abloom-mini/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom-mini/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "繡球花園",
+        "jpName": "Hydrangea Garden｜ラベンダーカラーで儚げ透明感UP",
+        "code": "01",
+        "note": "薰衣草色，打造夢幻透明感",
+        "image": "images/products/canmake-illuminating-finish-powder-abloom-mini/variant-1.webp",
+        "swatchImage": "images/products/canmake-illuminating-finish-powder-abloom-mini/swatch-1.webp",
+        "swatchHex": "#DBD4E2"
+      }
+    ]
+  },
+  {
+    "id": "canmake-secret-beauty-powder",
+    "brand": "CANMAKE",
+    "name": "祕密美肌蜜粉餅",
+    "jpName": "シークレットビューティーパウダー",
+    "type": "蜜粉",
+    "tags": [
+      "可睡前使用"
+    ],
+    "description": "白天晚上都能用！24 小時可用的透明蜜粉。\n・柔焦粉體像為肌膚蒙上一層面紗\n・不想化妝、不能化妝時，也能偷偷變美\n・無厚重感，打造理想的透明肌\n・含美容保濕成分；無香料、無礦物油、無乙醇、無焦油系色素、無紫外線吸收劑",
+    "priceJpyTaxIn": 935,
+    "priceJpyTaxFree": 850,
+    "seriesImage": "images/products/canmake-secret-beauty-powder/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/secret-beauty-powder/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "透明",
+        "jpName": "Clear｜白浮きせず隠しすぎない透明感あふれるピュア肌に",
+        "code": "01",
+        "note": "不泛白、不過度遮蓋的純淨透明肌",
+        "image": "images/products/canmake-secret-beauty-powder/variant-1.webp",
+        "swatchImage": "images/products/canmake-secret-beauty-powder/swatch-1.webp",
+        "swatchHex": "#F5F4F1"
+      },
+      {
+        "name": "自然",
+        "jpName": "Natural｜色ムラを抑えて明るく均一なお肌に",
+        "code": "02",
+        "note": "修飾色不均，打造明亮均勻肌",
+        "image": "images/products/canmake-secret-beauty-powder/variant-2.webp",
+        "swatchImage": "images/products/canmake-secret-beauty-powder/swatch-2.webp",
+        "swatchHex": "#FCE1D4"
+      }
+    ]
+  },
+  {
+    "id": "canmake-silky-loose-moist-powder",
+    "brand": "CANMAKE",
+    "name": "絲滑保濕蜜粉",
+    "jpName": "シルキールースモイストパウダー",
+    "type": "蜜粉",
+    "tags": [
+      "有防曬"
+    ],
+    "description": "素顏感美肌！打造絲綢般觸感的保濕散粉，防止乾燥脫妝。\n・上臉瞬間像披上絲綢面紗般清爽\n・粒子細緻，融入肌膚\n・單獨使用時可用肥皂卸除\n・SPF23・PA++；含 27 種美容液成分\n・附 3mm 毛長蓬鬆粉撲",
+    "priceJpyTaxIn": 968,
+    "priceJpyTaxFree": 880,
+    "seriesImage": "images/products/canmake-silky-loose-moist-powder/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/silky-loose-moist-powder/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "絲滑米",
+        "jpName": "Silky Beige｜お肌に自然になじむベージュ",
+        "code": "01",
+        "note": "自然融入肌膚的米色",
+        "image": "images/products/canmake-silky-loose-moist-powder/variant-1.webp",
+        "swatchImage": "images/products/canmake-silky-loose-moist-powder/swatch-1.webp",
+        "swatchHex": "#FDEDE2"
+      },
+      {
+        "name": "透感薰衣草",
+        "jpName": "Sheer Lavender｜トーンUPするラベンダー",
+        "code": "02",
+        "note": "提亮膚色的薰衣草色",
+        "image": "images/products/canmake-silky-loose-moist-powder/variant-2.webp",
+        "swatchImage": "images/products/canmake-silky-loose-moist-powder/swatch-2.webp",
+        "swatchHex": "#DFD5DB"
+      }
+    ]
+  },
+  {
+    "id": "canmake-clear-veil-setting-powder",
+    "brand": "CANMAKE",
+    "name": "透明薄紗定妝蜜粉",
+    "jpName": "クリアヴェールセッティングパウダー",
+    "type": "蜜粉",
+    "description": "宛如極薄粉紗，不易脫妝又防油光的透明感定妝蜜粉。\n・微細粉體與冷凍乾燥配方，輕盈滑順\n・幾乎沒有粉感，清爽觸感持久\n・不易脫妝也不易乾燥\n・無珠光卻帶有適度光澤，疊擦也不泛白，不會蓋掉底妝的光澤\n・含 8 種保濕成分；無對羥基苯甲酸酯、香料、焦油色素、礦物油、酒精",
+    "priceJpyTaxIn": 1078,
+    "priceJpyTaxFree": 980,
+    "seriesImage": "images/products/canmake-clear-veil-setting-powder/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/clear-veil-setting-powder/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "神祕透明",
+        "jpName": "Mystic Clear｜まるで塗っていないかのような、万能クリア",
+        "code": "01",
+        "note": "像沒擦一樣的萬用透明色",
+        "image": "images/products/canmake-clear-veil-setting-powder/variant-1.webp",
+        "swatchImage": "images/products/canmake-clear-veil-setting-powder/swatch-1.webp",
+        "swatchHex": "#F5F5F5"
+      }
+    ]
+  },
+  {
+    "id": "canmake-moon-glow-hightlighter",
+    "brand": "CANMAKE",
+    "name": "月光打亮餅",
+    "jpName": "ムーングロウハイライター",
+    "type": "打亮",
+    "description": "如月光般高雅光澤的烘焙打亮。\n・不壓碎珠光、直接烘烤成型，保留珠光光芒\n・呈現面狀發光的妝感\n・高比例細緻珠光",
+    "priceJpyTaxIn": 880,
+    "priceJpyTaxFree": 800,
+    "seriesImage": "images/products/canmake-moon-glow-hightlighter/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/moon-glow-hightlighter/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "月光白",
+        "jpName": "Moon Glow White｜透明感のある肌に魅せるホワイトベージュ",
+        "code": "01",
+        "note": "打造透明感肌膚的白米色",
+        "image": "images/products/canmake-moon-glow-hightlighter/variant-1.webp",
+        "swatchImage": "images/products/canmake-moon-glow-hightlighter/swatch-1.webp",
+        "swatchHex": "#D4C4B7"
+      },
+      {
+        "name": "月光粉",
+        "jpName": "Moon Glow Pink｜愛らしさをプラスするライトピンク",
+        "code": "02",
+        "note": "增添可愛感的淺粉色",
+        "image": "images/products/canmake-moon-glow-hightlighter/variant-2.webp",
+        "swatchImage": "images/products/canmake-moon-glow-hightlighter/swatch-2.webp",
+        "swatchHex": "#DFBDB9"
+      },
+      {
+        "name": "月光丁香",
+        "jpName": "Moon Glow Lilac｜透明感とかわいらしさを引き出すライラックピンク",
+        "code": "03",
+        "note": "帶出透明感與可愛感的丁香粉",
+        "image": "images/products/canmake-moon-glow-hightlighter/variant-3.webp",
+        "swatchImage": "images/products/canmake-moon-glow-hightlighter/swatch-3.webp",
+        "swatchHex": "#D1A8AA"
+      }
+    ]
+  },
+  {
+    "id": "canmake-munyutto-highlighter",
+    "brand": "CANMAKE",
+    "name": "Q 彈打亮膏",
+    "jpName": "むにゅっとハイライター",
+    "type": "打亮",
+    "tags": [
+      "新色"
+    ],
+    "specs": [
+      {
+        "label": "備註",
+        "value": "填充時的氣泡可能呈黑點或白點、線狀，品質無虞；請勿用手指過度用力按壓"
+      }
+    ],
+    "description": "Q 彈生乳酪般質地，滿滿細緻珠光的打亮。\n・「Q 彈」質地緊密服貼肌膚\n・滿溢而出的水潤光澤，呈現透明感光澤肌\n・上妝後轉為清爽，長時間不易移位\n・抗水、汗、皮脂，不易擦落\n・含 7 種美容保濕成分",
+    "priceJpyTaxIn": 638,
+    "priceJpyTaxFree": 580,
+    "seriesImage": "images/products/canmake-munyutto-highlighter/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/munyutto-highlighter/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "月光寶石",
+        "jpName": "Moonlight Gem｜光沢感のあるホワイトベージュ",
+        "code": "01",
+        "note": "光澤感白米色（銀・米・金偏光珠光）",
+        "image": "images/products/canmake-munyutto-highlighter/variant-1.webp",
+        "swatchImage": "images/products/canmake-munyutto-highlighter/swatch-1.webp",
+        "swatchHex": "#ECD9D0"
+      },
+      {
+        "name": "粉晶",
+        "jpName": "Rose Quartz｜肌なじみのいいピンク",
+        "code": "02",
+        "note": "服貼膚色的粉色（銀・紅偏光・米・紅珠光）",
+        "image": "images/products/canmake-munyutto-highlighter/variant-2.webp",
+        "swatchImage": "images/products/canmake-munyutto-highlighter/swatch-2.webp",
+        "swatchHex": "#EDCECA"
+      },
+      {
+        "name": "暖金紅石",
+        "jpName": "Warm Rutile｜肌なじみバツグンなベージュ",
+        "code": "03",
+        "note": "超融入膚色的米色（銀・米・金偏光・紅偏光珠光）",
+        "image": "images/products/canmake-munyutto-highlighter/variant-3.webp",
+        "swatchImage": "images/products/canmake-munyutto-highlighter/swatch-3.webp",
+        "swatchHex": "#ECC9B8"
+      },
+      {
+        "name": "藍拓帕石",
+        "jpName": "Blue Topaz｜透き通るような涼しげブルー",
+        "code": "04",
+        "note": "清透涼感的藍色（銀・藍偏光・藍珠光）",
+        "image": "images/products/canmake-munyutto-highlighter/variant-4.webp",
+        "swatchImage": "images/products/canmake-munyutto-highlighter/swatch-4.webp",
+        "swatchHex": "#EAF1F7"
+      },
+      {
+        "name": "紫水晶",
+        "jpName": "Amethyst Bloom｜儚さのある上品な白みパープル",
+        "code": "05",
+        "note": "夢幻高雅的白紫色｜新色",
+        "image": "images/products/canmake-munyutto-highlighter/variant-5.webp",
+        "swatchImage": "images/products/canmake-munyutto-highlighter/swatch-5.webp",
+        "swatchHex": "#DACDD4"
+      },
+      {
+        "name": "粉拓帕石",
+        "jpName": "Pink Topaz｜かわいさあふれる透明感ピンク",
+        "code": "06",
+        "note": "滿滿可愛透明感的粉色｜新色（2026/11 下旬先行）",
+        "image": "images/products/canmake-munyutto-highlighter/variant-6.webp",
+        "swatchImage": "images/products/canmake-munyutto-highlighter/swatch-6.webp",
+        "swatchHex": "#D7B1B7"
+      }
+    ]
+  },
+  {
+    "id": "canmake-star-lumiere-highlighter",
+    "brand": "CANMAKE",
+    "name": "星光液態打亮",
+    "jpName": "スタールミエールハイライター",
+    "type": "打亮",
+    "tags": [
+      "新品"
+    ],
+    "description": "高亮度亮片如星星般閃耀的液態打亮。\n・面狀發光的珠光 × 反射光線的亮片，隨角度變化的立體光澤\n・水潤透亮光澤，不喜歡粉感的人也推薦\n・水潤好推，乾後有光澤卻不黏膩\n・高服貼配方，抗水、汗、皮脂；亮片不易卡毛孔\n・斜切棒狀刷頭，方便點擦，眼頭等細節也好塗",
+    "priceJpyTaxIn": 880,
+    "priceJpyTaxFree": 800,
+    "seriesImage": "images/products/canmake-star-lumiere-highlighter/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/star-lumiere-highlighter/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "星塵白",
+        "jpName": "Stardust White｜ホワイトとブルーの高輝度ラメを配合した、上品に輝くホワイト系",
+        "code": "01",
+        "note": "含白色與藍色高亮度亮片的高雅白色系",
+        "image": "images/products/canmake-star-lumiere-highlighter/variant-1.webp",
+        "swatchImage": "images/products/canmake-star-lumiere-highlighter/swatch-1.webp",
+        "swatchHex": "#DBDADA"
+      }
+    ]
+  },
+  {
+    "id": "canmake-shading-powder",
+    "brand": "CANMAKE",
+    "name": "修容餅",
+    "jpName": "シェーディングパウダー",
+    "type": "修容",
+    "description": "輕輕一刷，打造立體小臉。\n・為臉部輪廓增添漂亮的立體感\n・附毛量豐厚的柔軟雙頭刷，含可畫出自然陰影的平刷，方便攜帶",
+    "priceJpyTaxIn": 748,
+    "priceJpyTaxFree": 680,
+    "seriesImage": "images/products/canmake-shading-powder/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/shading-powder/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "丹麥棕",
+        "jpName": "Danish Brown｜迷ったらコレ！",
+        "code": "01",
+        "note": "猶豫就選它！服貼膚色的黃棕色",
+        "image": "images/products/canmake-shading-powder/variant-1.webp",
+        "swatchImage": "images/products/canmake-shading-powder/swatch-1.webp",
+        "swatchHex": "#A07354"
+      },
+      {
+        "name": "冰灰棕",
+        "jpName": "Ice Gray Brown｜ほんのり色づく青みのあるグレー系ブラウン",
+        "code": "04",
+        "note": "微帶藍調的灰棕色，推薦冷調或膚色白皙者",
+        "image": "images/products/canmake-shading-powder/variant-2.webp",
+        "swatchImage": "images/products/canmake-shading-powder/swatch-2.webp",
+        "swatchHex": "#A37A6D"
+      },
+      {
+        "name": "月光灰米",
+        "jpName": "Moon Greige｜ほんのり色づく黄みのあるグレージュ",
+        "code": "05",
+        "note": "微帶黃調的灰米色，推薦暖調膚色",
+        "image": "images/products/canmake-shading-powder/variant-3.webp",
+        "swatchImage": "images/products/canmake-shading-powder/swatch-3.webp",
+        "swatchHex": "#A68776"
+      }
+    ]
+  },
+  {
+    "id": "canmake-nose-shadow-maker",
+    "brand": "CANMAKE",
+    "name": "鼻影打亮盤",
+    "jpName": "ノーズシャドウメーカー",
+    "type": "修容",
+    "description": "用光影打造理想鼻樑的鼻影 × 打亮盤。\n・畫出立體鼻樑，讓整張臉更有立體感\n・鼻影為接近自然陰影的灰色系，不刻意\n・打亮為不突兀的細緻珠光，不易泛白\n・專為鼻妝設計的雙頭刷",
+    "priceJpyTaxIn": 748,
+    "priceJpyTaxFree": 680,
+    "seriesImage": "images/products/canmake-nose-shadow-maker/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/nose-shadow-maker/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "灰米 × 黃",
+        "jpName": "Greige Yellow｜暖色系グレーシェーディング×イエロー寄りハイライト",
+        "code": "01",
+        "note": "暖色調灰色鼻影 × 偏黃打亮",
+        "image": "images/products/canmake-nose-shadow-maker/variant-1.webp",
+        "swatchImage": "images/products/canmake-nose-shadow-maker/swatch-1.webp",
+        "swatchHex": "#DECFC4"
+      },
+      {
+        "name": "灰粉",
+        "jpName": "Grayish Pink｜寒色系グレーシェーディング×ピンク寄りハイライト",
+        "code": "02",
+        "note": "冷色調灰色鼻影 × 偏粉打亮",
+        "image": "images/products/canmake-nose-shadow-maker/variant-2.webp",
+        "swatchImage": "images/products/canmake-nose-shadow-maker/swatch-2.webp",
+        "swatchHex": "#DACABF"
+      }
+    ]
+  },
+  {
+    "id": "canmake-marshmallow-finish-powder-brush",
+    "brand": "CANMAKE",
+    "name": "棉花糖蜜粉專用刷",
+    "jpName": "マシュマロフィニッシュパウダーブラシ",
+    "type": "工具",
+    "tags": [
+      "部分門市販售"
+    ],
+    "description": "棉花糖蜜粉系列專用的臉部刷，方便攜帶。\n・比粉撲更自然，推薦想要蓬鬆柔霧妝感的人\n・觸感滑順的毛量豐厚圓刷\n・可收進棉花糖蜜粉系列粉盒，外出補妝方便",
+    "priceJpyTaxIn": 528,
+    "priceJpyTaxFree": 480,
+    "seriesImage": "images/products/canmake-marshmallow-finish-powder-brush/main.webp",
+    "sourceUrl": "https://www.canmake.com/item/detail/marshmallow-finish-powder-brush/",
+    "stores": [
+      {
+        "id": "matsukiyo",
+        "name": "松本清藥妝",
+        "mapQuery": "マツモトキヨシ"
+      },
+      {
+        "id": "donki",
+        "name": "唐吉訶德",
+        "mapQuery": "ドン・キホーテ"
+      },
+      {
+        "id": "loft",
+        "name": "LOFT",
+        "mapQuery": "ロフト LOFT"
+      },
+      {
+        "id": "plaza",
+        "name": "PLAZA",
+        "mapQuery": "PLAZA プラザ"
+      }
+    ],
+    "shades": [
+      {
+        "name": "標準款",
+        "jpName": "マシュマロフィニッシュパウダーブラシ"
       }
     ]
   }
