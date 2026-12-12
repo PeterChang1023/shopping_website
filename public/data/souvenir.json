@@ -1,0 +1,507 @@
+[
+  {
+    "id": "bruleemerize-tarte",
+    "brand": "Brulee Merize",
+    "name": "焦糖布蕾奶油塔",
+    "jpName": "ブリュレクリームタルト",
+    "type": "塔類",
+    "regions": [
+      "東京"
+    ],
+    "tags": [
+      "招牌",
+      "個別包裝"
+    ],
+    "specs": [
+      {
+        "label": "販售門市",
+        "value": "JR 東京車站 八重洲北口「東京ギフトパレット」內（剪票口外）"
+      },
+      {
+        "label": "包裝",
+        "value": "不提供包裝紙"
+      },
+      {
+        "label": "備註",
+        "value": "5 入裝為東京ギフトパレット店限定"
+      }
+    ],
+    "description": "品牌招牌商品。以馬達加斯加香草與蘭姆酒香調出濃郁卡士達風味的軟滑奶霜，倒入酥脆塔殼後以直火炙燒出香脆焦糖層，「外脆內滑」的口感搭配微苦焦糖醬畫龍點睛。",
+    "priceJpyTaxIn": 1161,
+    "priceJpyTaxFree": 1075,
+    "seriesImage": "images/products/bruleemerize-tarte/main.webp",
+    "sourceUrl": "https://www.bruleemerize.jp/#tarte",
+    "stores": [
+      {
+        "id": "bm-tokyo-giftpalette",
+        "name": "東京車站 東京ギフトパレット店",
+        "mapQuery": "ブリュレメリゼ JR東京駅 東京ギフトパレット店",
+        "region": "東京"
+      }
+    ],
+    "shades": [
+      {
+        "name": "5 入裝",
+        "shortName": "5 入",
+        "jpName": "5個入",
+        "priceJpyTaxIn": 1161,
+        "priceJpyTaxFree": 1075,
+        "image": "images/products/bruleemerize-tarte/pack-2.webp",
+        "swatchImage": "images/products/bruleemerize-tarte/pack-2.webp",
+        "note": "東京ギフトパレット店限定"
+      },
+      {
+        "name": "8 入裝",
+        "shortName": "8 入",
+        "jpName": "8個入",
+        "priceJpyTaxIn": 1857,
+        "priceJpyTaxFree": 1719,
+        "image": "images/products/bruleemerize-tarte/pack-1.webp",
+        "swatchImage": "images/products/bruleemerize-tarte/pack-1.webp"
+      },
+      {
+        "name": "12 入裝",
+        "shortName": "12 入",
+        "jpName": "12個入",
+        "priceJpyTaxIn": 2786,
+        "priceJpyTaxFree": 2580,
+        "image": "images/products/bruleemerize-tarte/photo.webp",
+        "swatchImage": "images/products/bruleemerize-tarte/main.webp"
+      }
+    ],
+    "seriesImageFit": "cover"
+  },
+  {
+    "id": "bruleemerize-chocolat",
+    "brand": "Brulee Merize",
+    "name": "焦糖布蕾巧克力塔",
+    "jpName": "ブリュレショコラタルト",
+    "type": "塔類",
+    "regions": [
+      "東京"
+    ],
+    "tags": [
+      "期間限定",
+      "個別包裝"
+    ],
+    "specs": [
+      {
+        "label": "販售門市",
+        "value": "JR 東京車站 八重洲北口「東京ギフトパレット」內（剪票口外）"
+      },
+      {
+        "label": "包裝",
+        "value": "不提供包裝紙"
+      },
+      {
+        "label": "販售期間",
+        "value": "2026/10/1～2027 年 2 月底左右（售完為止）"
+      }
+    ],
+    "description": "期間限定的三重巧克力口味。酥脆巧克力塔殼裡藏著巧克力焦糖醬與巧克力奶霜，表面直火炙燒成「外脆內滑」的大人系巧克力布蕾。",
+    "priceJpyTaxIn": 1382,
+    "priceJpyTaxFree": 1280,
+    "seriesImage": "images/products/bruleemerize-chocolat/main.webp",
+    "sourceUrl": "https://www.bruleemerize.jp/#chocolat",
+    "stores": [
+      {
+        "id": "bm-tokyo-giftpalette",
+        "name": "東京車站 東京ギフトパレット店",
+        "mapQuery": "ブリュレメリゼ JR東京駅 東京ギフトパレット店",
+        "region": "東京"
+      }
+    ],
+    "shades": [
+      {
+        "name": "5 入裝",
+        "shortName": "5 入",
+        "jpName": "5個入",
+        "priceJpyTaxIn": 1382,
+        "priceJpyTaxFree": 1280,
+        "image": "images/products/bruleemerize-chocolat/pack-1.webp",
+        "swatchImage": "images/products/bruleemerize-chocolat/pack-1.webp"
+      },
+      {
+        "name": "8 入裝",
+        "shortName": "8 入",
+        "jpName": "8個入",
+        "priceJpyTaxIn": 2160,
+        "priceJpyTaxFree": 2000,
+        "image": "images/products/bruleemerize-chocolat/pack-1.webp",
+        "swatchImage": "images/products/bruleemerize-chocolat/pack-1.webp"
+      }
+    ],
+    "seriesImageFit": "cover"
+  },
+  {
+    "id": "bruleemerize-buttergallet",
+    "brand": "Brulee Merize",
+    "name": "焦糖布蕾奶油酥餅",
+    "jpName": "ブリュレバターガレット",
+    "type": "烘焙點心",
+    "regions": [
+      "東京"
+    ],
+    "tags": [
+      "東京車站限定",
+      "新品",
+      "個別包裝"
+    ],
+    "specs": [
+      {
+        "label": "販售門市",
+        "value": "JR 東京車站 八重洲北口「東京ギフトパレット」內（剪票口外）"
+      },
+      {
+        "label": "包裝",
+        "value": "不提供包裝紙"
+      },
+      {
+        "label": "販售期間",
+        "value": "2026/12/1 起"
+      },
+      {
+        "label": "備註",
+        "value": "東京ギフトパレット店限定"
+      }
+    ],
+    "description": "最新作，把法國經典奶油酥餅做成焦糖布蕾風味。使用法國發酵奶油並加入蓋朗德鹽烘烤，表面炙燒得香脆，內層酥鬆，一吃就停不下來。",
+    "priceJpyTaxIn": 1555,
+    "priceJpyTaxFree": 1440,
+    "seriesImage": "images/products/bruleemerize-buttergallet/main.webp",
+    "sourceUrl": "https://www.bruleemerize.jp/#buttergallet",
+    "stores": [
+      {
+        "id": "bm-tokyo-giftpalette",
+        "name": "東京車站 東京ギフトパレット店",
+        "mapQuery": "ブリュレメリゼ JR東京駅 東京ギフトパレット店",
+        "region": "東京"
+      }
+    ],
+    "shades": [
+      {
+        "name": "8 入裝",
+        "shortName": "8 入",
+        "jpName": "8個入",
+        "priceJpyTaxIn": 1555,
+        "priceJpyTaxFree": 1440,
+        "image": "images/products/bruleemerize-buttergallet/pack-1.webp",
+        "swatchImage": "images/products/bruleemerize-buttergallet/pack-1.webp"
+      }
+    ],
+    "seriesImageFit": "cover"
+  },
+  {
+    "id": "bruleemerize-bruletta",
+    "brand": "Brulee Merize",
+    "name": "Bruletta 生焦糖布蕾塔",
+    "jpName": "フレッシュブリュレタルト ブリュレッタ",
+    "type": "冷藏甜點",
+    "regions": [
+      "東京"
+    ],
+    "tags": [
+      "東京車站限定",
+      "每日限量",
+      "需冷藏"
+    ],
+    "specs": [
+      {
+        "label": "販售門市",
+        "value": "JR 東京車站 八重洲北口「東京ギフトパレット」內（剪票口外）"
+      },
+      {
+        "label": "販售時間",
+        "value": "開店時、17:00 各一次，每次數量限定"
+      },
+      {
+        "label": "購買須知",
+        "value": "以冷凍狀態交付：解凍 2～3 小時外層柔軟、中心像冰淇淋蛋糕；4 小時以上呈綿滑奶霜口感。需於販售前 30 分鐘領取兌換券（依人潮可能調整）。"
+      }
+    ],
+    "description": "自豪的「生」焦糖布蕾塔。馬達加斯加香草奶霜包覆流動的卡士達，搭配鎖住微苦焦糖醬的塔殼，每一個都以直火手工炙燒。",
+    "priceJpyTaxIn": 2052,
+    "priceJpyTaxFree": 1900,
+    "seriesImage": "images/products/bruleemerize-bruletta/main.webp",
+    "sourceUrl": "https://www.bruleemerize.jp/#bruletta",
+    "stores": [
+      {
+        "id": "bm-tokyo-giftpalette",
+        "name": "東京車站 東京ギフトパレット店",
+        "mapQuery": "ブリュレメリゼ JR東京駅 東京ギフトパレット店",
+        "region": "東京"
+      }
+    ],
+    "shades": [
+      {
+        "name": "3 入裝",
+        "shortName": "3 入",
+        "jpName": "3個入",
+        "priceJpyTaxIn": 2052,
+        "priceJpyTaxFree": 1900,
+        "image": "images/products/bruleemerize-bruletta/pack-1.webp",
+        "swatchImage": "images/products/bruleemerize-bruletta/pack-1.webp"
+      }
+    ],
+    "seriesImageFit": "cover"
+  },
+  {
+    "id": "bruleemerize-cheesecake",
+    "brand": "Brulee Merize",
+    "name": "流心焦糖布蕾起司蛋糕",
+    "jpName": "メルティブリュレチーズケーキ",
+    "type": "冷藏甜點",
+    "regions": [
+      "東京"
+    ],
+    "tags": [
+      "東京車站限定",
+      "每日限量",
+      "需冷藏"
+    ],
+    "specs": [
+      {
+        "label": "販售門市",
+        "value": "JR 東京車站 八重洲北口「東京ギフトパレット」內（剪票口外）"
+      },
+      {
+        "label": "販售時間",
+        "value": "每日 13:00 起一次，限量 30 個"
+      },
+      {
+        "label": "購買須知",
+        "value": "以冷凍狀態交付：解凍 2～3 小時外層柔軟、中心像冰淇淋蛋糕；4 小時以上呈綿滑奶霜口感。需於販售前 30 分鐘領取兌換券（依人潮可能調整）。"
+      }
+    ],
+    "description": "選用澳洲奶油乳酪的雙層起司蛋糕：濃郁烤起司上疊清爽生起司，表面直火炙燒，焦香熱起司緩緩流下。",
+    "priceJpyTaxIn": 2052,
+    "priceJpyTaxFree": 1900,
+    "seriesImage": "images/products/bruleemerize-cheesecake/main.webp",
+    "sourceUrl": "https://www.bruleemerize.jp/#cheesecake",
+    "stores": [
+      {
+        "id": "bm-tokyo-giftpalette",
+        "name": "東京車站 東京ギフトパレット店",
+        "mapQuery": "ブリュレメリゼ JR東京駅 東京ギフトパレット店",
+        "region": "東京"
+      }
+    ],
+    "shades": [
+      {
+        "name": "1 個",
+        "shortName": "1 個",
+        "jpName": "1個",
+        "priceJpyTaxIn": 2052,
+        "priceJpyTaxFree": 1900,
+        "image": "images/products/bruleemerize-cheesecake/pack-1.webp",
+        "swatchImage": "images/products/bruleemerize-cheesecake/pack-1.webp"
+      }
+    ],
+    "seriesImageFit": "cover"
+  },
+  {
+    "id": "bruleemerize-millefeuille",
+    "brand": "Brulee Merize",
+    "name": "焦糖布蕾千層派",
+    "jpName": "ブリュレミルフィーユ",
+    "type": "烘焙點心",
+    "regions": [
+      "東京"
+    ],
+    "tags": [
+      "個別包裝"
+    ],
+    "specs": [
+      {
+        "label": "販售門市",
+        "value": "JR 東京車站 八重洲北口「東京ギフトパレット」內（剪票口外）"
+      },
+      {
+        "label": "包裝",
+        "value": "不提供包裝紙"
+      }
+    ],
+    "description": "蘭姆香草的香氣襯托卡士達巧克力奶霜的濃郁，與表面炙燒得香脆的酥皮千層派完美搭配。",
+    "priceJpyTaxIn": 1242,
+    "priceJpyTaxFree": 1150,
+    "seriesImage": "images/products/bruleemerize-millefeuille/main.webp",
+    "sourceUrl": "https://www.bruleemerize.jp/#millefeuille",
+    "stores": [
+      {
+        "id": "bm-tokyo-giftpalette",
+        "name": "東京車站 東京ギフトパレット店",
+        "mapQuery": "ブリュレメリゼ JR東京駅 東京ギフトパレット店",
+        "region": "東京"
+      }
+    ],
+    "shades": [
+      {
+        "name": "5 入裝",
+        "shortName": "5 入",
+        "jpName": "5個入",
+        "priceJpyTaxIn": 1242,
+        "priceJpyTaxFree": 1150,
+        "image": "images/products/bruleemerize-millefeuille/pack-1.webp",
+        "swatchImage": "images/products/bruleemerize-millefeuille/pack-1.webp"
+      },
+      {
+        "name": "10 入裝",
+        "shortName": "10 入",
+        "jpName": "10個入",
+        "priceJpyTaxIn": 2484,
+        "priceJpyTaxFree": 2300,
+        "image": "images/products/bruleemerize-millefeuille/pack-1.webp",
+        "swatchImage": "images/products/bruleemerize-millefeuille/pack-1.webp"
+      }
+    ],
+    "seriesImageFit": "cover"
+  },
+  {
+    "id": "bruleemerize-financier",
+    "brand": "Brulee Merize",
+    "name": "焦糖布蕾費南雪",
+    "jpName": "ブリュレフィナンシェ",
+    "type": "烘焙點心",
+    "regions": [
+      "東京"
+    ],
+    "tags": [
+      "個別包裝"
+    ],
+    "specs": [
+      {
+        "label": "販售門市",
+        "value": "JR 東京車站 八重洲北口「東京ギフトパレット」內（剪票口外）"
+      },
+      {
+        "label": "包裝",
+        "value": "不提供包裝紙"
+      }
+    ],
+    "description": "使用北海道發酵奶油與西班牙杏仁製作的奶油費南雪，中間嵌入表面炙燒過的焦糖巧克力抹醬，口感濕潤多汁。",
+    "priceJpyTaxIn": 1296,
+    "priceJpyTaxFree": 1200,
+    "seriesImage": "images/products/bruleemerize-financier/main.webp",
+    "sourceUrl": "https://www.bruleemerize.jp/#financier",
+    "stores": [
+      {
+        "id": "bm-tokyo-giftpalette",
+        "name": "東京車站 東京ギフトパレット店",
+        "mapQuery": "ブリュレメリゼ JR東京駅 東京ギフトパレット店",
+        "region": "東京"
+      }
+    ],
+    "shades": [
+      {
+        "name": "4 入裝",
+        "shortName": "4 入",
+        "jpName": "4個入",
+        "priceJpyTaxIn": 1296,
+        "priceJpyTaxFree": 1200,
+        "image": "images/products/bruleemerize-financier/pack-1.webp",
+        "swatchImage": "images/products/bruleemerize-financier/pack-1.webp"
+      }
+    ],
+    "seriesImageFit": "cover"
+  },
+  {
+    "id": "bruleemerize-assort",
+    "brand": "Brulee Merize",
+    "name": "焦糖布蕾綜合禮盒",
+    "jpName": "ブリュレアソート",
+    "type": "綜合禮盒",
+    "regions": [
+      "東京"
+    ],
+    "tags": [
+      "個別包裝",
+      "適合送禮"
+    ],
+    "specs": [
+      {
+        "label": "販售門市",
+        "value": "JR 東京車站 八重洲北口「東京ギフトパレット」內（剪票口外）"
+      },
+      {
+        "label": "內容",
+        "value": "奶油塔 ×5、費南雪 ×4、千層派 ×6"
+      }
+    ],
+    "description": "一次品嚐三種焦糖布蕾甜點的豪華組合：招牌奶油塔、濕潤的費南雪與酥香千層派。",
+    "priceJpyTaxIn": 3240,
+    "priceJpyTaxFree": 3000,
+    "seriesImage": "images/products/bruleemerize-assort/main.webp",
+    "sourceUrl": "https://www.bruleemerize.jp/#assort",
+    "stores": [
+      {
+        "id": "bm-tokyo-giftpalette",
+        "name": "東京車站 東京ギフトパレット店",
+        "mapQuery": "ブリュレメリゼ JR東京駅 東京ギフトパレット店",
+        "region": "東京"
+      }
+    ],
+    "shades": [
+      {
+        "name": "15 入裝",
+        "shortName": "15 入",
+        "jpName": "15個入",
+        "priceJpyTaxIn": 3240,
+        "priceJpyTaxFree": 3000,
+        "image": "images/products/bruleemerize-assort/pack-1.webp",
+        "swatchImage": "images/products/bruleemerize-assort/pack-1.webp"
+      }
+    ]
+  },
+  {
+    "id": "bruleemerize-gift",
+    "brand": "Brulee Merize",
+    "name": "Merize 冬季禮盒",
+    "jpName": "メリゼギフト＜ウィンター＞",
+    "type": "綜合禮盒",
+    "regions": [
+      "東京"
+    ],
+    "tags": [
+      "冬季限定",
+      "適合送禮"
+    ],
+    "specs": [
+      {
+        "label": "販售門市",
+        "value": "JR 東京車站 八重洲北口「東京ギフトパレット」內（剪票口外）"
+      },
+      {
+        "label": "內容",
+        "value": "奶油塔、千層派、費南雪、巧克力塔 各 ×2"
+      },
+      {
+        "label": "販售期間",
+        "value": "2026/11/1～2026 年 12 月底左右（售完為止）"
+      }
+    ],
+    "description": "冬季限定的華麗禮盒，經典奶油塔、千層派、費南雪加上冬季限定巧克力塔共四種。盒面繪有聖誕玫瑰，送禮或犒賞自己都適合。",
+    "priceJpyTaxIn": 2268,
+    "priceJpyTaxFree": 2100,
+    "seriesImage": "images/products/bruleemerize-gift/main.webp",
+    "sourceUrl": "https://www.bruleemerize.jp/#gift",
+    "stores": [
+      {
+        "id": "bm-tokyo-giftpalette",
+        "name": "東京車站 東京ギフトパレット店",
+        "mapQuery": "ブリュレメリゼ JR東京駅 東京ギフトパレット店",
+        "region": "東京"
+      }
+    ],
+    "shades": [
+      {
+        "name": "8 入裝",
+        "shortName": "8 入",
+        "jpName": "8個入",
+        "priceJpyTaxIn": 2268,
+        "priceJpyTaxFree": 2100,
+        "image": "images/products/bruleemerize-gift/pack-1.webp",
+        "swatchImage": "images/products/bruleemerize-gift/pack-1.webp"
+      }
+    ]
+  }
+]

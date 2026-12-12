@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs><radialGradient id="shimmer" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<g transform="translate(200 200) scale(1.1)">
+  <ellipse cx="0" cy="128" rx="130" ry="10" fill="#000" opacity=".06"/>
+  <rect x="-130" y="-120" width="260" height="240" rx="22" fill="#1F1F22"/>
+  <rect x="-118" y="-108" width="236" height="216" rx="14" fill="#2C2C30"/>
+  <rect x="-102" y="-90" width="96" height="84" rx="10" fill="#F3E6CF"/>
+      <rect x="-102" y="-90" width="96" height="84" rx="10" fill="url(#shimmer)" opacity="0.35"/><rect x="6" y="-90" width="96" height="84" rx="10" fill="#DCC08F"/>
+      <rect x="6" y="-90" width="96" height="84" rx="10" fill="url(#shimmer)" opacity="0.35"/><rect x="-102" y="6" width="96" height="84" rx="10" fill="#A98A5B"/>
+      <rect x="-102" y="6" width="96" height="84" rx="10" fill="url(#shimmer)" opacity="0.35"/><rect x="6" y="6" width="96" height="84" rx="10" fill="#E9D3A3"/>
+      <rect x="6" y="6" width="96" height="84" rx="10" fill="url(#shimmer)" opacity="0.9"/>
+</g></svg>

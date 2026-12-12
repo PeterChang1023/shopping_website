@@ -1,0 +1,478 @@
+[
+  {
+    "id": "canmake-nail-oil",
+    "brand": "CANMAKE",
+    "line": "Make me Happy",
+    "jpName": "Make me Happy ネイルオイル",
+    "jpTitle": "ネイルオイル",
+    "jpDescription": "爪・甘皮を保湿する　フレグランスネイルオイル\nどこでも気軽に塗れるポケットサイズのネイルオイルです。\n高保湿なオイルが爪・甘皮にうるおい・ツヤを与え、乾燥を防ぎます。\nべたつきにくいサラッとしたテクスチャーです。\nハイポニキウムにも塗りやすい滴下チューブタイプを採用しました。\nハイポニキウムとは、爪の裏の指先をつないでいる部分のことを指し、ここを保湿することで爪を健やかに保ちます。\n💗 ハイポニキウムにも塗りやすい滴下チューブタイプ\n爪を健やかに保つ成分としてケラチン※を配合\n※イソステアロイル加水分解ケラチン（羊毛）\nトリートメント成分として6種の植物オイル配合\nホホバ種子油・バオバブ種子油・アーモンド油・オリーブ果実油・ツバキ種子油・ヒマワリ種子油",
+    "priceJpyTaxIn": 770,
+    "priceJpyTaxFree": 700,
+    "seriesImage": "images/products/canmake-nail-oil/main.jpg",
+    "detailImages": [
+      "images/products/canmake-nail-oil/detail-1.jpg"
+    ],
+    "sourceUrl": "https://www.canmake.com/item/detail/nail-oil/",
+    "scrapedAt": "2026-12-12T16:00:09.847Z",
+    "shades": [
+      {
+        "code": null,
+        "nameEn": "aromatic herbal",
+        "jpName": "アロマティックハーバル",
+        "jpCatch": "フレッシュなハーバルの香り",
+        "jpNotes": "マンダリン/ローズマリー/シダーウッド",
+        "enText": "A fresh herbal scent,\nMandarin / Rosemary / Cedar wood",
+        "jpRemark": "※一部店舗での販売商品です。",
+        "isNew": false,
+        "image": "images/products/canmake-nail-oil/variant-1.jpg",
+        "extraImages": [
+          "images/products/canmake-nail-oil/variant-1-2.jpg"
+        ],
+        "swatchImage": "images/products/canmake-nail-oil/swatch-1.jpg"
+      },
+      {
+        "code": null,
+        "nameEn": "bergamot jasmine",
+        "jpName": "ベルガモットジャスミン",
+        "jpCatch": "爽やかな柑橘と甘い花々の香り",
+        "jpNotes": "ベルガモット、リーフ、アップル、ペアー/ジャスミン、ミュゲ、オゾン/ムスク、アンバー、ウッディ",
+        "enText": "The fragrance of invigorating citrus fruit and sweet flowers.\nBergamot, leaf, apple, pear / Jasmine, lily of the valley, ozone / Musk, amber, woody",
+        "jpRemark": "※一部店舗での販売商品です。",
+        "isNew": false,
+        "image": "images/products/canmake-nail-oil/variant-2.jpg",
+        "extraImages": [
+          "images/products/canmake-nail-oil/variant-2-2.jpg"
+        ],
+        "swatchImage": "images/products/canmake-nail-oil/swatch-2.jpg"
+      },
+      {
+        "code": null,
+        "nameEn": "momo oolong",
+        "jpName": "ももウーロン",
+        "jpCatch": "白桃烏龍茶の香り",
+        "jpNotes": "ピーチ、レモン、ライチ/烏龍茶、ローズ、ゼラニウム、ジャスミン/ムスク",
+        "enText": "The aroma of white peach oolong tea.\nPeach, lemon, lychee / Oolong tea, rose, geranium, jasmine / Musk",
+        "jpRemark": "※一部店舗での販売商品です。",
+        "isNew": false,
+        "image": "images/products/canmake-nail-oil/variant-3.jpg",
+        "extraImages": [
+          "images/products/canmake-nail-oil/variant-3-2.jpg"
+        ],
+        "swatchImage": "images/products/canmake-nail-oil/swatch-3.jpg"
+      },
+      {
+        "code": null,
+        "nameEn": "muscat darjeeling",
+        "jpName": "マスカットダージリン",
+        "jpCatch": "透明感あふれるマスカットティーの香り",
+        "jpNotes": "シャルドネ、レモン/ダージリンティー、ローズウォーター/ムスク、アンバー",
+        "enText": "The radiantly translucent fragrance of muscat tea.\nChardonnay, lemon / Darjeeling tea, rose water / Musk, amber",
+        "jpRemark": "※一部店舗での販売商品です。",
+        "isNew": true,
+        "image": "images/products/canmake-nail-oil/variant-4.jpg",
+        "extraImages": [
+          "images/products/canmake-nail-oil/variant-4-2.jpg"
+        ],
+        "swatchImage": "images/products/canmake-nail-oil/swatch-4.jpg"
+      }
+    ]
+  },
+  {
+    "id": "bruleemerize-buttergallet",
+    "brand": "Brulee Merize",
+    "jpTitle": "ブリュレバターガレット",
+    "jpTitleParts": [
+      "ブリュレバターガレット"
+    ],
+    "jpKind": "",
+    "enTitle": "BRULEE BUTTER GALETTE",
+    "jpCatch": "フランス⽣まれの愛され焼き菓⼦ガレットに、ブリュレ仕⽴てで贅沢な⾹ばしさを纏わせました",
+    "jpTexts": [
+      "フランス産発酵バターにゲランドの塩をきかせて焼き上げて、ブリュレの魔法で⾹ばしくパリッ、中はザクホロ。⼿が⽌まらなくなる⾄福の⾷感をご体験ください。\n※販売期間　12月1日(火)〜"
+    ],
+    "wrapNotes": "※包装紙がけはございません\n※東京ギフトパレット店限定",
+    "refrigerated": false,
+    "setContents": [],
+    "options": [
+      {
+        "qty": 8,
+        "unit": "個入",
+        "priceJpyTaxIn": 1555
+      }
+    ],
+    "seriesImage": "images/products/bruleemerize-buttergallet/main.webp",
+    "photoWide": "images/products/bruleemerize-buttergallet/photo.webp",
+    "packImages": [
+      {
+        "src": "https://www.bruleemerize.jp/common/images/top/img_brulee_butter_galette.png",
+        "local": "images/products/bruleemerize-buttergallet/pack-1.webp"
+      }
+    ],
+    "storeFinder": "https://shop.grapestone.co.jp/shops?brand_ids=37&item_ids=2491",
+    "flagship": {
+      "jpName": "ブリュレメリゼ JR東京駅 東京ギフトパレット店",
+      "address": "東京都千代田区丸の内1-9-1 JR東京駅 八重洲北口「東京ギフトパレット」内",
+      "note": ""
+    },
+    "sourceUrl": "https://www.bruleemerize.jp/#buttergallet",
+    "scrapedAt": "2026-12-12T16:25:13.649Z"
+  },
+  {
+    "id": "bruleemerize-chocolat",
+    "brand": "Brulee Merize",
+    "jpTitle": "ブリュレショコラタルト",
+    "jpTitleParts": [
+      "ブリュレショコラタルト"
+    ],
+    "jpKind": "＜菓子＞",
+    "enTitle": "BRULEE CHOCOLAT TARTE",
+    "jpCatch": "いまだけの体験、トリプルショコラ味が溢れとろける「パリとろ⾷感」ブリュレ",
+    "jpTexts": [
+      "さくさくのショコラタルトから溢れるのは、ショコラキャラメルソースを秘めたショコラクリーム。\n直⽕で⾹ばしくブリュレして、贅沢な｢パリとろ⾷感｣に仕⽴てた⼤⼈のショコラブリュレです。\n※販売期間　10月1日(木)〜2027年2月末頃\n（なくなり次第終了）"
+    ],
+    "wrapNotes": "※包装紙がけはございません",
+    "refrigerated": false,
+    "setContents": [],
+    "options": [
+      {
+        "qty": 5,
+        "unit": "個入",
+        "priceJpyTaxIn": 1382
+      },
+      {
+        "qty": 8,
+        "unit": "個入",
+        "priceJpyTaxIn": 2160
+      }
+    ],
+    "seriesImage": "images/products/bruleemerize-chocolat/main.webp",
+    "photoWide": "images/products/bruleemerize-chocolat/photo.webp",
+    "packImages": [
+      {
+        "src": "https://www.bruleemerize.jp/common/images/top/img_brulee_chocolat_tarte2511.png",
+        "local": "images/products/bruleemerize-chocolat/pack-1.webp"
+      }
+    ],
+    "storeFinder": "https://shop.grapestone.co.jp/shops?brand_ids=37&item_ids=1777",
+    "flagship": {
+      "jpName": "ブリュレメリゼ JR東京駅 東京ギフトパレット店",
+      "address": "東京都千代田区丸の内1-9-1 JR東京駅 八重洲北口「東京ギフトパレット」内",
+      "note": ""
+    },
+    "sourceUrl": "https://www.bruleemerize.jp/#chocolat",
+    "scrapedAt": "2026-12-12T16:25:39.410Z"
+  },
+  {
+    "id": "bruleemerize-tarte",
+    "brand": "Brulee Merize",
+    "jpTitle": "ブリュレクリームタルト",
+    "jpTitleParts": [
+      "ブリュレクリームタルト"
+    ],
+    "jpKind": "",
+    "enTitle": "BRULEE CREAM TARTE",
+    "jpCatch": "パリとろ食感が香ばしい\n代表作ブリュレタルト",
+    "jpTexts": [
+      "マダガスカル産バニラとラムの香りで芳醇なカスタード風味に仕立てた、とろっと柔らかなクリーム。さくっと焼いたココットタルトに流し込み直火でパリッと香ばしくブリュレしました。ほろ苦いキャラメルソースがアクセントです。"
+    ],
+    "wrapNotes": "※包装紙がけはございません\n※5個入は東京ギフトパレット店限定",
+    "refrigerated": false,
+    "setContents": [],
+    "options": [
+      {
+        "qty": 5,
+        "unit": "個入",
+        "priceJpyTaxIn": 1161
+      },
+      {
+        "qty": 8,
+        "unit": "個入",
+        "priceJpyTaxIn": 1857
+      },
+      {
+        "qty": 12,
+        "unit": "個入",
+        "priceJpyTaxIn": 2786
+      }
+    ],
+    "seriesImage": "images/products/bruleemerize-tarte/main.webp",
+    "photoWide": "images/products/bruleemerize-tarte/photo.webp",
+    "packImages": [
+      {
+        "src": "https://www.bruleemerize.jp/common/images/top/img_brulee_cream_tarte8p.png",
+        "local": "images/products/bruleemerize-tarte/pack-1.webp"
+      },
+      {
+        "src": "https://www.bruleemerize.jp/common/images/top/img_brulee_cream_tarte5p.png",
+        "local": "images/products/bruleemerize-tarte/pack-2.webp"
+      }
+    ],
+    "storeFinder": "https://shop.grapestone.co.jp/shops?brand_ids=37&item_ids=1494",
+    "flagship": {
+      "jpName": "ブリュレメリゼ JR東京駅 東京ギフトパレット店",
+      "address": "東京都千代田区丸の内1-9-1 JR東京駅 八重洲北口「東京ギフトパレット」内",
+      "note": ""
+    },
+    "sourceUrl": "https://www.bruleemerize.jp/#tarte",
+    "scrapedAt": "2026-12-12T16:25:49.676Z"
+  },
+  {
+    "id": "bruleemerize-cheesecake",
+    "brand": "Brulee Merize",
+    "jpTitle": "メルティブリュレチーズケーキ",
+    "jpTitleParts": [
+      "メルティブリュレ",
+      "チーズケーキ"
+    ],
+    "jpKind": "",
+    "enTitle": "BRULETTA",
+    "jpCatch": "焦がしチーズがとろけおちる、\nブリュレ仕立てのダブルチーズケーキ",
+    "jpTexts": [
+      "酪農大陸オーストラリアのクリームチーズ仕立て。コク深いベイクドチーズに爽やかなレアチーズを重ねて、直火でパリッと香ばしくブリュレしました。焦がされた熱々チーズがとろとろっととろけおちた、グルメなダブルチーズケーキです。",
+      "・13時からの1日1回、30個限定販売です\n・引換券を販売時間30分前から配布いたします（混雑状況により、配布時間が変更になる場合がございます）\n・お買い上げの際は冷凍の状態でお渡しいたします\n・2～3時間程度で外はやわらか、中がアイスケーキのように、4時間以降はトロっとやわらかなクリーム食感でお召し上がりいただけます"
+    ],
+    "wrapNotes": "",
+    "refrigerated": true,
+    "setContents": [],
+    "options": [
+      {
+        "qty": 1,
+        "unit": "個",
+        "priceJpyTaxIn": 2052
+      }
+    ],
+    "seriesImage": "images/products/bruleemerize-cheesecake/main.webp",
+    "photoWide": "images/products/bruleemerize-cheesecake/photo.webp",
+    "packImages": [
+      {
+        "src": "https://www.bruleemerize.jp/common/images/top/img_melty_brulee_cheese_cake.png",
+        "local": "images/products/bruleemerize-cheesecake/pack-1.webp"
+      }
+    ],
+    "storeFinder": "https://shop.grapestone.co.jp/shops?brand_ids=37&item_ids=1755",
+    "flagship": {
+      "jpName": "ブリュレメリゼ JR東京駅 東京ギフトパレット店",
+      "address": "東京都千代田区丸の内1-9-1 JR東京駅 八重洲北口「東京ギフトパレット」内",
+      "note": ""
+    },
+    "sourceUrl": "https://www.bruleemerize.jp/#cheesecake",
+    "scrapedAt": "2026-12-12T16:25:52.669Z"
+  },
+  {
+    "id": "bruleemerize-bruletta",
+    "brand": "Brulee Merize",
+    "jpTitle": "フレッシュブリュレタルトブリュレッタ",
+    "jpTitleParts": [
+      "フレッシュブリュレタルト",
+      "ブリュレッタ"
+    ],
+    "jpKind": "",
+    "enTitle": "BRULETTA",
+    "jpCatch": "とろとろカスタードが溢れだす\n自慢の生ブリュレ",
+    "jpTexts": [
+      "芳醇なマダガスカル産バニラクリームに包んだとろけるカスタードクリーム。ほろ苦いカラメルソースをとろっと閉じ込めたタルトにのせて、直火でひとつひとつ丁寧にブリュレしました。美味しさが溢れだす生ブリュレタルトです。",
+      "・開店時・17時からの1日2回、各回数量限定販売です\n・引換券を各回販売時間30分前から配布いたします（混雑状況により、配布時間が変更になる場合がございます）\n・お買い上げの際は冷凍の状態でお渡しいたします\n・2～3時間程度で外はやわらか、中がアイスケーキのように、4時間以降はトロっとやわらかなクリーム食感でお召し上がりいただけます"
+    ],
+    "wrapNotes": "",
+    "refrigerated": true,
+    "setContents": [],
+    "options": [
+      {
+        "qty": 3,
+        "unit": "個入",
+        "priceJpyTaxIn": 2052
+      }
+    ],
+    "seriesImage": "images/products/bruleemerize-bruletta/main.webp",
+    "photoWide": "images/products/bruleemerize-bruletta/photo.webp",
+    "packImages": [
+      {
+        "src": "https://www.bruleemerize.jp/common/images/top/img_bruletta.png",
+        "local": "images/products/bruleemerize-bruletta/pack-1.webp"
+      }
+    ],
+    "storeFinder": "https://shop.grapestone.co.jp/shops?brand_ids=37&item_ids=1509",
+    "flagship": {
+      "jpName": "ブリュレメリゼ JR東京駅 東京ギフトパレット店",
+      "address": "東京都千代田区丸の内1-9-1 JR東京駅 八重洲北口「東京ギフトパレット」内",
+      "note": ""
+    },
+    "sourceUrl": "https://www.bruleemerize.jp/#bruletta",
+    "scrapedAt": "2026-12-12T16:25:56.653Z"
+  },
+  {
+    "id": "bruleemerize-millefeuille",
+    "brand": "Brulee Merize",
+    "jpTitle": "ブリュレミルフィーユ",
+    "jpTitleParts": [
+      "ブリュレミルフィーユ"
+    ],
+    "jpKind": "",
+    "enTitle": "BRULEE MILLEFEUILLE",
+    "jpCatch": "",
+    "jpTexts": [
+      "芳醇なラムバニラの薫りが、カスタード香るショコラクリームのコクを引き立てます。表面をブリュレ仕立てで香ばしく焼いたサクサクパイとの相性が絶妙です。"
+    ],
+    "wrapNotes": "※包装紙がけはございません",
+    "refrigerated": false,
+    "setContents": [],
+    "options": [
+      {
+        "qty": 5,
+        "unit": "個入",
+        "priceJpyTaxIn": 1242
+      },
+      {
+        "qty": 10,
+        "unit": "個入",
+        "priceJpyTaxIn": 2484
+      }
+    ],
+    "seriesImage": "images/products/bruleemerize-millefeuille/main.webp",
+    "photoWide": "images/products/bruleemerize-millefeuille/photo.webp",
+    "packImages": [
+      {
+        "src": "https://www.bruleemerize.jp/common/images/top/img_brulee_millefeuille.png",
+        "local": "images/products/bruleemerize-millefeuille/pack-1.webp"
+      }
+    ],
+    "storeFinder": "https://shop.grapestone.co.jp/shops?brand_ids=37&item_ids=1495",
+    "flagship": {
+      "jpName": "ブリュレメリゼ JR東京駅 東京ギフトパレット店",
+      "address": "東京都千代田区丸の内1-9-1 JR東京駅 八重洲北口「東京ギフトパレット」内",
+      "note": ""
+    },
+    "sourceUrl": "https://www.bruleemerize.jp/#millefeuille",
+    "scrapedAt": "2026-12-12T16:26:00.660Z"
+  },
+  {
+    "id": "bruleemerize-financier",
+    "brand": "Brulee Merize",
+    "jpTitle": "ブリュレフィナンシェ",
+    "jpTitleParts": [
+      "ブリュレフィナンシェ"
+    ],
+    "jpKind": "",
+    "enTitle": "BRULEE FINANCIER",
+    "jpCatch": "",
+    "jpTexts": [
+      "北海道発酵バターと香り高いスペイン産アーモンドを使ったバターフィナンシェ。表面を香ばしく焦がしたブリュレショコラスプレッドを埋め込んで、しっとりとジューシーに仕上げました。"
+    ],
+    "wrapNotes": "※包装紙がけはございません",
+    "refrigerated": false,
+    "setContents": [],
+    "options": [
+      {
+        "qty": 4,
+        "unit": "個入",
+        "priceJpyTaxIn": 1296
+      }
+    ],
+    "seriesImage": "images/products/bruleemerize-financier/main.webp",
+    "photoWide": "images/products/bruleemerize-financier/photo.webp",
+    "packImages": [
+      {
+        "src": "https://www.bruleemerize.jp/common/images/top/img_brulee_financier.png",
+        "local": "images/products/bruleemerize-financier/pack-1.webp"
+      }
+    ],
+    "storeFinder": "https://shop.grapestone.co.jp/shops?brand_ids=37&item_ids=1496",
+    "flagship": {
+      "jpName": "ブリュレメリゼ JR東京駅 東京ギフトパレット店",
+      "address": "東京都千代田区丸の内1-9-1 JR東京駅 八重洲北口「東京ギフトパレット」内",
+      "note": ""
+    },
+    "sourceUrl": "https://www.bruleemerize.jp/#financier",
+    "scrapedAt": "2026-12-12T16:26:04.386Z"
+  },
+  {
+    "id": "bruleemerize-assort",
+    "brand": "Brulee Merize",
+    "jpTitle": "ブリュレアソート",
+    "jpTitleParts": [
+      "ブリュレアソート"
+    ],
+    "jpKind": "",
+    "enTitle": "BRULEE ASSORT",
+    "jpCatch": "3種ブリュレスイーツ詰合せ",
+    "jpTexts": [
+      "3種のブリュレスイーツの美味しさを贅沢にお楽しみ頂ける詰合せです。 代表作「ブリュレクリームタルト」としっとり焼いた「フィナンシェ」香ばしいパイ仕立ての「ミルフィーユ」。"
+    ],
+    "wrapNotes": "",
+    "refrigerated": false,
+    "setContents": [
+      "ブリュレクリームタルト ×5",
+      "ブリュレフィナンシェ ×4",
+      "ブリュレミルフィーユ ×6"
+    ],
+    "options": [
+      {
+        "qty": 15,
+        "unit": "個入",
+        "priceJpyTaxIn": 3240
+      }
+    ],
+    "seriesImage": "images/products/bruleemerize-assort/main.webp",
+    "photoWide": null,
+    "packImages": [
+      {
+        "src": "https://www.bruleemerize.jp/common/images/top/img_brulee_assort.png",
+        "local": "images/products/bruleemerize-assort/pack-1.webp"
+      }
+    ],
+    "storeFinder": "https://shop.grapestone.co.jp/shops?brand_ids=37&item_ids=1497",
+    "flagship": {
+      "jpName": "ブリュレメリゼ JR東京駅 東京ギフトパレット店",
+      "address": "東京都千代田区丸の内1-9-1 JR東京駅 八重洲北口「東京ギフトパレット」内",
+      "note": ""
+    },
+    "sourceUrl": "https://www.bruleemerize.jp/#assort",
+    "scrapedAt": "2026-12-12T16:26:06.263Z"
+  },
+  {
+    "id": "bruleemerize-gift",
+    "brand": "Brulee Merize",
+    "jpTitle": "メリゼギフト＜ウィンター＞",
+    "jpTitleParts": [
+      "メリゼギフト＜ウィンター＞"
+    ],
+    "jpKind": "",
+    "enTitle": "MERIZE GIFT",
+    "jpCatch": "冬限定、華やかなギフトボックス",
+    "jpTexts": [
+      "定番のタルト、ミルフィーユ、フィナンシェに冬限定のショコラタルトも入った4種の詰合せです。クリスマスローズを描いた華やかなスイーツボックスは、自分自身への一年のご褒美にはもちろん、大切な方へのクリスマスプレゼントにもおすすめです。",
+      "※販売期間　11月1日（日）〜2026年12月末頃\n※なくなり次第終了とさせていただきます"
+    ],
+    "wrapNotes": "",
+    "refrigerated": false,
+    "setContents": [
+      "ブリュレクリームタルト ×2",
+      "ブリュレミルフィーユ ×2",
+      "ブリュレフィナンシェ ×2",
+      "ブリュレショコラタルト ×2"
+    ],
+    "options": [
+      {
+        "qty": 8,
+        "unit": "個入",
+        "priceJpyTaxIn": 2268
+      }
+    ],
+    "seriesImage": "images/products/bruleemerize-gift/main.webp",
+    "photoWide": null,
+    "packImages": [
+      {
+        "src": "https://www.bruleemerize.jp/common/images/top/img_merize_gift2511.png",
+        "local": "images/products/bruleemerize-gift/pack-1.webp"
+      }
+    ],
+    "storeFinder": "https://shop.grapestone.co.jp/shops?brand_ids=37&item_ids=1799",
+    "flagship": {
+      "jpName": "ブリュレメリゼ JR東京駅 東京ギフトパレット店",
+      "address": "東京都千代田区丸の内1-9-1 JR東京駅 八重洲北口「東京ギフトパレット」内",
+      "note": ""
+    },
+    "sourceUrl": "https://www.bruleemerize.jp/#gift",
+    "scrapedAt": "2026-12-12T16:26:27.035Z"
+  }
+]

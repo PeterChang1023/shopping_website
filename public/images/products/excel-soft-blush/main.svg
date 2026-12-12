@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs><radialGradient id="soft" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity=".08"/></radialGradient></defs>
+<g transform="translate(118 118) scale(0.62)">
+  <ellipse cx="0" cy="128" rx="120" ry="10" fill="#000" opacity=".06"/>
+  <circle r="128" fill="#EDE6E3"/>
+  <circle r="118" fill="#F7F2F0"/>
+  <circle r="98" fill="#E3B29A"/>
+  <circle r="98" fill="url(#soft)"/>
+  <path d="M-60 -20 q60 -40 120 0" stroke="#fff" stroke-opacity=".35" stroke-width="3" fill="none"/>
+  <path d="M-60 10 q60 -40 120 0" stroke="#fff" stroke-opacity=".25" stroke-width="3" fill="none"/>
+  <path d="M-60 40 q60 -40 120 0" stroke="#fff" stroke-opacity=".2" stroke-width="3" fill="none"/>
+</g>
+<g transform="translate(282 118) scale(0.62)">
+  <ellipse cx="0" cy="128" rx="120" ry="10" fill="#000" opacity=".06"/>
+  <circle r="128" fill="#EDE6E3"/>
+  <circle r="118" fill="#F7F2F0"/>
+  <circle r="98" fill="#EE9F9C"/>
+  <circle r="98" fill="url(#soft)"/>
+  <path d="M-60 -20 q60 -40 120 0" stroke="#fff" stroke-opacity=".35" stroke-width="3" fill="none"/>
+  <path d="M-60 10 q60 -40 120 0" stroke="#fff" stroke-opacity=".25" stroke-width="3" fill="none"/>
+  <path d="M-60 40 q60 -40 120 0" stroke="#fff" stroke-opacity=".2" stroke-width="3" fill="none"/>
+</g>
+<g transform="translate(118 282) scale(0.62)">
+  <ellipse cx="0" cy="128" rx="120" ry="10" fill="#000" opacity=".06"/>
+  <circle r="128" fill="#EDE6E3"/>
+  <circle r="118" fill="#F7F2F0"/>
+  <circle r="98" fill="#BD7A7C"/>
+  <circle r="98" fill="url(#soft)"/>
+  <path d="M-60 -20 q60 -40 120 0" stroke="#fff" stroke-opacity=".35" stroke-width="3" fill="none"/>
+  <path d="M-60 10 q60 -40 120 0" stroke="#fff" stroke-opacity=".25" stroke-width="3" fill="none"/>
+  <path d="M-60 40 q60 -40 120 0" stroke="#fff" stroke-opacity=".2" stroke-width="3" fill="none"/>
+</g>
+<g transform="translate(282 282) scale(0.62)">
+  <ellipse cx="0" cy="128" rx="120" ry="10" fill="#000" opacity=".06"/>
+  <circle r="128" fill="#EDE6E3"/>
+  <circle r="118" fill="#F7F2F0"/>
+  <circle r="98" fill="#EF9A78"/>
+  <circle r="98" fill="url(#soft)"/>
+  <path d="M-60 -20 q60 -40 120 0" stroke="#fff" stroke-opacity=".35" stroke-width="3" fill="none"/>
+  <path d="M-60 10 q60 -40 120 0" stroke="#fff" stroke-opacity=".25" stroke-width="3" fill="none"/>
+  <path d="M-60 40 q60 -40 120 0" stroke="#fff" stroke-opacity=".2" stroke-width="3" fill="none"/>
+</g></svg>
